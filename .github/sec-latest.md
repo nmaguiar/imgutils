@@ -19,7 +19,7 @@
 │                        │      ├ PkgName         : github.com/docker/distribution 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/docker/distribution@v2.8.3%2Bi
 │                        │      │                  │       ncompatible 
-│                        │      │                  ╰ UID : 11a4ecd5b4b45c8d 
+│                        │      │                  ╰ UID : 2d98b8cd3e79b331 
 │                        │      ├ InstalledVersion: v2.8.3+incompatible 
 │                        │      ├ Status          : affected 
 │                        │      ├ Layer            ╭ Digest: sha256:5f01173da442c056c8467998fb929bd914e7b87cc44
@@ -93,7 +93,7 @@
 │                        │      ├ PkgID           : github.com/go-chi/chi/v5@v5.2.5 
 │                        │      ├ PkgName         : github.com/go-chi/chi/v5 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/go-chi/chi/v5@v5.2.5 
-│                        │      │                  ╰ UID : 4dfc3400cd0eadd7 
+│                        │      │                  ╰ UID : bd1f2ec73ee2985f 
 │                        │      ├ InstalledVersion: v5.2.5 
 │                        │      ├ FixedVersion    : 5.4.0 
 │                        │      ├ Status          : fixed 
@@ -159,7 +159,7 @@
 │                        │      ├ PkgID           : github.com/go-chi/chi/v5@v5.2.5 
 │                        │      ├ PkgName         : github.com/go-chi/chi/v5 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/go-chi/chi/v5@v5.2.5 
-│                        │      │                  ╰ UID : 4dfc3400cd0eadd7 
+│                        │      │                  ╰ UID : bd1f2ec73ee2985f 
 │                        │      ├ InstalledVersion: v5.2.5 
 │                        │      ├ FixedVersion    : 5.3.0 
 │                        │      ├ Status          : fixed 
@@ -344,7 +344,7 @@
 │                        │      ├ PkgID           : github.com/go-jose/go-jose/v4@v4.1.4 
 │                        │      ├ PkgName         : github.com/go-jose/go-jose/v4 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/go-jose/go-jose/v4@v4.1.4 
-│                        │      │                  ╰ UID : f32a8472d81e18d6 
+│                        │      │                  ╰ UID : 3e11cee41f8de5c8 
 │                        │      ├ InstalledVersion: v4.1.4 
 │                        │      ├ FixedVersion    : 4.1.6 
 │                        │      ├ Status          : fixed 
@@ -415,7 +415,7 @@
 │                        │      ├ PkgID           : github.com/go-jose/go-jose/v4@v4.1.4 
 │                        │      ├ PkgName         : github.com/go-jose/go-jose/v4 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/go-jose/go-jose/v4@v4.1.4 
-│                        │      │                  ╰ UID : f32a8472d81e18d6 
+│                        │      │                  ╰ UID : 3e11cee41f8de5c8 
 │                        │      ├ InstalledVersion: v4.1.4 
 │                        │      ├ FixedVersion    : 4.1.5 
 │                        │      ├ Status          : fixed 
@@ -490,7 +490,7 @@
 │                        │      ├ PkgID           : github.com/go-jose/go-jose/v4@v4.1.4 
 │                        │      ├ PkgName         : github.com/go-jose/go-jose/v4 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/go-jose/go-jose/v4@v4.1.4 
-│                        │      │                  ╰ UID : f32a8472d81e18d6 
+│                        │      │                  ╰ UID : 3e11cee41f8de5c8 
 │                        │      ├ InstalledVersion: v4.1.4 
 │                        │      ├ FixedVersion    : 4.1.5 
 │                        │      ├ Status          : fixed 
@@ -557,7 +557,7 @@
 │                        │      ├ PkgID           : github.com/in-toto/in-toto-golang@v0.10.0 
 │                        │      ├ PkgName         : github.com/in-toto/in-toto-golang 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/in-toto/in-toto-golang@v0.10.0 
-│                        │      │                  ╰ UID : cef3cf34de05ef0f 
+│                        │      │                  ╰ UID : 3ec5154ef51b3496 
 │                        │      ├ InstalledVersion: v0.10.0 
 │                        │      ├ FixedVersion    : 0.11.0 
 │                        │      ├ Status          : fixed 
@@ -626,7 +626,7 @@
 │                        │      ├ PkgID           : github.com/klauspost/compress@v1.18.4 
 │                        │      ├ PkgName         : github.com/klauspost/compress 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/klauspost/compress@v1.18.4 
-│                        │      │                  ╰ UID : 9e7ecc5ade2f6dae 
+│                        │      │                  ╰ UID : d4aadf64fc055ff1 
 │                        │      ├ InstalledVersion: v1.18.4 
 │                        │      ├ FixedVersion    : 1.18.7 
 │                        │      ├ Status          : fixed 
@@ -696,7 +696,7 @@
 │                        │      ├ PkgID           : github.com/sigstore/fulcio@v1.8.5 
 │                        │      ├ PkgName         : github.com/sigstore/fulcio 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/sigstore/fulcio@v1.8.5 
-│                        │      │                  ╰ UID : 9cf3f6fc5dac7588 
+│                        │      │                  ╰ UID : d453771c5068932b 
 │                        │      ├ InstalledVersion: v1.8.5 
 │                        │      ├ FixedVersion    : 1.8.6 
 │                        │      ├ Status          : fixed 
@@ -746,7 +746,7 @@
 │                        │      │                  d04ead7010aab2cb4c6ca1                                      
 │                        │      │                  https://github.com/sigstore/fulcio/pull/2354                
 │                        │      │                                                                              
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548338         
+│                        │      │                  https://github.com/sigstore/fulcio/releases/tag/v1.8.6      
 │                        │      │                                                                              
 │                        │      │                  https://github.com/sigstore/fulcio/security/advisories/GHSA-
 │                        │      │                  f5mr-q85p-6hh6                                              
@@ -765,7 +765,7 @@
 │                        │      ├ PkgID           : github.com/sigstore/rekor@v1.5.1 
 │                        │      ├ PkgName         : github.com/sigstore/rekor 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/sigstore/rekor@v1.5.1 
-│                        │      │                  ╰ UID : e0d6052e70f28568 
+│                        │      │                  ╰ UID : 1034119fd0449765 
 │                        │      ├ InstalledVersion: v1.5.1 
 │                        │      ├ FixedVersion    : 1.5.2 
 │                        │      ├ Status          : fixed 
@@ -846,7 +846,7 @@
 │                        │      ├ PkgID           : github.com/sigstore/sigstore-go@v1.1.4 
 │                        │      ├ PkgName         : github.com/sigstore/sigstore-go 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/sigstore/sigstore-go@v1.1.4 
-│                        │      │                  ╰ UID : f8c64fe2c2a1f413 
+│                        │      │                  ╰ UID : f16f106348428d39 
 │                        │      ├ InstalledVersion: v1.1.4 
 │                        │      ├ FixedVersion    : 1.2.0 
 │                        │      ├ Status          : fixed 
@@ -917,7 +917,7 @@
 │                        │      ├ PkgID           : github.com/sigstore/sigstore-go@v1.1.4 
 │                        │      ├ PkgName         : github.com/sigstore/sigstore-go 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/sigstore/sigstore-go@v1.1.4 
-│                        │      │                  ╰ UID : f8c64fe2c2a1f413 
+│                        │      │                  ╰ UID : f16f106348428d39 
 │                        │      ├ InstalledVersion: v1.1.4 
 │                        │      ├ FixedVersion    : 1.2.1 
 │                        │      ├ Status          : fixed 
@@ -985,7 +985,7 @@
 │                        │      ├ PkgName         : github.com/sigstore/timestamp-authority/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/sigstore/timestamp-authority/v
 │                        │      │                  │       2@v2.0.5 
-│                        │      │                  ╰ UID : 6dee87e9d4a94618 
+│                        │      │                  ╰ UID : 717d2a8964f8c270 
 │                        │      ├ InstalledVersion: v2.0.5 
 │                        │      ├ FixedVersion    : 2.0.6 
 │                        │      ├ Status          : fixed 
@@ -1058,7 +1058,7 @@
 │                        │      ├ PkgName         : github.com/sigstore/timestamp-authority/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/sigstore/timestamp-authority/v
 │                        │      │                  │       2@v2.0.5 
-│                        │      │                  ╰ UID : 6dee87e9d4a94618 
+│                        │      │                  ╰ UID : 717d2a8964f8c270 
 │                        │      ├ InstalledVersion: v2.0.5 
 │                        │      ├ FixedVersion    : 2.1.0 
 │                        │      ├ Status          : fixed 
@@ -1129,7 +1129,7 @@
 │                        │      ├ PkgID           : go.opentelemetry.io/otel/trace@v1.41.0 
 │                        │      ├ PkgName         : go.opentelemetry.io/otel/trace 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.41.0 
-│                        │      │                  ╰ UID : 1bfdee71ff695a 
+│                        │      │                  ╰ UID : b0d3972084209c42 
 │                        │      ├ InstalledVersion: v1.41.0 
 │                        │      ├ FixedVersion    : 1.47.0 
 │                        │      ├ Status          : fixed 
@@ -1210,7 +1210,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -1251,58 +1251,110 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:26547            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36105            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36167            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:36207            
+│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9444
+│                        │      │                  8                                                           
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36319            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36625            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36648            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36651            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36796            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36797            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36808            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37268            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37271            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37272            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37278            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37286            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37296            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37387            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:40118            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:40262            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:40945            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:40969            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:40972            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:40974            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:41019            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:41031            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:41036            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:41055            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:41066            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:42146            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:42796            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:43052            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:43692            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:46885            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:46903            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:47735            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:48151            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:51033            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:51038            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:52857            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:52910            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54531            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:57191            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:57194            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:59467            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:60520            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:66022            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:66521            
+│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-39828       
+│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2480687         
+│                        │      │                                                                              
 │                        │      │                  https://go.dev/cl/781621                                    
+│                        │      │                                                                              
 │                        │      │                  https://go.dev/issue/79562                                  
+│                        │      │                                                                              
 │                        │      │                  https://groups.google.com/g/golang-announce/c/a082jnz-LvI   
+│                        │      │                                                                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-39828             
+│                        │      │                                                                              
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-5014                        
+│                        │      │                                                                              
 │                        │      │                  https://security.access.redhat.com/data/csaf/v2/vex/2026/cve
 │                        │      │                  -2026-39828.json                                            
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-39828             
@@ -1318,7 +1370,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -1344,10 +1396,10 @@
 │                        │      │                   now limited to 8192 bits, and DSA parameters are validated
 │                        │      │                   per FIPS 186-2. 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ CweIDs                   
-│                        │      │                  ────────
-│                        │      │                  CWE-347 
-│                        │      │                  CWE-1284
+│                        │      ├ CweIDs                       
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-6611
+│                        │      │                  CWE-1284    
 │                        │      │                  
 │                        │      ├ VendorSeverity   ╭ alma       : 3 
 │                        │      │                  ├ amazon     : 3 
@@ -1492,7 +1544,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -1666,7 +1718,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -1734,7 +1786,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -1821,7 +1873,7 @@
 │                        │      │                  2                                                           
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3983
 │                        │      │                  5                                                           
-│                        │      │                  CWE-427                                                     
+│                        │      │                  https://errata.almalinux.org/9/ALSA-2026-37410.html         
 │                        │      │                                                                              
 │                        │      │                  https://errata.rockylinux.org/RLSA-2026:37410               
 │                        │      │                                                                              
@@ -1862,7 +1914,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -1902,7 +1954,7 @@
 │                        │      │                  ────────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:26546            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:26547            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:36199            
+│                        │      │                  https://github.com/oras-project/oras-go                     
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36207            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36319            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36625            
@@ -1996,7 +2048,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -2038,7 +2090,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:26546            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:26547            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:35833            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:36648            
+│                        │      │                  GO-2026-6809                                                
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36651            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36796            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36797            
@@ -2049,7 +2101,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:40118            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:40262            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:40945            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:41019            
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334         
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:41031            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:41036            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:41064            
@@ -2065,7 +2117,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:51033            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:51288            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:52857            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:52910            
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548345         
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54400            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:57194            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:59467            
@@ -2145,7 +2197,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -2246,7 +2298,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -2310,7 +2362,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -2339,9 +2391,9 @@
 │                        │      │                   The check is now applied to the Permissions returned by any
 │                        │      │                    authentication callback. 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ CweIDs                  
-│                        │      │                  ───────
-│                        │      │                  CWE-863
+│                        │      ├ CweIDs                                                              
+│                        │      │                  ───────────────────────────────────────────────────
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548345
 │                        │      │                  
 │                        │      ├ VendorSeverity   ╭ amazon: 3 
 │                        │      │                  ├ redhat: 3 
@@ -2362,14 +2414,14 @@
 │                        │      ├ PublishedDate   : 2026-08-28T16:18:17.607Z 
 │                        │      ╰ LastModifiedDate: 2026-09-03T16:37:52.17Z 
 │                        ├ [25] ╭ VulnerabilityID : CVE-2026-39827 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-5016
+│                        │      ├ VendorIDs                                                    
+│                        │      │                  ────────────────────────────────────────────
+│                        │      │                  https://github.com/docker/compose/pull/12300
 │                        │      │                  
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -2423,7 +2475,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -2494,7 +2546,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -2563,7 +2615,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -2614,7 +2666,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.56.0 
 │                        │      ├ Status          : fixed 
@@ -2687,7 +2739,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.56.0 
 │                        │      ├ Status          : fixed 
@@ -2738,7 +2790,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.49.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.49.0 
-│                        │      │                  ╰ UID : 5739d00bfe6473f5 
+│                        │      │                  ╰ UID : d31727cdc4a8e9c7 
 │                        │      ├ InstalledVersion: v0.49.0 
 │                        │      ├ FixedVersion    : 0.58.1-0.20261009181718-2f1f834330b2 
 │                        │      ├ Status          : fixed 
@@ -2777,7 +2829,7 @@
 │                        │      ├ PkgID           : golang.org/x/mod@v0.34.0 
 │                        │      ├ PkgName         : golang.org/x/mod 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/mod@v0.34.0 
-│                        │      │                  ╰ UID : 7bc3347667da86a5 
+│                        │      │                  ╰ UID : 9a22576f620db011 
 │                        │      ├ InstalledVersion: v0.34.0 
 │                        │      ├ FixedVersion    : 0.40.0 
 │                        │      ├ Status          : fixed 
@@ -2836,7 +2888,7 @@
 │                        │      ├ PkgID           : golang.org/x/mod@v0.34.0 
 │                        │      ├ PkgName         : golang.org/x/mod 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/mod@v0.34.0 
-│                        │      │                  ╰ UID : 7bc3347667da86a5 
+│                        │      │                  ╰ UID : 9a22576f620db011 
 │                        │      ├ InstalledVersion: v0.34.0 
 │                        │      ├ FixedVersion    : 0.40.0 
 │                        │      ├ Status          : fixed 
@@ -2903,7 +2955,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -2978,7 +3030,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -3050,7 +3102,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.53.0 
 │                        │      ├ Status          : fixed 
@@ -3245,7 +3297,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.57.0 
 │                        │      ├ Status          : fixed 
@@ -3386,7 +3438,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:51194            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:51341            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:52826            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:54274            
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:53374            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:53412            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:53413            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:53415            
@@ -3431,11 +3483,11 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:65851            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:65886            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:66016            
-│                        │      │                  https://bugzilla.redhat.com/2515838                         
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:66022            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:66350            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:66432            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:67149            
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2467809         
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:67159            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:67160            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:67287            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:67319            
@@ -3539,7 +3591,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.56.0 
 │                        │      ├ Status          : fixed 
@@ -3593,7 +3645,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -3650,7 +3702,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -3743,7 +3795,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -3792,7 +3844,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -3867,7 +3919,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -3918,7 +3970,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -4001,7 +4053,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94444 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94447 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94448 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
+│                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
 │                        │      │                  https://errata.almalinux.org/9/ALSA-2026-86196.html           
@@ -4028,7 +4080,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -4136,7 +4188,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -4243,7 +4295,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -4350,7 +4402,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.52.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.52.0 
-│                        │      │                  ╰ UID : 102fb6fd6cffd352 
+│                        │      │                  ╰ UID : 3758117a49f376b1 
 │                        │      ├ InstalledVersion: v0.52.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -4410,7 +4462,7 @@
 │                        │      ├ PkgID           : golang.org/x/sys@v0.42.0 
 │                        │      ├ PkgName         : golang.org/x/sys 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/sys@v0.42.0 
-│                        │      │                  ╰ UID : cc8768e4de3a328a 
+│                        │      │                  ╰ UID : a16430aa00bcf91b 
 │                        │      ├ InstalledVersion: v0.42.0 
 │                        │      ├ FixedVersion    : 0.44.0 
 │                        │      ├ Status          : fixed 
@@ -4454,7 +4506,7 @@
 │                        │      ├ PkgID           : golang.org/x/text@v0.35.0 
 │                        │      ├ PkgName         : golang.org/x/text 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/text@v0.35.0 
-│                        │      │                  ╰ UID : 85e39efdc0e26385 
+│                        │      │                  ╰ UID : 1aeab83e6a46a5b7 
 │                        │      ├ InstalledVersion: v0.35.0 
 │                        │      ├ FixedVersion    : 0.41.0 
 │                        │      ├ Status          : fixed 
@@ -4504,7 +4556,7 @@
 │                        │      ├ PkgID           : golang.org/x/text@v0.35.0 
 │                        │      ├ PkgName         : golang.org/x/text 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/text@v0.35.0 
-│                        │      │                  ╰ UID : 85e39efdc0e26385 
+│                        │      │                  ╰ UID : 1aeab83e6a46a5b7 
 │                        │      ├ InstalledVersion: v0.35.0 
 │                        │      ├ FixedVersion    : 0.39.0 
 │                        │      ├ Status          : fixed 
@@ -4595,7 +4647,7 @@
 │                        │      ├ PkgID           : google.golang.org/grpc@v1.80.0 
 │                        │      ├ PkgName         : google.golang.org/grpc 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/google.golang.org/grpc@v1.80.0 
-│                        │      │                  ╰ UID : fe2a385efcc3ea26 
+│                        │      │                  ╰ UID : 4f9c46cbdc1674c4 
 │                        │      ├ InstalledVersion: v1.80.0 
 │                        │      ├ FixedVersion    : 1.83.1 
 │                        │      ├ Status          : fixed 
@@ -4674,7 +4726,7 @@
 │                        │      ├ PkgID           : google.golang.org/grpc@v1.80.0 
 │                        │      ├ PkgName         : google.golang.org/grpc 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/google.golang.org/grpc@v1.80.0 
-│                        │      │                  ╰ UID : fe2a385efcc3ea26 
+│                        │      │                  ╰ UID : 4f9c46cbdc1674c4 
 │                        │      ├ InstalledVersion: v1.80.0 
 │                        │      ├ FixedVersion    : 1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3,
 │                        │      │                   1.85.0-dev.0.20260825072537-93e31b48545e 
@@ -4773,7 +4825,7 @@
 │                        │      ├ PkgID           : google.golang.org/grpc@v1.80.0 
 │                        │      ├ PkgName         : google.golang.org/grpc 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/google.golang.org/grpc@v1.80.0 
-│                        │      │                  ╰ UID : fe2a385efcc3ea26 
+│                        │      │                  ╰ UID : 4f9c46cbdc1674c4 
 │                        │      ├ InstalledVersion: v1.80.0 
 │                        │      ├ FixedVersion    : 1.82.1 
 │                        │      ├ Status          : fixed 
@@ -4909,7 +4961,7 @@
 │                        │      ├ PkgID           : google.golang.org/grpc@v1.80.0 
 │                        │      ├ PkgName         : google.golang.org/grpc 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/google.golang.org/grpc@v1.80.0 
-│                        │      │                  ╰ UID : fe2a385efcc3ea26 
+│                        │      │                  ╰ UID : 4f9c46cbdc1674c4 
 │                        │      ├ InstalledVersion: v1.80.0 
 │                        │      ├ FixedVersion    : 1.83.1 
 │                        │      ├ Status          : fixed 
@@ -5647,12 +5699,12 @@
 │                        │      │                  https://errata.almalinux.org/9/ALSA-2026-98449.html           
 │                        │      │                  https://errata.rockylinux.org/RLSA-2026:98479                 
 │                        │      │                  https://go.dev/cl/807100                                      
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:40945              
+│                        │      │                  https://go.dev/issue/80435                                    
 │                        │      │                  https://groups.google.com/g/golang-announce/c/94pEornpRlI     
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-56858.html              
 │                        │      │                  https://linux.oracle.com/errata/ELSA-2026-98579.html          
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-56858               
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:52391              
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-6091                          
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-56858               
 │                        │      │                  
 │                        │      ├ PublishedDate   : 2026-08-13T22:17:22.207Z 
@@ -6054,11 +6106,11 @@
 │                        │      │                            ╰ V3Score : 7.5 
 │                        │      ├ References                                                                     
 │                        │      │                  ──────────────────────────────────────────────────────────────
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:22959              
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:93617              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:98479              
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-78669         
 │                        │      │                  https://bugzilla.redhat.com/2548334                           
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:22961              
+│                        │      │                  https://bugzilla.redhat.com/2548336                           
 │                        │      │                  https://bugzilla.redhat.com/2548341                           
 │                        │      │                  https://bugzilla.redhat.com/2548344                           
 │                        │      │                  https://bugzilla.redhat.com/2556068                           
@@ -6356,7 +6408,7 @@
 │                        │      │                  https://bugzilla.redhat.com/2548344                           
 │                        │      │                  https://bugzilla.redhat.com/2556068                           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548335           
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:49600              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548337           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548338           
@@ -7163,9 +7215,9 @@
 │                        │      │                  ─────────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:102586            
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-97054        
-│                        │      │                  https://bugzilla.redhat.com/2571442                          
-│                        │      │                  https://bugzilla.redhat.com/2571443                          
-│                        │      │                  https://bugzilla.redhat.com/2571444                          
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336          
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548337          
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548338          
 │                        │      │                  https://bugzilla.redhat.com/2571445                          
 │                        │      │                  https://bugzilla.redhat.com/2571446                          
 │                        │      │                  https://bugzilla.redhat.com/2571447                          
@@ -7769,58 +7821,58 @@
 │                        │      │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                        │      │                            │           :N/A:H 
 │                        │      │                            ╰ V3Score : 7.5 
-│                        │      ├ References                                                                     
-│                        │      │                  ──────────────────────────────────────────────────────────────
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
-│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-78659         
-│                        │      │                  https://bugzilla.redhat.com/2548334                           
-│                        │      │                  https://bugzilla.redhat.com/2548336                           
-│                        │      │                  https://bugzilla.redhat.com/2548344                           
-│                        │      │                  https://bugzilla.redhat.com/2556068                           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548335           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548337           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548338           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548339           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548340           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548341           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548342           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548343           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548344           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548345           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548346           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548347           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
-│                        │      │                  https://creativecommons.org/licenses/by/4.0/                  
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56866 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78659 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78660 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78663 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78667 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94439 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94440 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94444 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94447 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94448 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
-│                        │      │                  https://errata.almalinux.org/9/ALSA-2026-86196.html           
-│                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
-│                        │      │                  https://github.com/golang/go/issues/81857                     
-│                        │      │                  https://go.dev/cl/847185                                      
-│                        │      │                  https://go.dev/cl/847314                                      
-│                        │      │                  https://go.dev/issue/81857                                    
-│                        │      │                  https://groups.google.com/g/golang-announce/c/U2fTuyDJznI     
-│                        │      │                  https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs     
-│                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78659               
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-6603                          
-│                        │      │                  https://ubuntu.com/security/notices/USN-8935-1                
-│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-78659               
-│                        │      │                  https://www.openwall.com/lists/oss-security/2026/10/08/9      
+│                        │      ├ References       ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
+│                        │      │                  ...
 │                        │      │                  
 │                        │      ├ PublishedDate   : 2026-10-08T23:17:03.27Z 
 │                        │      ╰ LastModifiedDate: 2026-10-09T16:35:35.9Z 
@@ -8397,7 +8449,7 @@
 │                        │      ├ PkgID           : github.com/cilium/ebpf@v0.17.3 
 │                        │      ├ PkgName         : github.com/cilium/ebpf 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/cilium/ebpf@v0.17.3 
-│                        │      │                  ╰ UID : 3b9eacc26e1b3881 
+│                        │      │                  ╰ UID : 5b5943a1570b9df 
 │                        │      ├ InstalledVersion: v0.17.3 
 │                        │      ├ FixedVersion    : 0.22.0 
 │                        │      ├ Status          : fixed 
@@ -8485,7 +8537,7 @@
 │                        │      ├ PkgID           : go.opentelemetry.io/otel/trace@v1.46.0 
 │                        │      ├ PkgName         : go.opentelemetry.io/otel/trace 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.46.0 
-│                        │      │                  ╰ UID : c83175571daf605d 
+│                        │      │                  ╰ UID : f862b229dad6d4ac 
 │                        │      ├ InstalledVersion: v1.46.0 
 │                        │      ├ FixedVersion    : 1.47.0 
 │                        │      ├ Status          : fixed 
@@ -8566,7 +8618,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : 786d1dfd0d7875a5 
+│                        │      │                  ╰ UID : 4cfedd165897f351 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -8623,7 +8675,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : 786d1dfd0d7875a5 
+│                        │      │                  ╰ UID : 4cfedd165897f351 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -8716,7 +8768,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : 786d1dfd0d7875a5 
+│                        │      │                  ╰ UID : 4cfedd165897f351 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -8826,7 +8878,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : 786d1dfd0d7875a5 
+│                        │      │                  ╰ UID : 4cfedd165897f351 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -8934,7 +8986,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : 786d1dfd0d7875a5 
+│                        │      │                  ╰ UID : 4cfedd165897f351 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -9041,7 +9093,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : 786d1dfd0d7875a5 
+│                        │      │                  ╰ UID : 4cfedd165897f351 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -9148,7 +9200,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : 786d1dfd0d7875a5 
+│                        │      │                  ╰ UID : 4cfedd165897f351 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -9392,7 +9444,7 @@
 │                        │      ├ PkgName         : github.com/docker/cli 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/docker/cli@v28.0.2%2Bincompati
 │                        │      │                  │       ble 
-│                        │      │                  ╰ UID : 88851239871c0131 
+│                        │      │                  ╰ UID : 4f8bd6b64bbecfda 
 │                        │      ├ InstalledVersion: v28.0.2+incompatible 
 │                        │      ├ FixedVersion    : 29.2.0 
 │                        │      ├ Status          : fixed 
@@ -9467,7 +9519,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://security.access.redhat.com/data/csaf/v2/vex/2025/cve
 │                        │      │                  -2025-15558.json                                            
-│                        │      │                  CWE-476                                                     
+│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2025-15558             
 │                        │      │                                                                              
 │                        │      │                  https://www.zerodayinitiative.com/advisories/ZDI-CAN-28304  
 │                        │      │                                                                              
@@ -9485,7 +9537,7 @@
 │                        │      ├ PkgName         : github.com/docker/docker 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/docker/docker@v28.0.4%2Bincomp
 │                        │      │                  │       atible 
-│                        │      │                  ╰ UID : 55fb5abb1612e962 
+│                        │      │                  ╰ UID : 5c339878823561e5 
 │                        │      ├ InstalledVersion: v28.0.4+incompatible 
 │                        │      ├ Status          : affected 
 │                        │      ├ Layer            ╭ Digest: sha256:5f01173da442c056c8467998fb929bd914e7b87cc44
@@ -9521,9 +9573,9 @@
 │                        │      │                   endpoint, and avoiding piping compressed archives into
 │                        │      │                   containers created from untrusted images 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ CweIDs                  
-│                        │      │                  ───────
-│                        │      │                  CWE-427
+│                        │      ├ CweIDs                       
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-5026
 │                        │      │                  
 │                        │      ├ VendorSeverity   ╭ alma       : 3 
 │                        │      │                  ├ amazon     : 3 
@@ -9586,7 +9638,7 @@
 │                        │      ├ PkgName         : github.com/docker/docker 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/docker/docker@v28.0.4%2Bincomp
 │                        │      │                  │       atible 
-│                        │      │                  ╰ UID : 55fb5abb1612e962 
+│                        │      │                  ╰ UID : 5c339878823561e5 
 │                        │      ├ InstalledVersion: v28.0.4+incompatible 
 │                        │      ├ Status          : affected 
 │                        │      ├ Layer            ╭ Digest: sha256:5f01173da442c056c8467998fb929bd914e7b87cc44
@@ -9655,7 +9707,7 @@
 │                        │      ├ PkgName         : github.com/docker/docker 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/docker/docker@v28.0.4%2Bincomp
 │                        │      │                  │       atible 
-│                        │      │                  ╰ UID : 55fb5abb1612e962 
+│                        │      │                  ╰ UID : 5c339878823561e5 
 │                        │      ├ InstalledVersion: v28.0.4+incompatible 
 │                        │      ├ FixedVersion    : 29.3.1 
 │                        │      ├ Status          : fixed 
@@ -9730,13 +9782,13 @@
 │                        ├ [4]  ╭ VulnerabilityID : CVE-2026-41568 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
-│                        │      │                  GHSA-vp62-88p7-qqf5
+│                        │      │                  GO-2026-6179       
 │                        │      │                  
 │                        │      ├ PkgID           : github.com/docker/docker@v28.0.4+incompatible 
 │                        │      ├ PkgName         : github.com/docker/docker 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/docker/docker@v28.0.4%2Bincomp
 │                        │      │                  │       atible 
-│                        │      │                  ╰ UID : 55fb5abb1612e962 
+│                        │      │                  ╰ UID : 5c339878823561e5 
 │                        │      ├ InstalledVersion: v28.0.4+incompatible 
 │                        │      ├ Status          : affected 
 │                        │      ├ Layer            ╭ Digest: sha256:5f01173da442c056c8467998fb929bd914e7b87cc44
@@ -9797,7 +9849,7 @@
 │                        │      ├ PkgID           : github.com/go-viper/mapstructure/v2@v2.2.1 
 │                        │      ├ PkgName         : github.com/go-viper/mapstructure/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/go-viper/mapstructure/v2@v2.2.1 
-│                        │      │                  ╰ UID : 1b295759ac036b69 
+│                        │      │                  ╰ UID : 91ad7b3c8534eae6 
 │                        │      ├ InstalledVersion: v2.2.1 
 │                        │      ├ FixedVersion    : 2.4.0 
 │                        │      ├ Status          : fixed 
@@ -9861,7 +9913,7 @@
 │                        │      ├ PkgID           : github.com/go-viper/mapstructure/v2@v2.2.1 
 │                        │      ├ PkgName         : github.com/go-viper/mapstructure/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/go-viper/mapstructure/v2@v2.2.1 
-│                        │      │                  ╰ UID : 1b295759ac036b69 
+│                        │      │                  ╰ UID : 91ad7b3c8534eae6 
 │                        │      ├ InstalledVersion: v2.2.1 
 │                        │      ├ FixedVersion    : 2.3.0 
 │                        │      ├ Status          : fixed 
@@ -9970,7 +10022,7 @@
 │                        │      ├ PkgID           : github.com/klauspost/compress@v1.18.0 
 │                        │      ├ PkgName         : github.com/klauspost/compress 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/klauspost/compress@v1.18.0 
-│                        │      │                  ╰ UID : fb23dceed2845687 
+│                        │      │                  ╰ UID : 1824d9fc4b003027 
 │                        │      ├ InstalledVersion: v1.18.0 
 │                        │      ├ FixedVersion    : 1.18.7 
 │                        │      ├ Status          : fixed 
@@ -10040,7 +10092,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -10115,7 +10167,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -10187,7 +10239,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.53.0 
 │                        │      ├ Status          : fixed 
@@ -10382,7 +10434,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.57.0 
 │                        │      ├ Status          : fixed 
@@ -10637,7 +10689,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://go.dev/cl/796421                                    
 │                        │      │                                                                              
-│                        │      │                  https://go.dev/issue/78760                                  
+│                        │      │                  https://errata.rockylinux.org/RLSA-2026:69293               
 │                        │      │                                                                              
 │                        │      │                  https://groups.google.com/g/golang-announce/c/94pEornpRlI   
 │                        │      │                                                                              
@@ -10676,7 +10728,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.56.0 
 │                        │      ├ Status          : fixed 
@@ -10730,7 +10782,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -10787,7 +10839,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -10880,7 +10932,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.38.0 
 │                        │      ├ Status          : fixed 
@@ -10954,7 +11006,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.45.0 
 │                        │      ├ Status          : fixed 
@@ -11008,12 +11060,12 @@
 │                        ├ [17] ╭ VulnerabilityID : CVE-2025-58190 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
-│                        │      │                  GO-2026-4441
+│                        │      │                  GO-2026-5024
 │                        │      │                  
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.45.0 
 │                        │      ├ Status          : fixed 
@@ -11076,7 +11128,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -11125,7 +11177,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -11200,7 +11252,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -11251,7 +11303,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -11361,7 +11413,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -11469,7 +11521,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -11576,7 +11628,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -11683,7 +11735,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.37.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.37.0 
-│                        │      │                  ╰ UID : 5b14e468f8bbca73 
+│                        │      │                  ╰ UID : e2b66fd9a4e3dd52 
 │                        │      ├ InstalledVersion: v0.37.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -11743,7 +11795,7 @@
 │                        │      ├ PkgID           : golang.org/x/sys@v0.31.0 
 │                        │      ├ PkgName         : golang.org/x/sys 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/sys@v0.31.0 
-│                        │      │                  ╰ UID : 9877182d70cd79f1 
+│                        │      │                  ╰ UID : ab7c56ba52d53a6c 
 │                        │      ├ InstalledVersion: v0.31.0 
 │                        │      ├ FixedVersion    : 0.44.0 
 │                        │      ├ Status          : fixed 
@@ -11787,7 +11839,7 @@
 │                        │      ├ PkgID           : golang.org/x/text@v0.23.0 
 │                        │      ├ PkgName         : golang.org/x/text 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/text@v0.23.0 
-│                        │      │                  ╰ UID : 11b54728311e29b0 
+│                        │      │                  ╰ UID : cf45f2dbcde266f3 
 │                        │      ├ InstalledVersion: v0.23.0 
 │                        │      ├ FixedVersion    : 0.41.0 
 │                        │      ├ Status          : fixed 
@@ -11837,7 +11889,7 @@
 │                        │      ├ PkgID           : golang.org/x/text@v0.23.0 
 │                        │      ├ PkgName         : golang.org/x/text 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/text@v0.23.0 
-│                        │      │                  ╰ UID : 11b54728311e29b0 
+│                        │      │                  ╰ UID : cf45f2dbcde266f3 
 │                        │      ├ InstalledVersion: v0.23.0 
 │                        │      ├ FixedVersion    : 0.39.0 
 │                        │      ├ Status          : fixed 
@@ -12954,9 +13006,9 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:11704            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:11711            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:11712            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196            
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:11863            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:11881            
-│                        │      │                  https://bugzilla.redhat.com/2548334                         
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:14162            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:14200            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:14391            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:15980            
@@ -13409,7 +13461,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37387            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:42644            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:43692            
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548343         
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:49702            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:49712            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:50205            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54274            
@@ -13522,7 +13574,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://security.access.redhat.com/data/csaf/v2/vex/2026/cve
 │                        │      │                  -2026-33814.json                                            
-│                        │      │                  https://ubuntu.com/security/notices/USN-8430-1              
+│                        │      │                  CWE-1386                                                    
 │                        │      │                                                                              
 │                        │      │                  https://ubuntu.com/security/notices/USN-8471-1              
 │                        │      │                                                                              
@@ -14105,8 +14157,8 @@
 │                        │      │                                                                              
 │                        │      │                  https://errata.rockylinux.org/RLSA-2026:65886               
 │                        │      │                                                                              
-│                        │      │                  https://go.dev/cl/767220                                    
-│                        │      │                                                                              
+│                        │      │                  https://github.com/containerd/containerd/commit/2455fec2f7bf
+│                        │      │                  a63adb1f993c63ba0cea9cdedb8c                                
 │                        │      │                  https://go.dev/cl/796421                                    
 │                        │      │                                                                              
 │                        │      │                  https://go.dev/issue/78760                                  
@@ -17322,7 +17374,7 @@
 │                        │     ├ PkgID           : golang.org/x/crypto@v0.58.0 
 │                        │     ├ PkgName         : golang.org/x/crypto 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.58.0 
-│                        │     │                  ╰ UID : b91331781fa43a2d 
+│                        │     │                  ╰ UID : 8ae8e74d53874eb1 
 │                        │     ├ InstalledVersion: v0.58.0 
 │                        │     ├ FixedVersion    : 0.58.1-0.20261009181718-2f1f834330b2 
 │                        │     ├ Status          : fixed 
@@ -17361,7 +17413,7 @@
 │                        │     ├ PkgID           : golang.org/x/net@v0.60.0 
 │                        │     ├ PkgName         : golang.org/x/net 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.60.0 
-│                        │     │                  ╰ UID : f9272d245c8c3bd9 
+│                        │     │                  ╰ UID : c886cae2c58871 
 │                        │     ├ InstalledVersion: v0.60.0 
 │                        │     ├ FixedVersion    : 0.62.0 
 │                        │     ├ Status          : fixed 
@@ -17401,7 +17453,7 @@
 │                        │     │                  ─────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/security/cve/CVE-2026-78661    
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-78661           
-│                        │     │                  https://go.dev/cl/849365                                 
+│                        │     │                  https://access.redhat.com/errata/RHSA-2026:36319         
 │                        │     │                  https://go.dev/issue/82224                               
 │                        │     │                  https://groups.google.com/g/golang-announce/c/sqrs2vTx_Xs
 │                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78661          
@@ -17418,7 +17470,7 @@
 │                        │     ├ PkgID           : golang.org/x/net@v0.60.0 
 │                        │     ├ PkgName         : golang.org/x/net 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.60.0 
-│                        │     │                  ╰ UID : f9272d245c8c3bd9 
+│                        │     │                  ╰ UID : c886cae2c58871 
 │                        │     ├ InstalledVersion: v0.60.0 
 │                        │     ├ FixedVersion    : 0.62.0 
 │                        │     ├ Status          : fixed 
@@ -17459,7 +17511,7 @@
 │                        │     │                           ╰ V3Score : 6.1 
 │                        │     ├ References                                                                
 │                        │     │                  ─────────────────────────────────────────────────────────
-│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-97045    
+│                        │     │                  GO-2026-6860                                             
 │                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97045           
 │                        │     │                  https://go.dev/cl/855121                                 
 │                        │     │                  https://go.dev/issue/82622                               
@@ -17660,7 +17712,7 @@
 │                        │      ├ PkgID           : github.com/containerd/containerd/v2@v2.4.1 
 │                        │      ├ PkgName         : github.com/containerd/containerd/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/containerd/containerd/v2@v2.4.1 
-│                        │      │                  ╰ UID : 568f359c66550d09 
+│                        │      │                  ╰ UID : fc92d10614bfecf6 
 │                        │      ├ InstalledVersion: v2.4.1 
 │                        │      ├ FixedVersion    : 2.2.10, 2.3.7, 2.4.2 
 │                        │      ├ Status          : fixed 
@@ -17737,7 +17789,7 @@
 │                        │      ├ PkgID           : github.com/go-jose/go-jose/v4@v4.1.5 
 │                        │      ├ PkgName         : github.com/go-jose/go-jose/v4 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/go-jose/go-jose/v4@v4.1.5 
-│                        │      │                  ╰ UID : 762b74d85128aa96 
+│                        │      │                  ╰ UID : c3903fa3def2e375 
 │                        │      ├ InstalledVersion: v4.1.5 
 │                        │      ├ FixedVersion    : 4.1.6 
 │                        │      ├ Status          : fixed 
@@ -17795,8 +17847,8 @@
 │                        │      │                  mgcc-cww5-fp2q                                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-116587            
 │                        │      │                                                                              
-│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-116587            
-│                        │      │                                                                              
+│                        │      │                  https://github.com/sigstore/fulcio/security/advisories/GHSA-
+│                        │      │                  f5mr-q85p-6hh6                                              
 │                        │      │                  
 │                        │      ├ PublishedDate   : 2026-10-26T22:16:55.193Z 
 │                        │      ╰ LastModifiedDate: 2026-10-27T15:16:40.99Z 
@@ -17808,7 +17860,7 @@
 │                        │      ├ PkgID           : go.opentelemetry.io/otel/trace@v1.46.0 
 │                        │      ├ PkgName         : go.opentelemetry.io/otel/trace 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.46.0 
-│                        │      │                  ╰ UID : 3f9d05d32d89e9a2 
+│                        │      │                  ╰ UID : 9ea3f202ad468767 
 │                        │      ├ InstalledVersion: v1.46.0 
 │                        │      ├ FixedVersion    : 1.47.0 
 │                        │      ├ Status          : fixed 
@@ -17885,7 +17937,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.57.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.57.0 
-│                        │      │                  ╰ UID : 163fb8436987cb47 
+│                        │      │                  ╰ UID : c56cb56850fd7df7 
 │                        │      ├ InstalledVersion: v0.57.0 
 │                        │      ├ FixedVersion    : 0.58.1-0.20261009181718-2f1f834330b2 
 │                        │      ├ Status          : fixed 
@@ -17924,7 +17976,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.59.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-│                        │      │                  ╰ UID : 70de0f9b831288f6 
+│                        │      │                  ╰ UID : d268ba350d82c7dd 
 │                        │      ├ InstalledVersion: v0.59.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -17981,7 +18033,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.59.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-│                        │      │                  ╰ UID : 70de0f9b831288f6 
+│                        │      │                  ╰ UID : d268ba350d82c7dd 
 │                        │      ├ InstalledVersion: v0.59.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -18074,7 +18126,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.59.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-│                        │      │                  ╰ UID : 70de0f9b831288f6 
+│                        │      │                  ╰ UID : d268ba350d82c7dd 
 │                        │      ├ InstalledVersion: v0.59.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -18152,7 +18204,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78663 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78667 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
-│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-39832         
+│                        │      │                  CWE-770                                                       
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94440 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94444 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94447 
@@ -18184,7 +18236,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.59.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-│                        │      │                  ╰ UID : 70de0f9b831288f6 
+│                        │      │                  ╰ UID : d268ba350d82c7dd 
 │                        │      ├ InstalledVersion: v0.59.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -18292,7 +18344,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.59.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-│                        │      │                  ╰ UID : 70de0f9b831288f6 
+│                        │      │                  ╰ UID : d268ba350d82c7dd 
 │                        │      ├ InstalledVersion: v0.59.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -18399,7 +18451,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.59.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-│                        │      │                  ╰ UID : 70de0f9b831288f6 
+│                        │      │                  ╰ UID : d268ba350d82c7dd 
 │                        │      ├ InstalledVersion: v0.59.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -18494,7 +18546,7 @@
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97032               
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-6617                          
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97032               
-│                        │      │                  https://www.openwall.com/lists/oss-security/2026/10/08/9      
+│                        │      │                  CWE-770                                                       
 │                        │      │                  
 │                        │      ├ PublishedDate   : 2026-10-08T23:17:06.213Z 
 │                        │      ╰ LastModifiedDate: 2026-10-15T16:18:24.967Z 
@@ -18506,7 +18558,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.59.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-│                        │      │                  ╰ UID : 70de0f9b831288f6 
+│                        │      │                  ╰ UID : d268ba350d82c7dd 
 │                        │      ├ InstalledVersion: v0.59.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -19102,7 +19154,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
 │                        │      │                  https://errata.almalinux.org/9/ALSA-2026-86196.html           
-│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-46598         
+│                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
 │                        │      │                  https://github.com/golang/go/issues/81857                     
 │                        │      │                  https://go.dev/cl/847185                                      
 │                        │      │                  https://go.dev/cl/847314                                      
@@ -19999,7 +20051,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.43.0 
 │                        │      ├ Status          : fixed 
@@ -20067,7 +20119,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -20158,7 +20210,7 @@
 │                        │      │                  https://go.dev/cl/781621                                    
 │                        │      │                  https://go.dev/issue/79562                                  
 │                        │      │                  https://groups.google.com/g/golang-announce/c/a082jnz-LvI   
-│                        │      │                  https://bugzilla.redhat.com/2571442                         
+│                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-39828             
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-5014                        
 │                        │      │                  https://security.access.redhat.com/data/csaf/v2/vex/2026/cve
 │                        │      │                  -2026-39828.json                                            
@@ -20175,7 +20227,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -20225,7 +20277,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36207            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36319            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36625            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:36648            
+│                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78661             
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36651            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36796            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36797            
@@ -20236,7 +20288,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37123            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37268            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37271            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:37272            
+│                        │      │                  CWE-347                                                     
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37278            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37286            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37296            
@@ -20349,7 +20401,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -20394,7 +20446,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:35833            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36199            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36207            
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-6860                        
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:36319            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36625            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36648            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36651            
@@ -20523,7 +20575,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -20591,7 +20643,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -20719,7 +20771,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -20853,7 +20905,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -21001,7 +21053,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -21065,7 +21117,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -21125,7 +21177,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.45.0 
 │                        │      ├ Status          : fixed 
@@ -21176,7 +21228,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.45.0 
 │                        │      ├ Status          : fixed 
@@ -21242,7 +21294,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -21296,7 +21348,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -21367,7 +21419,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -21436,7 +21488,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.52.0 
 │                        │      ├ Status          : fixed 
@@ -21487,7 +21539,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.56.0 
 │                        │      ├ Status          : fixed 
@@ -21560,7 +21612,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.56.0 
 │                        │      ├ Status          : fixed 
@@ -21611,7 +21663,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.40.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.40.0 
-│                        │      │                  ╰ UID : 6c31890c8659e6ee 
+│                        │      │                  ╰ UID : 63ac733742d241fa 
 │                        │      ├ InstalledVersion: v0.40.0 
 │                        │      ├ FixedVersion    : 0.58.1-0.20261009181718-2f1f834330b2 
 │                        │      ├ Status          : fixed 
@@ -21650,7 +21702,7 @@
 │                        │      ├ PkgID           : golang.org/x/sys@v0.35.0 
 │                        │      ├ PkgName         : golang.org/x/sys 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/sys@v0.35.0 
-│                        │      │                  ╰ UID : 82bc48f3305209fd 
+│                        │      │                  ╰ UID : fecc63e1539eb3b2 
 │                        │      ├ InstalledVersion: v0.35.0 
 │                        │      ├ FixedVersion    : 0.44.0 
 │                        │      ├ Status          : fixed 
@@ -21694,7 +21746,7 @@
 │                        │      ├ PkgID           : oras.land/oras-go/v2@v2.6.0 
 │                        │      ├ PkgName         : oras.land/oras-go/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0 
-│                        │      │                  ╰ UID : 910005360997ed5a 
+│                        │      │                  ╰ UID : 53aa5dff8bb1591 
 │                        │      ├ InstalledVersion: v2.6.0 
 │                        │      ├ FixedVersion    : 2.6.1 
 │                        │      ├ Status          : fixed 
@@ -21761,7 +21813,7 @@
 │                        │      ├ PkgID           : oras.land/oras-go/v2@v2.6.0 
 │                        │      ├ PkgName         : oras.land/oras-go/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0 
-│                        │      │                  ╰ UID : 910005360997ed5a 
+│                        │      │                  ╰ UID : 53aa5dff8bb1591 
 │                        │      ├ InstalledVersion: v2.6.0 
 │                        │      ├ FixedVersion    : 2.6.2 
 │                        │      ├ Status          : fixed 
@@ -21835,7 +21887,7 @@
 │                        │      ├ PkgID           : oras.land/oras-go/v2@v2.6.0 
 │                        │      ├ PkgName         : oras.land/oras-go/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0 
-│                        │      │                  ╰ UID : 910005360997ed5a 
+│                        │      │                  ╰ UID : 53aa5dff8bb1591 
 │                        │      ├ InstalledVersion: v2.6.0 
 │                        │      ├ FixedVersion    : 2.6.2 
 │                        │      ├ Status          : fixed 
@@ -21908,7 +21960,7 @@
 │                        │      ├ PkgID           : oras.land/oras-go/v2@v2.6.0 
 │                        │      ├ PkgName         : oras.land/oras-go/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0 
-│                        │      │                  ╰ UID : 910005360997ed5a 
+│                        │      │                  ╰ UID : 53aa5dff8bb1591 
 │                        │      ├ InstalledVersion: v2.6.0 
 │                        │      ├ FixedVersion    : 2.6.1 
 │                        │      ├ Status          : fixed 
@@ -21974,7 +22026,7 @@
 │                        │      ├ PkgID           : oras.land/oras-go/v2@v2.6.0 
 │                        │      ├ PkgName         : oras.land/oras-go/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0 
-│                        │      │                  ╰ UID : 910005360997ed5a 
+│                        │      │                  ╰ UID : 53aa5dff8bb1591 
 │                        │      ├ InstalledVersion: v2.6.0 
 │                        │      ├ FixedVersion    : 2.6.2 
 │                        │      ├ Status          : fixed 
@@ -22045,7 +22097,7 @@
 │                        │      ├ PkgID           : oras.land/oras-go/v2@v2.6.0 
 │                        │      ├ PkgName         : oras.land/oras-go/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0 
-│                        │      │                  ╰ UID : 910005360997ed5a 
+│                        │      │                  ╰ UID : 53aa5dff8bb1591 
 │                        │      ├ InstalledVersion: v2.6.0 
 │                        │      ├ FixedVersion    : 2.6.1 
 │                        │      ├ Status          : fixed 
@@ -22420,7 +22472,7 @@
 │                        │      ├ PkgID           : oras.land/oras-go/v2@v2.6.0 
 │                        │      ├ PkgName         : oras.land/oras-go/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0 
-│                        │      │                  ╰ UID : 910005360997ed5a 
+│                        │      │                  ╰ UID : 53aa5dff8bb1591 
 │                        │      ├ InstalledVersion: v2.6.0 
 │                        │      ├ FixedVersion    : 2.6.1 
 │                        │      ├ Status          : fixed 
@@ -22733,7 +22785,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36797            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36808            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:36820            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:36883            
+│                        │      │                  https://bugzilla.redhat.com/2515815                         
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37387            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37435            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:37436            
@@ -22923,7 +22975,7 @@
 │                        │      │                  -2026-39821.json                                            
 │                        │      │                  https://ubuntu.com/security/notices/USN-8416-1              
 │                        │      │                                                                              
-│                        │      │                  https://ubuntu.com/security/notices/USN-8883-1              
+│                        │      │                  CWE-81                                                      
 │                        │      │                                                                              
 │                        │      │                  https://ubuntu.com/security/notices/USN-8883-2              
 │                        │      │                                                                              
@@ -26090,7 +26142,7 @@
 │                        │      │                            ╰ V3Score : 5.3 
 │                        │      ├ References                                                                     
 │                        │      │                  ──────────────────────────────────────────────────────────────
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:97644              
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-78663         
 │                        │      │                  https://bugzilla.redhat.com/2548334                           
 │                        │      │                  https://bugzilla.redhat.com/2548336                           
@@ -26934,7 +26986,49 @@
        ├ Class          : lang-pkgs 
        ├ Type           : gobinary 
        ├ Packages        
-       ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-95839 
+       ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : GHSA-8r27-mm5g-38ww 
+                         │      ├ PkgID           : github.com/blakesmith/ar@v0.0.0-20190502131153-809d4375e1fb 
+                         │      ├ PkgName         : github.com/blakesmith/ar 
+                         │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/blakesmith/ar@v0.0.0-201905021
+                         │      │                  │       31153-809d4375e1fb 
+                         │      │                  ╰ UID : cd7822ab63c18b56 
+                         │      ├ InstalledVersion: v0.0.0-20190502131153-809d4375e1fb 
+                         │      ├ Status          : affected 
+                         │      ├ Layer            ╭ Digest: sha256:5f01173da442c056c8467998fb929bd914e7b87cc44
+                         │      │                  │         6cedca29e82d531683682 
+                         │      │                  ╰ DiffID: sha256:3fd004286b7dd873355eba4d28127a8e8ade50d39c6
+                         │      │                            ebce7c4a667c6ff7cc2fe 
+                         │      ├ SeveritySource  : ghsa 
+                         │      ├ PrimaryURL      : https://github.com/advisories/GHSA-8r27-mm5g-38ww 
+                         │      ├ DataSource       ╭ ID  : ghsa 
+                         │      │                  ├ Name: GitHub Security Advisory Go 
+                         │      │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+
+                         │      │                          ecosystem%3Ago 
+                         │      ├ Fingerprint     : sha256:1ab04fed8c38534a4db3449eaf563888967dab8eaea6624a39f5
+                         │      │                   5f6554dcff08 
+                         │      ├ Title           : blakesmith/ar: Denial of service through negative
+                         │      │                   archive-member size 
+                         │      ├ Description     : Reader.Next parses the 10-byte decimal size field of an
+                         │      │                   archive member header with strconv.ParseInt without
+                         │      │                   rejecting negative values. A header with a negative size
+                         │      │                   leaves the reader with a negative remaining byte count,
+                         │      │                   causing the subsequent call to Reader.Read to panic with a
+                         │      │                   slice bounds out of range error when slicing the caller's
+                         │      │                   buffer. 
+                         │      ├ Severity        : HIGH 
+                         │      ├ VendorSeverity   ─ ghsa: 3 
+                         │      ├ CVSS             ─ ghsa ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/
+                         │      │                         │           A:H 
+                         │      │                         ╰ V3Score : 7.5 
+                         │      ├ References                                                   
+                         │      │                  ────────────────────────────────────────────
+                         │      │                  https://github.com/blakesmith/ar            
+                         │      │                  https://github.com/blakesmith/ar/issues/16  
+                         │      │                  https://github.com/golang/vulndb/issues/6905
+                         │      │                  
+                         │      ├ PublishedDate   : 2026-12-01T01:27:06Z 
+                         │      ╰ LastModifiedDate: 2026-12-01T01:27:06Z 
+                         ├ [1]  ╭ VulnerabilityID : CVE-2026-95839 
                          │      ├ VendorIDs                           
                          │      │                  ───────────────────
                          │      │                  GHSA-vwhp-8p66-mq4f
@@ -26942,7 +27036,7 @@
                          │      ├ PkgID           : github.com/containerd/containerd/v2@v2.4.1 
                          │      ├ PkgName         : github.com/containerd/containerd/v2 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/containerd/containerd/v2@v2.4.1 
-                         │      │                  ╰ UID : 78956646e9631329 
+                         │      │                  ╰ UID : 33f74c6d87cf29da 
                          │      ├ InstalledVersion: v2.4.1 
                          │      ├ FixedVersion    : 2.2.10, 2.3.7, 2.4.2 
                          │      ├ Status          : fixed 
@@ -27011,7 +27105,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-11-16T20:19:20.417Z 
                          │      ╰ LastModifiedDate: 2026-11-18T16:18:17.823Z 
-                         ├ [1]  ╭ VulnerabilityID : CVE-2026-116587 
+                         ├ [2]  ╭ VulnerabilityID : CVE-2026-116587 
                          │      ├ VendorIDs                           
                          │      │                  ───────────────────
                          │      │                  GHSA-mgcc-cww5-fp2q
@@ -27019,7 +27113,7 @@
                          │      ├ PkgID           : github.com/go-jose/go-jose/v4@v4.1.5 
                          │      ├ PkgName         : github.com/go-jose/go-jose/v4 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/go-jose/go-jose/v4@v4.1.5 
-                         │      │                  ╰ UID : 89330f2a70264ba2 
+                         │      │                  ╰ UID : c05240585a8e193d 
                          │      ├ InstalledVersion: v4.1.5 
                          │      ├ FixedVersion    : 4.1.6 
                          │      ├ Status          : fixed 
@@ -27082,7 +27176,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-26T22:16:55.193Z 
                          │      ╰ LastModifiedDate: 2026-10-27T15:16:40.99Z 
-                         ├ [2]  ╭ VulnerabilityID : CVE-2026-128085 
+                         ├ [3]  ╭ VulnerabilityID : CVE-2026-128085 
                          │      ├ VendorIDs                           
                          │      │                  ───────────────────
                          │      │                  GHSA-q7gw-24fr-5p69
@@ -27090,7 +27184,7 @@
                          │      ├ PkgID           : go.opentelemetry.io/otel/sdk@v1.46.0 
                          │      ├ PkgName         : go.opentelemetry.io/otel/sdk 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/sdk@v1.46.0 
-                         │      │                  ╰ UID : 283bff82193ae4c9 
+                         │      │                  ╰ UID : 424596743aae628c 
                          │      ├ InstalledVersion: v1.46.0 
                          │      ├ FixedVersion    : 1.47.0 
                          │      ├ Status          : fixed 
@@ -27163,7 +27257,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-11-13T19:19:31.193Z 
                          │      ╰ LastModifiedDate: 2026-11-18T05:19:02.727Z 
-                         ├ [3]  ╭ VulnerabilityID : CVE-2026-128085 
+                         ├ [4]  ╭ VulnerabilityID : CVE-2026-128085 
                          │      ├ VendorIDs                           
                          │      │                  ───────────────────
                          │      │                  GHSA-q7gw-24fr-5p69
@@ -27171,7 +27265,7 @@
                          │      ├ PkgID           : go.opentelemetry.io/otel/trace@v1.46.0 
                          │      ├ PkgName         : go.opentelemetry.io/otel/trace 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.46.0 
-                         │      │                  ╰ UID : 3ec0d6d58084e7b2 
+                         │      │                  ╰ UID : 7f5853666fd9c3db 
                          │      ├ InstalledVersion: v1.46.0 
                          │      ├ FixedVersion    : 1.47.0 
                          │      ├ Status          : fixed 
@@ -27244,11 +27338,11 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-11-13T19:19:31.193Z 
                          │      ╰ LastModifiedDate: 2026-11-18T05:19:02.727Z 
-                         ├ [4]  ╭ VulnerabilityID : GO-2026-5932 
+                         ├ [5]  ╭ VulnerabilityID : GO-2026-5932 
                          │      ├ PkgID           : golang.org/x/crypto@v0.57.0 
                          │      ├ PkgName         : golang.org/x/crypto 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.57.0 
-                         │      │                  ╰ UID : 4c764679dd10576b 
+                         │      │                  ╰ UID : 3b48757f3a905a6b 
                          │      ├ InstalledVersion: v0.57.0 
                          │      ├ FixedVersion    : 0.58.1-0.20261009181718-2f1f834330b2 
                          │      ├ Status          : fixed 
@@ -27275,11 +27369,11 @@
                          │      ├ Severity        : UNKNOWN 
                          │      ╰ References                                           
                          │                         ────────────────────────────────────
-                         │                         https://go.dev/issue/44226          
+                         │                         CWE-1046                            
                          │                         https://go.dev/issue/81227          
                          │                         https://pkg.go.dev/vuln/GO-2026-5932
                          │                         
-                         ├ [5]  ╭ VulnerabilityID : CVE-2026-78661 
+                         ├ [6]  ╭ VulnerabilityID : CVE-2026-78661 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6860
@@ -27287,7 +27381,7 @@
                          │      ├ PkgID           : golang.org/x/net@v0.59.0 
                          │      ├ PkgName         : golang.org/x/net 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-                         │      │                  ╰ UID : e420e1b565562fd2 
+                         │      │                  ╰ UID : 3d574e6f04b513c1 
                          │      ├ InstalledVersion: v0.59.0 
                          │      ├ FixedVersion    : 0.62.0 
                          │      ├ Status          : fixed 
@@ -27336,7 +27430,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-27T22:18:05.93Z 
                          │      ╰ LastModifiedDate: 2026-11-04T17:17:37.673Z 
-                         ├ [6]  ╭ VulnerabilityID : CVE-2026-78669 
+                         ├ [7]  ╭ VulnerabilityID : CVE-2026-78669 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6611
@@ -27344,7 +27438,7 @@
                          │      ├ PkgID           : golang.org/x/net@v0.59.0 
                          │      ├ PkgName         : golang.org/x/net 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-                         │      │                  ╰ UID : e420e1b565562fd2 
+                         │      │                  ╰ UID : 3d574e6f04b513c1 
                          │      ├ InstalledVersion: v0.59.0 
                          │      ├ FixedVersion    : 0.60.0 
                          │      ├ Status          : fixed 
@@ -27429,7 +27523,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:04.01Z 
                          │      ╰ LastModifiedDate: 2026-10-09T17:16:49.857Z 
-                         ├ [7]  ╭ VulnerabilityID : CVE-2026-78659 
+                         ├ [8]  ╭ VulnerabilityID : CVE-2026-78659 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6603
@@ -27437,7 +27531,7 @@
                          │      ├ PkgID           : golang.org/x/net@v0.59.0 
                          │      ├ PkgName         : golang.org/x/net 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-                         │      │                  ╰ UID : e420e1b565562fd2 
+                         │      │                  ╰ UID : 3d574e6f04b513c1 
                          │      ├ InstalledVersion: v0.59.0 
                          │      ├ FixedVersion    : 0.60.0 
                          │      ├ Status          : fixed 
@@ -27539,7 +27633,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:03.27Z 
                          │      ╰ LastModifiedDate: 2026-10-09T16:35:35.9Z 
-                         ├ [8]  ╭ VulnerabilityID : CVE-2026-78660 
+                         ├ [9]  ╭ VulnerabilityID : CVE-2026-78660 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6610
@@ -27547,7 +27641,7 @@
                          │      ├ PkgID           : golang.org/x/net@v0.59.0 
                          │      ├ PkgName         : golang.org/x/net 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-                         │      │                  ╰ UID : e420e1b565562fd2 
+                         │      │                  ╰ UID : 3d574e6f04b513c1 
                          │      ├ InstalledVersion: v0.59.0 
                          │      ├ FixedVersion    : 0.60.0 
                          │      ├ Status          : fixed 
@@ -27647,7 +27741,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:03.51Z 
                          │      ╰ LastModifiedDate: 2026-10-09T17:16:49.243Z 
-                         ├ [9]  ╭ VulnerabilityID : CVE-2026-78663 
+                         ├ [10] ╭ VulnerabilityID : CVE-2026-78663 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6612
@@ -27655,7 +27749,7 @@
                          │      ├ PkgID           : golang.org/x/net@v0.59.0 
                          │      ├ PkgName         : golang.org/x/net 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-                         │      │                  ╰ UID : e420e1b565562fd2 
+                         │      │                  ╰ UID : 3d574e6f04b513c1 
                          │      ├ InstalledVersion: v0.59.0 
                          │      ├ FixedVersion    : 0.60.0 
                          │      ├ Status          : fixed 
@@ -27754,15 +27848,15 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:03.647Z 
                          │      ╰ LastModifiedDate: 2026-10-09T17:16:49.42Z 
-                         ├ [10] ╭ VulnerabilityID : CVE-2026-97032 
+                         ├ [11] ╭ VulnerabilityID : CVE-2026-97032 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
-                         │      │                  GO-2026-6617
+                         │      │                  GO-2026-6091
                          │      │                  
                          │      ├ PkgID           : golang.org/x/net@v0.59.0 
                          │      ├ PkgName         : golang.org/x/net 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-                         │      │                  ╰ UID : e420e1b565562fd2 
+                         │      │                  ╰ UID : 3d574e6f04b513c1 
                          │      ├ InstalledVersion: v0.59.0 
                          │      ├ FixedVersion    : 0.60.0 
                          │      ├ Status          : fixed 
@@ -27861,7 +27955,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:06.213Z 
                          │      ╰ LastModifiedDate: 2026-10-15T16:18:24.967Z 
-                         ├ [11] ╭ VulnerabilityID : CVE-2026-97045 
+                         ├ [12] ╭ VulnerabilityID : CVE-2026-97045 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6866
@@ -27869,7 +27963,7 @@
                          │      ├ PkgID           : golang.org/x/net@v0.59.0 
                          │      ├ PkgName         : golang.org/x/net 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.59.0 
-                         │      │                  ╰ UID : e420e1b565562fd2 
+                         │      │                  ╰ UID : 3d574e6f04b513c1 
                          │      ├ InstalledVersion: v0.59.0 
                          │      ├ FixedVersion    : 0.62.0 
                          │      ├ Status          : fixed 
@@ -27921,7 +28015,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-27T22:19:22.613Z 
                          │      ╰ LastModifiedDate: 2026-11-04T17:17:38.33Z 
-                         ├ [12] ╭ VulnerabilityID : CVE-2026-111943 
+                         ├ [13] ╭ VulnerabilityID : CVE-2026-111943 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6809
@@ -27995,7 +28089,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-21T01:17:20.797Z 
                          │      ╰ LastModifiedDate: 2026-10-30T13:18:28.74Z 
-                         ├ [13] ╭ VulnerabilityID : CVE-2026-78667 
+                         ├ [14] ╭ VulnerabilityID : CVE-2026-78667 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6609
@@ -28082,7 +28176,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:03.88Z 
                          │      ╰ LastModifiedDate: 2026-10-09T17:16:49.69Z 
-                         ├ [14] ╭ VulnerabilityID : CVE-2026-78669 
+                         ├ [15] ╭ VulnerabilityID : CVE-2026-78669 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6611
@@ -28175,7 +28269,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:04.01Z 
                          │      ╰ LastModifiedDate: 2026-10-09T17:16:49.857Z 
-                         ├ [15] ╭ VulnerabilityID : CVE-2026-97031 
+                         ├ [16] ╭ VulnerabilityID : CVE-2026-97031 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6607
@@ -28261,7 +28355,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:06.037Z 
                          │      ╰ LastModifiedDate: 2026-10-09T16:35:35.9Z 
-                         ├ [16] ╭ VulnerabilityID : CVE-2026-56866 
+                         ├ [17] ╭ VulnerabilityID : CVE-2026-56866 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6605
@@ -28370,7 +28464,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:01.62Z 
                          │      ╰ LastModifiedDate: 2026-10-09T16:35:35.9Z 
-                         ├ [17] ╭ VulnerabilityID : CVE-2026-78659 
+                         ├ [18] ╭ VulnerabilityID : CVE-2026-78659 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6603
@@ -28480,7 +28574,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:03.27Z 
                          │      ╰ LastModifiedDate: 2026-10-09T16:35:35.9Z 
-                         ├ [18] ╭ VulnerabilityID : CVE-2026-78660 
+                         ├ [19] ╭ VulnerabilityID : CVE-2026-78660 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6610
@@ -28588,7 +28682,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:03.51Z 
                          │      ╰ LastModifiedDate: 2026-10-09T17:16:49.243Z 
-                         ├ [19] ╭ VulnerabilityID : CVE-2026-78663 
+                         ├ [20] ╭ VulnerabilityID : CVE-2026-78663 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6612
@@ -28695,7 +28789,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:03.647Z 
                          │      ╰ LastModifiedDate: 2026-10-09T17:16:49.42Z 
-                         ├ [20] ╭ VulnerabilityID : CVE-2026-94439 
+                         ├ [21] ╭ VulnerabilityID : CVE-2026-94439 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6613
@@ -28800,7 +28894,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:04.76Z 
                          │      ╰ LastModifiedDate: 2026-10-09T17:16:50.703Z 
-                         ├ [21] ╭ VulnerabilityID : CVE-2026-94440 
+                         ├ [22] ╭ VulnerabilityID : CVE-2026-94440 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6608
@@ -28888,7 +28982,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:04.917Z 
                          │      ╰ LastModifiedDate: 2026-10-09T17:16:50.907Z 
-                         ├ [22] ╭ VulnerabilityID : CVE-2026-94448 
+                         ├ [23] ╭ VulnerabilityID : CVE-2026-94448 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6599
@@ -28984,7 +29078,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:05.3Z 
                          │      ╰ LastModifiedDate: 2026-10-15T16:18:24.327Z 
-                         ├ [23] ╭ VulnerabilityID : CVE-2026-97030 
+                         ├ [24] ╭ VulnerabilityID : CVE-2026-97030 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6600
@@ -29079,7 +29173,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:05.91Z 
                          │      ╰ LastModifiedDate: 2026-10-15T16:18:24.817Z 
-                         ├ [24] ╭ VulnerabilityID : CVE-2026-97032 
+                         ├ [25] ╭ VulnerabilityID : CVE-2026-97032 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6617
@@ -29186,7 +29280,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-10-08T23:17:06.213Z 
                          │      ╰ LastModifiedDate: 2026-10-15T16:18:24.967Z 
-                         ├ [25] ╭ VulnerabilityID : CVE-2026-97054 
+                         ├ [26] ╭ VulnerabilityID : CVE-2026-97054 
                          │      ├ VendorIDs                    
                          │      │                  ────────────
                          │      │                  GO-2026-6859
@@ -29291,7 +29385,7 @@
                          │      │                  
                          │      ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
                          │      ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
-                         ╰ [26] ╭ VulnerabilityID : CVE-2026-56857 
+                         ╰ [27] ╭ VulnerabilityID : CVE-2026-56857 
                                 ├ VendorIDs                    
                                 │                  ────────────
                                 │                  GO-2026-6604
