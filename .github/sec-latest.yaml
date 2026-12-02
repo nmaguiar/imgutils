@@ -17,7 +17,7 @@
     PkgName: github.com/docker/distribution
     PkgIdentifier:
       PURL: pkg:golang/github.com/docker/distribution@v2.8.3%2Bincompatible
-      UID: 11a4ecd5b4b45c8d
+      UID: 2d98b8cd3e79b331
     InstalledVersion: v2.8.3+incompatible
     Status: affected
     Layer:
@@ -67,7 +67,7 @@
     PkgName: github.com/go-chi/chi/v5
     PkgIdentifier:
       PURL: pkg:golang/github.com/go-chi/chi/v5@v5.2.5
-      UID: 4dfc3400cd0eadd7
+      UID: bd1f2ec73ee2985f
     InstalledVersion: v5.2.5
     FixedVersion: 5.4.0
     Status: fixed
@@ -116,7 +116,7 @@
     PkgName: github.com/go-chi/chi/v5
     PkgIdentifier:
       PURL: pkg:golang/github.com/go-chi/chi/v5@v5.2.5
-      UID: 4dfc3400cd0eadd7
+      UID: bd1f2ec73ee2985f
     InstalledVersion: v5.2.5
     FixedVersion: 5.3.0
     Status: fixed
@@ -285,7 +285,7 @@
     PkgName: github.com/go-jose/go-jose/v4
     PkgIdentifier:
       PURL: pkg:golang/github.com/go-jose/go-jose/v4@v4.1.4
-      UID: f32a8472d81e18d6
+      UID: 3e11cee41f8de5c8
     InstalledVersion: v4.1.4
     FixedVersion: 4.1.6
     Status: fixed
@@ -334,7 +334,7 @@
     PkgName: github.com/go-jose/go-jose/v4
     PkgIdentifier:
       PURL: pkg:golang/github.com/go-jose/go-jose/v4@v4.1.4
-      UID: f32a8472d81e18d6
+      UID: 3e11cee41f8de5c8
     InstalledVersion: v4.1.4
     FixedVersion: 4.1.5
     Status: fixed
@@ -385,7 +385,7 @@
     PkgName: github.com/go-jose/go-jose/v4
     PkgIdentifier:
       PURL: pkg:golang/github.com/go-jose/go-jose/v4@v4.1.4
-      UID: f32a8472d81e18d6
+      UID: 3e11cee41f8de5c8
     InstalledVersion: v4.1.4
     FixedVersion: 4.1.5
     Status: fixed
@@ -433,7 +433,7 @@
     PkgName: github.com/in-toto/in-toto-golang
     PkgIdentifier:
       PURL: pkg:golang/github.com/in-toto/in-toto-golang@v0.10.0
-      UID: cef3cf34de05ef0f
+      UID: 3ec5154ef51b3496
     InstalledVersion: v0.10.0
     FixedVersion: 0.11.0
     Status: fixed
@@ -481,7 +481,7 @@
     PkgName: github.com/klauspost/compress
     PkgIdentifier:
       PURL: pkg:golang/github.com/klauspost/compress@v1.18.4
-      UID: 9e7ecc5ade2f6dae
+      UID: d4aadf64fc055ff1
     InstalledVersion: v1.18.4
     FixedVersion: 1.18.7
     Status: fixed
@@ -530,7 +530,7 @@
     PkgName: github.com/sigstore/fulcio
     PkgIdentifier:
       PURL: pkg:golang/github.com/sigstore/fulcio@v1.8.5
-      UID: 9cf3f6fc5dac7588
+      UID: d453771c5068932b
     InstalledVersion: v1.8.5
     FixedVersion: 1.8.6
     Status: fixed
@@ -578,7 +578,7 @@
     PkgName: github.com/sigstore/rekor
     PkgIdentifier:
       PURL: pkg:golang/github.com/sigstore/rekor@v1.5.1
-      UID: e0d6052e70f28568
+      UID: 1034119fd0449765
     InstalledVersion: v1.5.1
     FixedVersion: 1.5.2
     Status: fixed
@@ -623,7 +623,7 @@
     PkgName: github.com/sigstore/sigstore-go
     PkgIdentifier:
       PURL: pkg:golang/github.com/sigstore/sigstore-go@v1.1.4
-      UID: f8c64fe2c2a1f413
+      UID: f16f106348428d39
     InstalledVersion: v1.1.4
     FixedVersion: 1.2.0
     Status: fixed
@@ -674,7 +674,7 @@
     PkgName: github.com/sigstore/sigstore-go
     PkgIdentifier:
       PURL: pkg:golang/github.com/sigstore/sigstore-go@v1.1.4
-      UID: f8c64fe2c2a1f413
+      UID: f16f106348428d39
     InstalledVersion: v1.1.4
     FixedVersion: 1.2.1
     Status: fixed
@@ -722,7 +722,7 @@
     PkgName: github.com/sigstore/timestamp-authority/v2
     PkgIdentifier:
       PURL: pkg:golang/github.com/sigstore/timestamp-authority/v2@v2.0.5
-      UID: 6dee87e9d4a94618
+      UID: 717d2a8964f8c270
     InstalledVersion: v2.0.5
     FixedVersion: 2.0.6
     Status: fixed
@@ -768,7 +768,7 @@
     PkgName: github.com/sigstore/timestamp-authority/v2
     PkgIdentifier:
       PURL: pkg:golang/github.com/sigstore/timestamp-authority/v2@v2.0.5
-      UID: 6dee87e9d4a94618
+      UID: 717d2a8964f8c270
     InstalledVersion: v2.0.5
     FixedVersion: 2.1.0
     Status: fixed
@@ -819,7 +819,7 @@
     PkgName: go.opentelemetry.io/otel/trace
     PkgIdentifier:
       PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.41.0
-      UID: 1bfdee71ff695a
+      UID: b0d3972084209c42
     InstalledVersion: v1.41.0
     FixedVersion: 1.47.0
     Status: fixed
@@ -869,7 +869,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -964,7 +964,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1106,7 +1106,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1244,7 +1244,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1291,7 +1291,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1388,7 +1388,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1500,7 +1500,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1620,7 +1620,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1702,7 +1702,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1759,7 +1759,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -1802,7 +1802,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1846,7 +1846,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1895,7 +1895,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1943,7 +1943,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -1986,7 +1986,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.56.0
     Status: fixed
@@ -2049,7 +2049,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.56.0
     Status: fixed
@@ -2090,7 +2090,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.49.0
-      UID: 5739d00bfe6473f5
+      UID: d31727cdc4a8e9c7
     InstalledVersion: v0.49.0
     FixedVersion: 0.58.1-0.20261009181718-2f1f834330b2
     Status: fixed
@@ -2119,7 +2119,7 @@
     PkgName: golang.org/x/mod
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/mod@v0.34.0
-      UID: 7bc3347667da86a5
+      UID: 9a22576f620db011
     InstalledVersion: v0.34.0
     FixedVersion: 0.40.0
     Status: fixed
@@ -2167,7 +2167,7 @@
     PkgName: golang.org/x/mod
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/mod@v0.34.0
-      UID: 7bc3347667da86a5
+      UID: 9a22576f620db011
     InstalledVersion: v0.34.0
     FixedVersion: 0.40.0
     Status: fixed
@@ -2219,7 +2219,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -2286,7 +2286,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -2350,7 +2350,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.53.0
     Status: fixed
@@ -2507,7 +2507,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.57.0
     Status: fixed
@@ -2754,7 +2754,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.56.0
     Status: fixed
@@ -2801,7 +2801,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -2845,7 +2845,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -2929,7 +2929,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -2972,7 +2972,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -3039,7 +3039,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -3082,7 +3082,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -3175,7 +3175,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -3271,7 +3271,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -3364,7 +3364,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -3456,7 +3456,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.52.0
-      UID: 102fb6fd6cffd352
+      UID: 3758117a49f376b1
     InstalledVersion: v0.52.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -3500,7 +3500,7 @@
     PkgName: golang.org/x/sys
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/sys@v0.42.0
-      UID: cc8768e4de3a328a
+      UID: a16430aa00bcf91b
     InstalledVersion: v0.42.0
     FixedVersion: 0.44.0
     Status: fixed
@@ -3533,7 +3533,7 @@
     PkgName: golang.org/x/text
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/text@v0.35.0
-      UID: 85e39efdc0e26385
+      UID: 1aeab83e6a46a5b7
     InstalledVersion: v0.35.0
     FixedVersion: 0.41.0
     Status: fixed
@@ -3576,7 +3576,7 @@
     PkgName: golang.org/x/text
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/text@v0.35.0
-      UID: 85e39efdc0e26385
+      UID: 1aeab83e6a46a5b7
     InstalledVersion: v0.35.0
     FixedVersion: 0.39.0
     Status: fixed
@@ -3661,7 +3661,7 @@
     PkgName: google.golang.org/grpc
     PkgIdentifier:
       PURL: pkg:golang/google.golang.org/grpc@v1.80.0
-      UID: fe2a385efcc3ea26
+      UID: 4f9c46cbdc1674c4
     InstalledVersion: v1.80.0
     FixedVersion: 1.83.1
     Status: fixed
@@ -3713,7 +3713,7 @@
     PkgName: google.golang.org/grpc
     PkgIdentifier:
       PURL: pkg:golang/google.golang.org/grpc@v1.80.0
-      UID: fe2a385efcc3ea26
+      UID: 4f9c46cbdc1674c4
     InstalledVersion: v1.80.0
     FixedVersion: 1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e
     Status: fixed
@@ -3776,7 +3776,7 @@
     PkgName: google.golang.org/grpc
     PkgIdentifier:
       PURL: pkg:golang/google.golang.org/grpc@v1.80.0
-      UID: fe2a385efcc3ea26
+      UID: 4f9c46cbdc1674c4
     InstalledVersion: v1.80.0
     FixedVersion: 1.82.1
     Status: fixed
@@ -3867,7 +3867,7 @@
     PkgName: google.golang.org/grpc
     PkgIdentifier:
       PURL: pkg:golang/google.golang.org/grpc@v1.80.0
-      UID: fe2a385efcc3ea26
+      UID: 4f9c46cbdc1674c4
     InstalledVersion: v1.80.0
     FixedVersion: 1.83.1
     Status: fixed
@@ -6843,7 +6843,7 @@
     PkgName: github.com/cilium/ebpf
     PkgIdentifier:
       PURL: pkg:golang/github.com/cilium/ebpf@v0.17.3
-      UID: 3b9eacc26e1b3881
+      UID: 5b5943a1570b9df
     InstalledVersion: v0.17.3
     FixedVersion: 0.22.0
     Status: fixed
@@ -6903,7 +6903,7 @@
     PkgName: go.opentelemetry.io/otel/trace
     PkgIdentifier:
       PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.46.0
-      UID: c83175571daf605d
+      UID: f862b229dad6d4ac
     InstalledVersion: v1.46.0
     FixedVersion: 1.47.0
     Status: fixed
@@ -6953,7 +6953,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.58.0
-      UID: 786d1dfd0d7875a5
+      UID: 4cfedd165897f351
     InstalledVersion: v0.58.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -6997,7 +6997,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.58.0
-      UID: 786d1dfd0d7875a5
+      UID: 4cfedd165897f351
     InstalledVersion: v0.58.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -7081,7 +7081,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.58.0
-      UID: 786d1dfd0d7875a5
+      UID: 4cfedd165897f351
     InstalledVersion: v0.58.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -7174,7 +7174,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.58.0
-      UID: 786d1dfd0d7875a5
+      UID: 4cfedd165897f351
     InstalledVersion: v0.58.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -7270,7 +7270,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.58.0
-      UID: 786d1dfd0d7875a5
+      UID: 4cfedd165897f351
     InstalledVersion: v0.58.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -7363,7 +7363,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.58.0
-      UID: 786d1dfd0d7875a5
+      UID: 4cfedd165897f351
     InstalledVersion: v0.58.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -7455,7 +7455,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.58.0
-      UID: 786d1dfd0d7875a5
+      UID: 4cfedd165897f351
     InstalledVersion: v0.58.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -7659,7 +7659,7 @@
     PkgName: github.com/docker/cli
     PkgIdentifier:
       PURL: pkg:golang/github.com/docker/cli@v28.0.2%2Bincompatible
-      UID: 88851239871c0131
+      UID: 4f8bd6b64bbecfda
     InstalledVersion: v28.0.2+incompatible
     FixedVersion: 29.2.0
     Status: fixed
@@ -7720,7 +7720,7 @@
     PkgName: github.com/docker/docker
     PkgIdentifier:
       PURL: pkg:golang/github.com/docker/docker@v28.0.4%2Bincompatible
-      UID: 55fb5abb1612e962
+      UID: 5c339878823561e5
     InstalledVersion: v28.0.4+incompatible
     Status: affected
     Layer:
@@ -7786,7 +7786,7 @@
     PkgName: github.com/docker/docker
     PkgIdentifier:
       PURL: pkg:golang/github.com/docker/docker@v28.0.4%2Bincompatible
-      UID: 55fb5abb1612e962
+      UID: 5c339878823561e5
     InstalledVersion: v28.0.4+incompatible
     Status: affected
     Layer:
@@ -7836,7 +7836,7 @@
     PkgName: github.com/docker/docker
     PkgIdentifier:
       PURL: pkg:golang/github.com/docker/docker@v28.0.4%2Bincompatible
-      UID: 55fb5abb1612e962
+      UID: 5c339878823561e5
     InstalledVersion: v28.0.4+incompatible
     FixedVersion: 29.3.1
     Status: fixed
@@ -7895,7 +7895,7 @@
     PkgName: github.com/docker/docker
     PkgIdentifier:
       PURL: pkg:golang/github.com/docker/docker@v28.0.4%2Bincompatible
-      UID: 55fb5abb1612e962
+      UID: 5c339878823561e5
     InstalledVersion: v28.0.4+incompatible
     Status: affected
     Layer:
@@ -7939,7 +7939,7 @@
     PkgName: github.com/go-viper/mapstructure/v2
     PkgIdentifier:
       PURL: pkg:golang/github.com/go-viper/mapstructure/v2@v2.2.1
-      UID: 1b295759ac036b69
+      UID: 91ad7b3c8534eae6
     InstalledVersion: v2.2.1
     FixedVersion: 2.4.0
     Status: fixed
@@ -7987,7 +7987,7 @@
     PkgName: github.com/go-viper/mapstructure/v2
     PkgIdentifier:
       PURL: pkg:golang/github.com/go-viper/mapstructure/v2@v2.2.1
-      UID: 1b295759ac036b69
+      UID: 91ad7b3c8534eae6
     InstalledVersion: v2.2.1
     FixedVersion: 2.3.0
     Status: fixed
@@ -8022,7 +8022,7 @@
     PkgName: github.com/klauspost/compress
     PkgIdentifier:
       PURL: pkg:golang/github.com/klauspost/compress@v1.18.0
-      UID: fb23dceed2845687
+      UID: 1824d9fc4b003027
     InstalledVersion: v1.18.0
     FixedVersion: 1.18.7
     Status: fixed
@@ -8071,7 +8071,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -8138,7 +8138,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -8202,7 +8202,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.53.0
     Status: fixed
@@ -8359,7 +8359,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.57.0
     Status: fixed
@@ -8606,7 +8606,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.56.0
     Status: fixed
@@ -8653,7 +8653,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -8697,7 +8697,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -8781,7 +8781,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.38.0
     Status: fixed
@@ -8831,7 +8831,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.45.0
     Status: fixed
@@ -8884,7 +8884,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.45.0
     Status: fixed
@@ -8939,7 +8939,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -8982,7 +8982,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -9049,7 +9049,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -9092,7 +9092,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -9185,7 +9185,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -9281,7 +9281,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -9374,7 +9374,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -9466,7 +9466,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: 5b14e468f8bbca73
+      UID: e2b66fd9a4e3dd52
     InstalledVersion: v0.37.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -9510,7 +9510,7 @@
     PkgName: golang.org/x/sys
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/sys@v0.31.0
-      UID: 9877182d70cd79f1
+      UID: ab7c56ba52d53a6c
     InstalledVersion: v0.31.0
     FixedVersion: 0.44.0
     Status: fixed
@@ -9543,7 +9543,7 @@
     PkgName: golang.org/x/text
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/text@v0.23.0
-      UID: 11b54728311e29b0
+      UID: cf45f2dbcde266f3
     InstalledVersion: v0.23.0
     FixedVersion: 0.41.0
     Status: fixed
@@ -9586,7 +9586,7 @@
     PkgName: golang.org/x/text
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/text@v0.23.0
-      UID: 11b54728311e29b0
+      UID: cf45f2dbcde266f3
     InstalledVersion: v0.23.0
     FixedVersion: 0.39.0
     Status: fixed
@@ -14429,7 +14429,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.58.0
-      UID: b91331781fa43a2d
+      UID: 8ae8e74d53874eb1
     InstalledVersion: v0.58.0
     FixedVersion: 0.58.1-0.20261009181718-2f1f834330b2
     Status: fixed
@@ -14458,7 +14458,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.60.0
-      UID: f9272d245c8c3bd9
+      UID: c886cae2c58871
     InstalledVersion: v0.60.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -14502,7 +14502,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.60.0
-      UID: f9272d245c8c3bd9
+      UID: c886cae2c58871
     InstalledVersion: v0.60.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -14706,7 +14706,7 @@
     PkgName: github.com/containerd/containerd/v2
     PkgIdentifier:
       PURL: pkg:golang/github.com/containerd/containerd/v2@v2.4.1
-      UID: 568f359c66550d09
+      UID: fc92d10614bfecf6
     InstalledVersion: v2.4.1
     FixedVersion: 2.2.10, 2.3.7, 2.4.2
     Status: fixed
@@ -14757,7 +14757,7 @@
     PkgName: github.com/go-jose/go-jose/v4
     PkgIdentifier:
       PURL: pkg:golang/github.com/go-jose/go-jose/v4@v4.1.5
-      UID: 762b74d85128aa96
+      UID: c3903fa3def2e375
     InstalledVersion: v4.1.5
     FixedVersion: 4.1.6
     Status: fixed
@@ -14806,7 +14806,7 @@
     PkgName: go.opentelemetry.io/otel/trace
     PkgIdentifier:
       PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.46.0
-      UID: 3f9d05d32d89e9a2
+      UID: 9ea3f202ad468767
     InstalledVersion: v1.46.0
     FixedVersion: 1.47.0
     Status: fixed
@@ -14854,7 +14854,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.57.0
-      UID: 163fb8436987cb47
+      UID: c56cb56850fd7df7
     InstalledVersion: v0.57.0
     FixedVersion: 0.58.1-0.20261009181718-2f1f834330b2
     Status: fixed
@@ -14883,7 +14883,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: 70de0f9b831288f6
+      UID: d268ba350d82c7dd
     InstalledVersion: v0.59.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -14927,7 +14927,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: 70de0f9b831288f6
+      UID: d268ba350d82c7dd
     InstalledVersion: v0.59.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -15011,7 +15011,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: 70de0f9b831288f6
+      UID: d268ba350d82c7dd
     InstalledVersion: v0.59.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -15104,7 +15104,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: 70de0f9b831288f6
+      UID: d268ba350d82c7dd
     InstalledVersion: v0.59.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -15200,7 +15200,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: 70de0f9b831288f6
+      UID: d268ba350d82c7dd
     InstalledVersion: v0.59.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -15293,7 +15293,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: 70de0f9b831288f6
+      UID: d268ba350d82c7dd
     InstalledVersion: v0.59.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -15385,7 +15385,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: 70de0f9b831288f6
+      UID: d268ba350d82c7dd
     InstalledVersion: v0.59.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -16687,7 +16687,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.43.0
     Status: fixed
@@ -16747,7 +16747,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -16842,7 +16842,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -16984,7 +16984,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -17122,7 +17122,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -17169,7 +17169,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -17266,7 +17266,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -17378,7 +17378,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -17497,7 +17497,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -17554,7 +17554,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.55.0
     Status: fixed
@@ -17598,7 +17598,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.45.0
     Status: fixed
@@ -17641,7 +17641,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.45.0
     Status: fixed
@@ -17688,7 +17688,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -17732,7 +17732,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -17781,7 +17781,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -17829,7 +17829,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.52.0
     Status: fixed
@@ -17872,7 +17872,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.56.0
     Status: fixed
@@ -17935,7 +17935,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.56.0
     Status: fixed
@@ -17976,7 +17976,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.40.0
-      UID: 6c31890c8659e6ee
+      UID: 63ac733742d241fa
     InstalledVersion: v0.40.0
     FixedVersion: 0.58.1-0.20261009181718-2f1f834330b2
     Status: fixed
@@ -18005,7 +18005,7 @@
     PkgName: golang.org/x/sys
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/sys@v0.35.0
-      UID: 82bc48f3305209fd
+      UID: fecc63e1539eb3b2
     InstalledVersion: v0.35.0
     FixedVersion: 0.44.0
     Status: fixed
@@ -18038,7 +18038,7 @@
     PkgName: oras.land/oras-go/v2
     PkgIdentifier:
       PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0
-      UID: 910005360997ed5a
+      UID: 53aa5dff8bb1591
     InstalledVersion: v2.6.0
     FixedVersion: 2.6.1
     Status: fixed
@@ -18085,7 +18085,7 @@
     PkgName: oras.land/oras-go/v2
     PkgIdentifier:
       PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0
-      UID: 910005360997ed5a
+      UID: 53aa5dff8bb1591
     InstalledVersion: v2.6.0
     FixedVersion: 2.6.2
     Status: fixed
@@ -18134,7 +18134,7 @@
     PkgName: oras.land/oras-go/v2
     PkgIdentifier:
       PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0
-      UID: 910005360997ed5a
+      UID: 53aa5dff8bb1591
     InstalledVersion: v2.6.0
     FixedVersion: 2.6.2
     Status: fixed
@@ -18181,7 +18181,7 @@
     PkgName: oras.land/oras-go/v2
     PkgIdentifier:
       PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0
-      UID: 910005360997ed5a
+      UID: 53aa5dff8bb1591
     InstalledVersion: v2.6.0
     FixedVersion: 2.6.1
     Status: fixed
@@ -18227,7 +18227,7 @@
     PkgName: oras.land/oras-go/v2
     PkgIdentifier:
       PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0
-      UID: 910005360997ed5a
+      UID: 53aa5dff8bb1591
     InstalledVersion: v2.6.0
     FixedVersion: 2.6.2
     Status: fixed
@@ -18272,7 +18272,7 @@
     PkgName: oras.land/oras-go/v2
     PkgIdentifier:
       PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0
-      UID: 910005360997ed5a
+      UID: 53aa5dff8bb1591
     InstalledVersion: v2.6.0
     FixedVersion: 2.6.1
     Status: fixed
@@ -18309,7 +18309,7 @@
     PkgName: oras.land/oras-go/v2
     PkgIdentifier:
       PURL: pkg:golang/oras.land/oras-go/v2@v2.6.0
-      UID: 910005360997ed5a
+      UID: 53aa5dff8bb1591
     InstalledVersion: v2.6.0
     FixedVersion: 2.6.1
     Status: fixed
@@ -22048,6 +22048,39 @@
   Type: gobinary
   Packages: []
   Vulnerabilities:
+  - VulnerabilityID: GHSA-8r27-mm5g-38ww
+    PkgID: github.com/blakesmith/ar@v0.0.0-20190502131153-809d4375e1fb
+    PkgName: github.com/blakesmith/ar
+    PkgIdentifier:
+      PURL: pkg:golang/github.com/blakesmith/ar@v0.0.0-20190502131153-809d4375e1fb
+      UID: cd7822ab63c18b56
+    InstalledVersion: v0.0.0-20190502131153-809d4375e1fb
+    Status: affected
+    Layer:
+      Digest: sha256:5f01173da442c056c8467998fb929bd914e7b87cc446cedca29e82d531683682
+      DiffID: sha256:3fd004286b7dd873355eba4d28127a8e8ade50d39c6ebce7c4a667c6ff7cc2fe
+    SeveritySource: ghsa
+    PrimaryURL: https://github.com/advisories/GHSA-8r27-mm5g-38ww
+    DataSource:
+      ID: ghsa
+      Name: GitHub Security Advisory Go
+      URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
+    Fingerprint: sha256:1ab04fed8c38534a4db3449eaf563888967dab8eaea6624a39f55f6554dcff08
+    Title: 'blakesmith/ar: Denial of service through negative archive-member size'
+    Description: Reader.Next parses the 10-byte decimal size field of an archive member header with strconv.ParseInt without rejecting negative values. A header with a negative size leaves the reader with a negative remaining byte count, causing the subsequent call to Reader.Read to panic with a slice bounds out of range error when slicing the caller's buffer.
+    Severity: HIGH
+    VendorSeverity:
+      ghsa: 3
+    CVSS:
+      ghsa:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://github.com/blakesmith/ar
+    - https://github.com/blakesmith/ar/issues/16
+    - https://github.com/golang/vulndb/issues/6905
+    PublishedDate: '2026-12-01T01:27:06Z'
+    LastModifiedDate: '2026-12-01T01:27:06Z'
   - VulnerabilityID: CVE-2026-95839
     VendorIDs:
     - GHSA-vwhp-8p66-mq4f
@@ -22055,7 +22088,7 @@
     PkgName: github.com/containerd/containerd/v2
     PkgIdentifier:
       PURL: pkg:golang/github.com/containerd/containerd/v2@v2.4.1
-      UID: '78956646e9631329'
+      UID: 33f74c6d87cf29da
     InstalledVersion: v2.4.1
     FixedVersion: 2.2.10, 2.3.7, 2.4.2
     Status: fixed
@@ -22106,7 +22139,7 @@
     PkgName: github.com/go-jose/go-jose/v4
     PkgIdentifier:
       PURL: pkg:golang/github.com/go-jose/go-jose/v4@v4.1.5
-      UID: 89330f2a70264ba2
+      UID: c05240585a8e193d
     InstalledVersion: v4.1.5
     FixedVersion: 4.1.6
     Status: fixed
@@ -22155,7 +22188,7 @@
     PkgName: go.opentelemetry.io/otel/sdk
     PkgIdentifier:
       PURL: pkg:golang/go.opentelemetry.io/otel/sdk@v1.46.0
-      UID: 283bff82193ae4c9
+      UID: 424596743aae628c
     InstalledVersion: v1.46.0
     FixedVersion: 1.47.0
     Status: fixed
@@ -22205,7 +22238,7 @@
     PkgName: go.opentelemetry.io/otel/trace
     PkgIdentifier:
       PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.46.0
-      UID: 3ec0d6d58084e7b2
+      UID: 7f5853666fd9c3db
     InstalledVersion: v1.46.0
     FixedVersion: 1.47.0
     Status: fixed
@@ -22253,7 +22286,7 @@
     PkgName: golang.org/x/crypto
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/crypto@v0.57.0
-      UID: 4c764679dd10576b
+      UID: 3b48757f3a905a6b
     InstalledVersion: v0.57.0
     FixedVersion: 0.58.1-0.20261009181718-2f1f834330b2
     Status: fixed
@@ -22282,7 +22315,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: e420e1b565562fd2
+      UID: 3d574e6f04b513c1
     InstalledVersion: v0.59.0
     FixedVersion: 0.62.0
     Status: fixed
@@ -22326,7 +22359,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: e420e1b565562fd2
+      UID: 3d574e6f04b513c1
     InstalledVersion: v0.59.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -22410,7 +22443,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: e420e1b565562fd2
+      UID: 3d574e6f04b513c1
     InstalledVersion: v0.59.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -22503,7 +22536,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: e420e1b565562fd2
+      UID: 3d574e6f04b513c1
     InstalledVersion: v0.59.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -22599,7 +22632,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: e420e1b565562fd2
+      UID: 3d574e6f04b513c1
     InstalledVersion: v0.59.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -22692,7 +22725,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: e420e1b565562fd2
+      UID: 3d574e6f04b513c1
     InstalledVersion: v0.59.0
     FixedVersion: 0.60.0
     Status: fixed
@@ -22784,7 +22817,7 @@
     PkgName: golang.org/x/net
     PkgIdentifier:
       PURL: pkg:golang/golang.org/x/net@v0.59.0
-      UID: e420e1b565562fd2
+      UID: 3d574e6f04b513c1
     InstalledVersion: v0.59.0
     FixedVersion: 0.62.0
     Status: fixed
