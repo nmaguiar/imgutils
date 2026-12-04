@@ -401,24 +401,30 @@
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
                         │      │                  https://access.redhat.com/errata/RHSA-2026:88189              
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:93617              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:98479              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78669         
-                        │      │                  https://bugzilla.redhat.com/2548334                           
                         │      │                  https://bugzilla.redhat.com/2548336                           
-                        │      │                  https://bugzilla.redhat.com/2548341                           
                         │      │                  https://bugzilla.redhat.com/2548344                           
                         │      │                  https://bugzilla.redhat.com/2556068                           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515815           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515820           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515827           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515838           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548341           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548344           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
                         │      │                  https://creativecommons.org/licenses/by/4.0/                  
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33818 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56853 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56858 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56860 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56862 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94440 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
-                        │      │                  https://errata.almalinux.org/9/ALSA-2026-93617.html           
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:88189                 
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-88189.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:98479                 
                         │      │                  https://github.com/golang/go/issues/81742                     
                         │      │                  https://go.dev/cl/847186                                      
                         │      │                  https://go.dev/cl/847308                                      
@@ -531,8 +537,8 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
-                        │      │                  https://errata.almalinux.org/9/ALSA-2026-86196.html           
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86203                 
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-86203.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
                         │      │                  https://github.com/golang/go/issues/81857                     
                         │      │                  https://go.dev/cl/847185                                      
                         │      │                  https://go.dev/cl/847314                                      
@@ -603,11 +609,12 @@
                         │      │                            ╰ V3Score : 7.5 
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
                         │      │                  https://access.redhat.com/errata/RHSA-2026:86203              
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:90424              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78660         
-                        │      │                  https://bugzilla.redhat.com/2528050                           
                         │      │                  https://bugzilla.redhat.com/2548334                           
+                        │      │                  https://bugzilla.redhat.com/2548336                           
+                        │      │                  https://bugzilla.redhat.com/2548344                           
                         │      │                  https://bugzilla.redhat.com/2556068                           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548335           
@@ -640,8 +647,8 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
-                        │      │                  https://errata.almalinux.org/9/ALSA-2026-90424.html           
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86203                 
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-86203.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
                         │      │                  https://github.com/golang/go/issues/81115                     
                         │      │                  https://go.dev/cl/835145                                      
                         │      │                  https://go.dev/cl/836385                                      
@@ -749,8 +756,8 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
-                        │      │                  https://errata.almalinux.org/9/ALSA-2026-86196.html           
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86203                 
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-86203.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
                         │      │                  https://github.com/golang/go/issues/81743                     
                         │      │                  https://go.dev/cl/847187                                      
                         │      │                  https://go.dev/cl/847310                                      
@@ -858,8 +865,8 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
-                        │      │                  https://errata.almalinux.org/9/ALSA-2026-86196.html           
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86203                 
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-86203.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
                         │      │                  https://github.com/golang/go/issues/81867                     
                         │      │                  https://go.dev/cl/847188                                      
                         │      │                  https://go.dev/cl/847313                                      
@@ -993,8 +1000,8 @@
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
                         │      │                  https://creativecommons.org/licenses/by/4.0/                  
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
-                        │      │                  https://errata.almalinux.org/9/ALSA-2026-98539.html           
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:95638                 
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-95638.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:98539                 
                         │      │                  https://github.com/golang/go/issues/82345                     
                         │      │                  https://go.dev/cl/851047                                      
                         │      │                  https://go.dev/issue/82345                                    
@@ -1100,8 +1107,8 @@
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-                               │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-                               │                  https://errata.rockylinux.org/RLSA-2026:102592               
+                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
+                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
                                │                  https://go.dev/cl/862185                                     
                                │                  https://go.dev/issue/82563                                   
                                │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
