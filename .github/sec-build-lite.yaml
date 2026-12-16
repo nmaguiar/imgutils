@@ -706,6 +706,7 @@
     - https://errata.almalinux.org/9/ALSA-2026-86196.html
     - https://errata.rockylinux.org/RLSA-2026:86203
     - https://github.com/golang/go/issues/81867
+    - https://github.com/golang/net/commit/18ece0ce30bc35fa81fe72028bf309bb3ff3f4a5
     - https://go.dev/cl/847188
     - https://go.dev/cl/847313
     - https://go.dev/issue/81867
