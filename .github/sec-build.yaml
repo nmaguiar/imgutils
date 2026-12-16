@@ -82,7 +82,7 @@
       Name: GitHub Security Advisory Go
       URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
     Fingerprint: sha256:0523bc0d1b0ff51eae26385311be845b9b2f6c2564b796328508b135a9abcf2b
-    Title: compress provides various compression algorithms. Prior to 1.20.2, the ...
+    Title: 'github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input'
     Description: compress provides various compression algorithms. Prior to 1.20.2, the zstd DecodeAll and streaming decoder paths can panic when a crafted two-block frame reaches huff0.ReadTable with an FSE normalized count of 32768 that readNCount stores in int16 as -32768. The wrapped count allows buildDtable to retain stale fse.Scratch decode-table state from the prior block, and nextFast then derives an out-of-range state and indexes beyond the table instead of returning a decode error. Both blocks are required to preserve and then reuse the stale state, allowing untrusted zstd input to crash an application. This issue is fixed in version 1.20.2.
     Severity: HIGH
     CweIDs:
@@ -93,14 +93,19 @@
       azure: 2
       ghsa: 3
       oracle-oval: 3
+      redhat: 3
       rocky: 3
     CVSS:
       ghsa:
         V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
         V40Score: 8.7
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://access.redhat.com/errata/RHSA-2026:99030
     - https://access.redhat.com/errata/RHSA-2026:99172
+    - https://access.redhat.com/security/cve/CVE-2026-116591
     - https://advisory.echohq.com/cve/CVE-2026-116591
     - https://bugzilla.redhat.com/2561461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2519801
@@ -117,6 +122,7 @@
     - https://linux.oracle.com/cve/CVE-2026-116591.html
     - https://linux.oracle.com/errata/ELSA-2026-99172.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-116591
+    - https://www.cve.org/CVERecord?id=CVE-2026-116591
     PublishedDate: '2026-10-26T22:16:55.783Z'
     LastModifiedDate: '2026-10-27T16:03:45.247Z'
   - VulnerabilityID: CVE-2026-128085
@@ -1344,6 +1350,7 @@
     - https://errata.almalinux.org/9/ALSA-2026-86196.html
     - https://errata.rockylinux.org/RLSA-2026:86203
     - https://github.com/golang/go/issues/81867
+    - https://github.com/golang/net/commit/18ece0ce30bc35fa81fe72028bf309bb3ff3f4a5
     - https://go.dev/cl/847188
     - https://go.dev/cl/847313
     - https://go.dev/issue/81867
@@ -2330,7 +2337,7 @@
       Name: GitHub Security Advisory Go
       URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
     Fingerprint: sha256:6050bd314ed5274bce34ed952e6c94f1bcfe0ec3fa67110756d376030e11cda3
-    Title: compress provides various compression algorithms. Prior to 1.20.2, the ...
+    Title: 'github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input'
     Description: compress provides various compression algorithms. Prior to 1.20.2, the zstd DecodeAll and streaming decoder paths can panic when a crafted two-block frame reaches huff0.ReadTable with an FSE normalized count of 32768 that readNCount stores in int16 as -32768. The wrapped count allows buildDtable to retain stale fse.Scratch decode-table state from the prior block, and nextFast then derives an out-of-range state and indexes beyond the table instead of returning a decode error. Both blocks are required to preserve and then reuse the stale state, allowing untrusted zstd input to crash an application. This issue is fixed in version 1.20.2.
     Severity: HIGH
     CweIDs:
@@ -2341,14 +2348,19 @@
       azure: 2
       ghsa: 3
       oracle-oval: 3
+      redhat: 3
       rocky: 3
     CVSS:
       ghsa:
         V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
         V40Score: 8.7
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://access.redhat.com/errata/RHSA-2026:99030
     - https://access.redhat.com/errata/RHSA-2026:99172
+    - https://access.redhat.com/security/cve/CVE-2026-116591
     - https://advisory.echohq.com/cve/CVE-2026-116591
     - https://bugzilla.redhat.com/2561461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2519801
@@ -2365,6 +2377,7 @@
     - https://linux.oracle.com/cve/CVE-2026-116591.html
     - https://linux.oracle.com/errata/ELSA-2026-99172.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-116591
+    - https://www.cve.org/CVERecord?id=CVE-2026-116591
     PublishedDate: '2026-10-26T22:16:55.783Z'
     LastModifiedDate: '2026-10-27T16:03:45.247Z'
   - VulnerabilityID: CVE-2026-63209
@@ -3815,6 +3828,7 @@
     - https://errata.almalinux.org/9/ALSA-2026-86196.html
     - https://errata.rockylinux.org/RLSA-2026:86203
     - https://github.com/golang/go/issues/81867
+    - https://github.com/golang/net/commit/18ece0ce30bc35fa81fe72028bf309bb3ff3f4a5
     - https://go.dev/cl/847188
     - https://go.dev/cl/847313
     - https://go.dev/issue/81867
@@ -8537,6 +8551,7 @@
     - https://errata.almalinux.org/9/ALSA-2026-86196.html
     - https://errata.rockylinux.org/RLSA-2026:86203
     - https://github.com/golang/go/issues/81867
+    - https://github.com/golang/net/commit/18ece0ce30bc35fa81fe72028bf309bb3ff3f4a5
     - https://go.dev/cl/847188
     - https://go.dev/cl/847313
     - https://go.dev/issue/81867
