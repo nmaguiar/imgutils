@@ -88,7 +88,7 @@
                         │      │                                                                               
                         │      │                  
                         │      ├ PublishedDate   : 2026-11-13T19:19:31.193Z 
-                        │      ╰ LastModifiedDate: 2026-11-18T05:19:02.727Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T21:55:18.98Z 
                         ├ [1]  ╭ VulnerabilityID : CVE-2026-128085 
                         │      ├ VendorIDs                           
                         │      │                  ───────────────────
@@ -171,7 +171,7 @@
                         │      │                                                                               
                         │      │                  
                         │      ├ PublishedDate   : 2026-11-13T19:19:31.193Z 
-                        │      ╰ LastModifiedDate: 2026-11-18T05:19:02.727Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T21:55:18.98Z 
                         ├ [2]  ╭ VulnerabilityID : CVE-2026-56864 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
@@ -404,42 +404,49 @@
                         │      │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
                         │      │                            │           N/A:H 
                         │      │                            ╰ V3Score : 7.5 
-                        │      ├ References                                                                    
-                        │      │                  ─────────────────────────────────────────────────────────────
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:98617             
-                        │      │                  https://access.redhat.com/security/cve/CVE-2026-78669        
-                        │      │                  https://advisory.echohq.com/cve/CVE-2026-78669               
-                        │      │                  https://bugzilla.redhat.com/2484207                          
-                        │      │                  https://bugzilla.redhat.com/2515815                          
-                        │      │                  https://bugzilla.redhat.com/2515820                          
-                        │      │                  https://bugzilla.redhat.com/2515839                          
-                        │      │                  https://bugzilla.redhat.com/2548344                          
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2484207          
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515815          
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515820          
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839          
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548344          
-                        │      │                  https://creativecommons.org/licenses/by/4.0/                 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27145
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33818
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56860
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56862
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-98617.html         
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:98617                
-                        │      │                  https://github.com/golang/go/issues/81742                    
-                        │      │                  https://go.dev/cl/847186                                     
-                        │      │                  https://go.dev/cl/847308                                     
-                        │      │                  https://go.dev/issue/81742                                   
-                        │      │                  https://groups.google.com/g/golang-announce/c/U2fTuyDJznI    
-                        │      │                  https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs    
-                        │      │                  https://linux.oracle.com/cve/CVE-2026-78669.html             
-                        │      │                  https://linux.oracle.com/errata/ELSA-2026-98617.html         
-                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78669              
-                        │      │                  https://pkg.go.dev/vuln/GO-2026-6611                         
-                        │      │                  https://ubuntu.com/security/notices/USN-8935-1               
-                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-78669              
-                        │      │                  https://www.openwall.com/lists/oss-security/2026/10/08/9     
+                        │      ├ References                                                                     
+                        │      │                  ──────────────────────────────────────────────────────────────
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:93617              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:98479              
+                        │      │                  https://access.redhat.com/security/cve/CVE-2026-78669         
+                        │      │                  https://advisory.echohq.com/cve/CVE-2026-78669                
+                        │      │                  https://bugzilla.redhat.com/2548334                           
+                        │      │                  https://bugzilla.redhat.com/2548336                           
+                        │      │                  https://bugzilla.redhat.com/2548341                           
+                        │      │                  https://bugzilla.redhat.com/2548344                           
+                        │      │                  https://bugzilla.redhat.com/2556068                           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515815           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515820           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515827           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515838           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548344           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
+                        │      │                  https://creativecommons.org/licenses/by/4.0/                  
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33818 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56853 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56858 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56860 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56862 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
+                        │      │                  https://errata.almalinux.org/9/ALSA-2026-93617.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:98479                 
+                        │      │                  https://github.com/golang/go/issues/81742                     
+                        │      │                  https://go.dev/cl/847186                                      
+                        │      │                  https://go.dev/cl/847308                                      
+                        │      │                  https://go.dev/issue/81742                                    
+                        │      │                  https://groups.google.com/g/golang-announce/c/U2fTuyDJznI     
+                        │      │                  https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs     
+                        │      │                  https://linux.oracle.com/cve/CVE-2026-78669.html              
+                        │      │                  https://linux.oracle.com/errata/ELSA-2026-98617.html          
+                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78669               
+                        │      │                  https://pkg.go.dev/vuln/GO-2026-6611                          
+                        │      │                  https://ubuntu.com/security/notices/USN-8935-1                
+                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-78669               
+                        │      │                  https://www.openwall.com/lists/oss-security/2026/10/08/9      
                         │      │                  
                         │      ├ PublishedDate   : 2026-10-08T23:17:04.01Z 
                         │      ╰ LastModifiedDate: 2026-10-09T17:16:49.857Z 
@@ -501,7 +508,7 @@
                         │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-                        │      ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
                         ├ [7]  ╭ VulnerabilityID : CVE-2026-97047 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
@@ -554,7 +561,7 @@
                         │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-                        │      ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
                         ├ [8]  ╭ VulnerabilityID : CVE-2026-78659 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
@@ -613,7 +620,7 @@
                         │      │                            ╰ V3Score : 7.5 
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86093              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78659         
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-78659                
                         │      │                  https://bugzilla.redhat.com/2548334                           
@@ -651,8 +658,8 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html          
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86093                 
+                        │      │                  https://errata.almalinux.org/9/ALSA-2026-86196.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
                         │      │                  https://github.com/golang/go/issues/81857                     
                         │      │                  https://go.dev/cl/847185                                      
                         │      │                  https://go.dev/cl/847314                                      
@@ -713,7 +720,7 @@
                         │      │                  ├ oracle-oval: 2 
                         │      │                  ├ photon     : 3 
                         │      │                  ├ redhat     : 2 
-                        │      │                  ├ rocky      : 2 
+                        │      │                  ├ rocky      : 3 
                         │      │                  ╰ ubuntu     : 2 
                         │      ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
                         │      │                  │         │           H/A:N 
@@ -721,34 +728,37 @@
                         │      │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
                         │      │                            │           H/A:N 
                         │      │                            ╰ V3Score : 7.5 
-                        │      ├ References                                                                    
-                        │      │                  ─────────────────────────────────────────────────────────────
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86093             
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:93464             
-                        │      │                  https://access.redhat.com/security/cve/CVE-2026-78660        
-                        │      │                  https://advisory.echohq.com/cve/CVE-2026-78660               
-                        │      │                  https://bugzilla.redhat.com/2548334                          
-                        │      │                  https://bugzilla.redhat.com/2548336                          
-                        │      │                  https://bugzilla.redhat.com/2548344                          
-                        │      │                  https://bugzilla.redhat.com/2556068                          
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2402034          
-                        │      │                  https://creativecommons.org/licenses/by/4.0/                 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-11395
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78660
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html         
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:93464                
-                        │      │                  https://github.com/golang/go/issues/81115                    
-                        │      │                  https://go.dev/cl/835145                                     
-                        │      │                  https://go.dev/cl/836385                                     
-                        │      │                  https://go.dev/issue/81115                                   
-                        │      │                  https://groups.google.com/g/golang-announce/c/U2fTuyDJznI    
-                        │      │                  https://linux.oracle.com/cve/CVE-2026-78660.html             
-                        │      │                  https://linux.oracle.com/errata/ELSA-2026-103499.html        
-                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78660              
-                        │      │                  https://pkg.go.dev/vuln/GO-2026-6610                         
-                        │      │                  https://ubuntu.com/security/notices/USN-8935-1               
-                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-78660              
-                        │      │                  https://www.openwall.com/lists/oss-security/2026/10/08/9     
+                        │      ├ References                                                                     
+                        │      │                  ──────────────────────────────────────────────────────────────
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:90424              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:90462              
+                        │      │                  https://access.redhat.com/security/cve/CVE-2026-78660         
+                        │      │                  https://advisory.echohq.com/cve/CVE-2026-78660                
+                        │      │                  https://bugzilla.redhat.com/2528050                           
+                        │      │                  https://bugzilla.redhat.com/2548334                           
+                        │      │                  https://bugzilla.redhat.com/2556068                           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2402034           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
+                        │      │                  https://creativecommons.org/licenses/by/4.0/                  
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-11395 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78660 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78667 
+                        │      │                  https://errata.almalinux.org/9/ALSA-2026-90424.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:90462                 
+                        │      │                  https://github.com/golang/go/issues/81115                     
+                        │      │                  https://go.dev/cl/835145                                      
+                        │      │                  https://go.dev/cl/836385                                      
+                        │      │                  https://go.dev/issue/81115                                    
+                        │      │                  https://groups.google.com/g/golang-announce/c/U2fTuyDJznI     
+                        │      │                  https://linux.oracle.com/cve/CVE-2026-78660.html              
+                        │      │                  https://linux.oracle.com/errata/ELSA-2026-103499.html         
+                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78660               
+                        │      │                  https://pkg.go.dev/vuln/GO-2026-6610                          
+                        │      │                  https://ubuntu.com/security/notices/USN-8935-1                
+                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-78660               
+                        │      │                  https://www.openwall.com/lists/oss-security/2026/10/08/9      
                         │      │                  
                         │      ├ PublishedDate   : 2026-10-08T23:17:03.51Z 
                         │      ╰ LastModifiedDate: 2026-10-09T17:16:49.243Z 
@@ -806,7 +816,7 @@
                         │      │                            ╰ V3Score : 5.3 
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86093              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78663         
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-78663                
                         │      │                  https://bugzilla.redhat.com/2548334                           
@@ -844,8 +854,8 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html          
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86093                 
+                        │      │                  https://errata.almalinux.org/9/ALSA-2026-86196.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
                         │      │                  https://github.com/golang/go/issues/81743                     
                         │      │                  https://go.dev/cl/847187                                      
                         │      │                  https://go.dev/cl/847310                                      
@@ -915,7 +925,7 @@
                         │      │                            ╰ V3Score : 5.9 
                         │      ├ References                                                                    
                         │      │                  ─────────────────────────────────────────────────────────────
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86093             
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196             
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-97032        
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-97032               
                         │      │                  https://bugzilla.redhat.com/2548334                          
@@ -968,9 +978,9 @@
                         │      │                                                                               
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032
                         │      │                                                                               
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html         
+                        │      │                  https://errata.almalinux.org/9/ALSA-2026-86196.html          
                         │      │                                                                               
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86093                
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                
                         │      │                                                                               
                         │      │                  https://github.com/golang/go/issues/81867                    
                         │      │                                                                               
@@ -1110,32 +1120,14 @@
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
                         │      │                  http://www.openwall.com/lists/oss-security/2026/10/20/29      
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:98610              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:98539              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-111943        
-                        │      │                  https://bugzilla.redhat.com/2515815                           
-                        │      │                  https://bugzilla.redhat.com/2515827                           
-                        │      │                  https://bugzilla.redhat.com/2515839                           
-                        │      │                  https://bugzilla.redhat.com/2548334                           
-                        │      │                  https://bugzilla.redhat.com/2548336                           
-                        │      │                  https://bugzilla.redhat.com/2548341                           
                         │      │                  https://bugzilla.redhat.com/2556068                           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515815           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515827           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548341           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
                         │      │                  https://creativecommons.org/licenses/by/4.0/                  
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33818 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56853 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56862 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78667 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94440 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-98610.html          
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:98610                 
+                        │      │                  https://errata.almalinux.org/9/ALSA-2026-98539.html           
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:98539                 
                         │      │                  https://github.com/golang/go/issues/82345                     
                         │      │                  https://go.dev/cl/851047                                      
                         │      │                  https://go.dev/issue/82345                                    
@@ -1207,7 +1199,7 @@
                         │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
-                        │      ╰ LastModifiedDate: 2026-12-15T19:19:46.767Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
                         ├ [15] ╭ VulnerabilityID : CVE-2026-97047 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
@@ -1260,7 +1252,7 @@
                         │      │                  https://pkg.go.dev/vuln/GO-2026-7052                     
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
-                        │      ╰ LastModifiedDate: 2026-12-15T19:19:47.487Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
                         ├ [16] ╭ VulnerabilityID : CVE-2026-97048 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
@@ -1308,7 +1300,7 @@
                         │      │                  https://pkg.go.dev/vuln/GO-2026-7037                     
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
-                        │      ╰ LastModifiedDate: 2026-12-15T19:19:48.137Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
                         ├ [17] ╭ VulnerabilityID : CVE-2026-97049 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
@@ -1355,7 +1347,7 @@
                         │      │                  https://pkg.go.dev/vuln/GO-2026-7039                     
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
-                        │      ╰ LastModifiedDate: 2026-12-16T16:20:00.517Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
                         ├ [18] ╭ VulnerabilityID : CVE-2026-97050 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
@@ -1403,7 +1395,7 @@
                         │      │                  https://pkg.go.dev/vuln/GO-2026-7038                     
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
-                        │      ╰ LastModifiedDate: 2026-12-15T19:19:48.76Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
                         ├ [19] ╭ VulnerabilityID : CVE-2026-97053 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
@@ -1456,7 +1448,7 @@
                         │      │                  https://pkg.go.dev/vuln/GO-2026-7049                     
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
-                        │      ╰ LastModifiedDate: 2026-12-15T19:19:49.403Z 
+                        │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
                         ╰ [20] ╭ VulnerabilityID : CVE-2026-97054 
                                ├ VendorIDs                    
                                │                  ────────────
@@ -1509,7 +1501,7 @@
                                │                            ╰ V3Score : 5.9 
                                ├ References                                                                    
                                │                  ─────────────────────────────────────────────────────────────
-                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
                                │                  https://access.redhat.com/security/cve/CVE-2026-97054        
                                │                  https://bugzilla.redhat.com/2571442                          
                                │                  https://bugzilla.redhat.com/2571443                          
@@ -1548,8 +1540,8 @@
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
-                               │                  https://errata.rockylinux.org/RLSA-2026:102587               
+                               │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
                                │                  https://go.dev/cl/862185                                     
                                │                  https://go.dev/issue/82563                                   
                                │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
