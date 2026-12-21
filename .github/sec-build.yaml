@@ -273,9 +273,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -294,49 +298,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: golang.org/x/net@v0.61.0
-    PkgName: golang.org/x/net
-    PkgIdentifier:
-      PURL: pkg:golang/golang.org/x/net@v0.61.0
-      UID: 83e2f8ae169d6450
-    InstalledVersion: v0.61.0
-    FixedVersion: 0.64.0
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:1fbc551219932e04f8a683d6efc1a3ed9e36406b2f3081ba8d29723c0556bfc2
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97045
     VendorIDs:
@@ -382,6 +343,58 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97045
     PublishedDate: '2026-10-27T22:19:22.613Z'
     LastModifiedDate: '2026-11-04T17:17:38.33Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: golang.org/x/net@v0.61.0
+    PkgName: golang.org/x/net
+    PkgIdentifier:
+      PURL: pkg:golang/golang.org/x/net@v0.61.0
+      UID: 83e2f8ae169d6450
+    InstalledVersion: v0.61.0
+    FixedVersion: 0.64.0
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:1fbc551219932e04f8a683d6efc1a3ed9e36406b2f3081ba8d29723c0556bfc2
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97044
     VendorIDs:
     - GO-2026-7051
@@ -410,9 +423,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -431,49 +448,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: ebe42324e50384ac
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.26.12, 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:8ad53ad64c63491f8ae508b93fb74cdaa875bf5da6c641e1c986cd5572f79f6a
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97048
     VendorIDs:
@@ -502,13 +476,19 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -539,13 +519,19 @@
     - CWE-401
     VendorSeverity:
       amazon: 3
+      bitnami: 2
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -575,7 +561,12 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870225
     - https://go.dev/cl/871243
@@ -583,6 +574,7 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -613,7 +605,12 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      bitnami: 1
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 3.7
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
@@ -622,8 +619,61 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: ebe42324e50384ac
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:8ad53ad64c63491f8ae508b93fb74cdaa875bf5da6c641e1c986cd5572f79f6a
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97054
     VendorIDs:
@@ -1086,9 +1136,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -1107,49 +1161,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: golang.org/x/net@v0.58.0
-    PkgName: golang.org/x/net
-    PkgIdentifier:
-      PURL: pkg:golang/golang.org/x/net@v0.58.0
-      UID: 1dec109cafa81b6f
-    InstalledVersion: v0.58.0
-    FixedVersion: 0.64.0
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:60c9883f5b2b6a1cd8e8398dc117469475056811737a982116cab28a29fcb841
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-78659
     VendorIDs:
@@ -1554,6 +1565,58 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97045
     PublishedDate: '2026-10-27T22:19:22.613Z'
     LastModifiedDate: '2026-11-04T17:17:38.33Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: golang.org/x/net@v0.58.0
+    PkgName: golang.org/x/net
+    PkgIdentifier:
+      PURL: pkg:golang/golang.org/x/net@v0.58.0
+      UID: 1dec109cafa81b6f
+    InstalledVersion: v0.58.0
+    FixedVersion: 0.64.0
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:60c9883f5b2b6a1cd8e8398dc117469475056811737a982116cab28a29fcb841
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
 - Target: usr/bin/ctr
   Class: lang-pkgs
   Type: gobinary
@@ -1691,9 +1754,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -1712,49 +1779,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: golang.org/x/net@v0.60.0
-    PkgName: golang.org/x/net
-    PkgIdentifier:
-      PURL: pkg:golang/golang.org/x/net@v0.60.0
-      UID: 65df5b5387851ab9
-    InstalledVersion: v0.60.0
-    FixedVersion: 0.64.0
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:f51056a71de6e60e1c204b33740ed6faa4754c090893a14710dd37a7b0608a25
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97045
     VendorIDs:
@@ -1800,6 +1824,58 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97045
     PublishedDate: '2026-10-27T22:19:22.613Z'
     LastModifiedDate: '2026-11-04T17:17:38.33Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: golang.org/x/net@v0.60.0
+    PkgName: golang.org/x/net
+    PkgIdentifier:
+      PURL: pkg:golang/golang.org/x/net@v0.60.0
+      UID: 65df5b5387851ab9
+    InstalledVersion: v0.60.0
+    FixedVersion: 0.64.0
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:f51056a71de6e60e1c204b33740ed6faa4754c090893a14710dd37a7b0608a25
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97044
     VendorIDs:
     - GO-2026-7051
@@ -1828,9 +1904,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -1849,49 +1929,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: stdlib@v1.27.4
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.4
-      UID: bf1ad0f20735c372
-    InstalledVersion: v1.27.4
-    FixedVersion: 1.26.12, 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:8948e89a9c3b382924cb52b8ad97492b49ab7013d20619efa4e41b3111664ad4
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97048
     VendorIDs:
@@ -1920,13 +1957,19 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -1957,13 +2000,19 @@
     - CWE-401
     VendorSeverity:
       amazon: 3
+      bitnami: 2
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -1993,7 +2042,12 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870225
     - https://go.dev/cl/871243
@@ -2001,6 +2055,7 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -2031,7 +2086,12 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      bitnami: 1
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 3.7
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
@@ -2040,8 +2100,61 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: stdlib@v1.27.4
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.4
+      UID: bf1ad0f20735c372
+    InstalledVersion: v1.27.4
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:8948e89a9c3b382924cb52b8ad97492b49ab7013d20619efa4e41b3111664ad4
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
 - Target: usr/bin/dive
   Class: lang-pkgs
@@ -3327,9 +3440,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -3348,49 +3465,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: golang.org/x/net@v0.37.0
-    PkgName: golang.org/x/net
-    PkgIdentifier:
-      PURL: pkg:golang/golang.org/x/net@v0.37.0
-      UID: e2b66fd9a4e3dd52
-    InstalledVersion: v0.37.0
-    FixedVersion: 0.64.0
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:87db256a1deca115acc80bae3e5451045675daca57587ab07469e6928093c6dc
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2025-22872
     VendorIDs:
@@ -4112,6 +4186,58 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97045
     PublishedDate: '2026-10-27T22:19:22.613Z'
     LastModifiedDate: '2026-11-04T17:17:38.33Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: golang.org/x/net@v0.37.0
+    PkgName: golang.org/x/net
+    PkgIdentifier:
+      PURL: pkg:golang/golang.org/x/net@v0.37.0
+      UID: e2b66fd9a4e3dd52
+    InstalledVersion: v0.37.0
+    FixedVersion: 0.64.0
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:87db256a1deca115acc80bae3e5451045675daca57587ab07469e6928093c6dc
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-39824
     VendorIDs:
     - GO-2026-5024
@@ -7334,9 +7460,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -7355,49 +7485,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: stdlib@v1.24.13
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.24.13
-      UID: ae746daa41f315ef
-    InstalledVersion: v1.24.13
-    FixedVersion: 1.26.12, 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:1f2b4ceb2fc90bea221ab2e1d4c89869539f0cd7b058fe35bdd786f2f4c81321
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97048
     VendorIDs:
@@ -7426,13 +7513,19 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -7463,13 +7556,19 @@
     - CWE-401
     VendorSeverity:
       amazon: 3
+      bitnami: 2
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -7500,7 +7599,12 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      bitnami: 1
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 3.7
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
@@ -7509,6 +7613,7 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -8957,6 +9062,58 @@
     - https://www.openwall.com/lists/oss-security/2026/10/08/9
     PublishedDate: '2026-10-08T23:17:06.213Z'
     LastModifiedDate: '2026-10-15T16:18:24.967Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: stdlib@v1.24.13
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.24.13
+      UID: ae746daa41f315ef
+    InstalledVersion: v1.24.13
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:1f2b4ceb2fc90bea221ab2e1d4c89869539f0cd7b058fe35bdd786f2f4c81321
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97054
     VendorIDs:
     - GO-2026-6859
@@ -9211,9 +9368,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -9255,15 +9416,23 @@
     Fingerprint: sha256:bf24916168da1e1cc36a0d2c6fc1c42629303677cbdc50f80a27cd068ef283fc
     Title: A malicious backend returning a very large number of trailers could ca ...
     Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
+    Severity: MEDIUM
     CweIDs:
     - CWE-407
     VendorSeverity:
       amazon: 3
       azure: 2
+      bitnami: 3
       oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
     - https://go.dev/cl/862201
     - https://go.dev/cl/868107
     - https://go.dev/cl/868481
@@ -9274,6 +9443,7 @@
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
     - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97044
@@ -9304,9 +9474,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -9325,49 +9499,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: stdlib@v1.27.4
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.4
-      UID: f3a90dcb8e58f7be
-    InstalledVersion: v1.27.4
-    FixedVersion: 1.26.12, 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:00ab392b38ed81b0aff689554e9beaa0d78d6a3dd5415644e29aaafbf664432c
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97048
     VendorIDs:
@@ -9396,13 +9527,19 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -9433,13 +9570,19 @@
     - CWE-401
     VendorSeverity:
       amazon: 3
+      bitnami: 2
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -9469,7 +9612,12 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870225
     - https://go.dev/cl/871243
@@ -9477,6 +9625,7 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -9507,7 +9656,12 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      bitnami: 1
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 3.7
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
@@ -9516,8 +9670,61 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: stdlib@v1.27.4
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.4
+      UID: f3a90dcb8e58f7be
+    InstalledVersion: v1.27.4
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:00ab392b38ed81b0aff689554e9beaa0d78d6a3dd5415644e29aaafbf664432c
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
 - Target: usr/bin/nerdctl
   Class: lang-pkgs
@@ -9623,9 +9830,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -9644,49 +9855,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: golang.org/x/net@v0.61.0
-    PkgName: golang.org/x/net
-    PkgIdentifier:
-      PURL: pkg:golang/golang.org/x/net@v0.61.0
-      UID: 97352c445449705f
-    InstalledVersion: v0.61.0
-    FixedVersion: 0.64.0
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:2f5d954b8e0cc76f12837b4eedb9c231f73b31a49f34fd92748ac26c8124c6f7
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97045
     VendorIDs:
@@ -9732,6 +9900,58 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97045
     PublishedDate: '2026-10-27T22:19:22.613Z'
     LastModifiedDate: '2026-11-04T17:17:38.33Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: golang.org/x/net@v0.61.0
+    PkgName: golang.org/x/net
+    PkgIdentifier:
+      PURL: pkg:golang/golang.org/x/net@v0.61.0
+      UID: 97352c445449705f
+    InstalledVersion: v0.61.0
+    FixedVersion: 0.64.0
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:2f5d954b8e0cc76f12837b4eedb9c231f73b31a49f34fd92748ac26c8124c6f7
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97044
     VendorIDs:
     - GO-2026-7051
@@ -9760,9 +9980,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -9781,49 +10005,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: stdlib@v1.26.11
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.11
-      UID: fac15bf6cb756d78
-    InstalledVersion: v1.26.11
-    FixedVersion: 1.26.12, 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:9530e782bbccbeff091e6527b783e6551df868992b60e04bd4589e1c6f585e78
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97048
     VendorIDs:
@@ -9852,13 +10033,19 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -9889,13 +10076,19 @@
     - CWE-401
     VendorSeverity:
       amazon: 3
+      bitnami: 2
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -9926,7 +10119,12 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      bitnami: 1
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 3.7
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
@@ -9935,8 +10133,61 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: stdlib@v1.26.11
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.26.11
+      UID: fac15bf6cb756d78
+    InstalledVersion: v1.26.11
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:9530e782bbccbeff091e6527b783e6551df868992b60e04bd4589e1c6f585e78
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
 - Target: usr/bin/oras
   Class: lang-pkgs
@@ -11670,9 +11921,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -11691,49 +11946,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: 7b72f38889a1175a
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.26.12, 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:4bc869481d3fda04033ff7af8c6f1d74ec51e226e26226bed95ef5f94cefb99e
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97048
     VendorIDs:
@@ -11762,13 +11974,19 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -11799,13 +12017,19 @@
     - CWE-401
     VendorSeverity:
       amazon: 3
+      bitnami: 2
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -11835,7 +12059,12 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870225
     - https://go.dev/cl/871243
@@ -11843,6 +12072,7 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -11873,7 +12103,12 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      bitnami: 1
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 3.7
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
@@ -11882,8 +12117,61 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: 7b72f38889a1175a
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:4bc869481d3fda04033ff7af8c6f1d74ec51e226e26226bed95ef5f94cefb99e
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97054
     VendorIDs:
@@ -12234,9 +12522,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -12255,49 +12547,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: golang.org/x/net@v0.61.0
-    PkgName: golang.org/x/net
-    PkgIdentifier:
-      PURL: pkg:golang/golang.org/x/net@v0.61.0
-      UID: 6417f21a19aa5f6b
-    InstalledVersion: v0.61.0
-    FixedVersion: 0.64.0
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:e0ed862a358e1daf01139408c79028e9ed87cb6a1e53cbbbf23af1fcfc6c0ede
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97045
     VendorIDs:
@@ -12343,6 +12592,58 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97045
     PublishedDate: '2026-10-27T22:19:22.613Z'
     LastModifiedDate: '2026-11-04T17:17:38.33Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: golang.org/x/net@v0.61.0
+    PkgName: golang.org/x/net
+    PkgIdentifier:
+      PURL: pkg:golang/golang.org/x/net@v0.61.0
+      UID: 6417f21a19aa5f6b
+    InstalledVersion: v0.61.0
+    FixedVersion: 0.64.0
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:e0ed862a358e1daf01139408c79028e9ed87cb6a1e53cbbbf23af1fcfc6c0ede
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97044
     VendorIDs:
     - GO-2026-7051
@@ -12371,9 +12672,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -12392,49 +12697,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: stdlib@v1.27.4
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.4
-      UID: 50ac1fa13cb05e16
-    InstalledVersion: v1.27.4
-    FixedVersion: 1.26.12, 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:c810f73d9a5447018e22071831beef0784b57272943da9965337e48ae7de80c5
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97048
     VendorIDs:
@@ -12463,13 +12725,19 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -12500,13 +12768,19 @@
     - CWE-401
     VendorSeverity:
       amazon: 3
+      bitnami: 2
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -12536,7 +12810,12 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870225
     - https://go.dev/cl/871243
@@ -12544,6 +12823,7 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -12574,7 +12854,12 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      bitnami: 1
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 3.7
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
@@ -12583,8 +12868,61 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: stdlib@v1.27.4
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.4
+      UID: 50ac1fa13cb05e16
+    InstalledVersion: v1.27.4
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:c810f73d9a5447018e22071831beef0784b57272943da9965337e48ae7de80c5
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
 - Target: usr/bin/skopeo
   Class: lang-pkgs
@@ -12842,9 +13180,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -12863,49 +13205,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: golang.org/x/net@v0.60.0
-    PkgName: golang.org/x/net
-    PkgIdentifier:
-      PURL: pkg:golang/golang.org/x/net@v0.60.0
-      UID: 5af911d82867e6bb
-    InstalledVersion: v0.60.0
-    FixedVersion: 0.64.0
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:12ebddde13114e2f3ba4ea8e3029a8846b428693d32238400dda88c22214782b
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97045
     VendorIDs:
@@ -12951,6 +13250,58 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97045
     PublishedDate: '2026-10-27T22:19:22.613Z'
     LastModifiedDate: '2026-11-04T17:17:38.33Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: golang.org/x/net@v0.60.0
+    PkgName: golang.org/x/net
+    PkgIdentifier:
+      PURL: pkg:golang/golang.org/x/net@v0.60.0
+      UID: 5af911d82867e6bb
+    InstalledVersion: v0.60.0
+    FixedVersion: 0.64.0
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:12ebddde13114e2f3ba4ea8e3029a8846b428693d32238400dda88c22214782b
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
 - Target: usr/bin/syft
   Class: lang-pkgs
   Type: gobinary
@@ -13044,9 +13395,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -13088,15 +13443,23 @@
     Fingerprint: sha256:1727b84c4845641e72c78d9f30411a14e1c90c8a8b9d20bc421f22ef68d2013c
     Title: A malicious backend returning a very large number of trailers could ca ...
     Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
+    Severity: MEDIUM
     CweIDs:
     - CWE-407
     VendorSeverity:
       amazon: 3
       azure: 2
+      bitnami: 3
       oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
     - https://go.dev/cl/862201
     - https://go.dev/cl/868107
     - https://go.dev/cl/868481
@@ -13107,6 +13470,7 @@
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
     - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
     PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97044
@@ -13137,9 +13501,13 @@
     VendorSeverity:
       amazon: 3
       azure: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
@@ -13158,49 +13526,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7051
     - https://www.cve.org/CVERecord?id=CVE-2026-97044
     PublishedDate: '2026-12-10T22:21:08.41Z'
-    LastModifiedDate: '2026-12-18T23:23:48.647Z'
-  - VulnerabilityID: CVE-2026-97047
-    VendorIDs:
-    - GO-2026-7052
-    PkgID: stdlib@v1.27.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.27.3
-      UID: 5f541fb34d7a3973
-    InstalledVersion: v1.27.3
-    FixedVersion: 1.26.12, 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
-      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:15088dd1eb5e09b9b15cde6166d7bd2fe8a305feb5d117aa389141cb99ecbab1
-    Title: A malicious backend returning a very large number of trailers could ca ...
-    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
-    Severity: HIGH
-    CweIDs:
-    - CWE-407
-    VendorSeverity:
-      amazon: 3
-      azure: 2
-      oracle-oval: 3
-    References:
-    - https://advisory.echohq.com/cve/CVE-2026-97047
-    - https://go.dev/cl/862201
-    - https://go.dev/cl/868107
-    - https://go.dev/cl/868481
-    - https://go.dev/cl/868821
-    - https://go.dev/issue/82948
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://linux.oracle.com/cve/CVE-2026-97047.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
-    - https://pkg.go.dev/vuln/GO-2026-7052
-    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97048
     VendorIDs:
@@ -13229,13 +13554,19 @@
     - CWE-1325
     VendorSeverity:
       amazon: 3
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870223
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -13266,13 +13597,19 @@
     - CWE-401
     VendorSeverity:
       amazon: 3
+      bitnami: 2
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
     - https://go.dev/cl/870224
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -13302,7 +13639,12 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      bitnami: 3
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
     References:
     - https://go.dev/cl/870225
     - https://go.dev/cl/871243
@@ -13310,6 +13652,7 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
@@ -13340,7 +13683,12 @@
     - CWE-923
     VendorSeverity:
       amazon: 3
+      bitnami: 1
       oracle-oval: 3
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 3.7
     References:
     - https://go.dev/cl/865664
     - https://go.dev/cl/865947
@@ -13349,8 +13697,61 @@
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
     - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
+    LastModifiedDate: '2026-12-18T23:23:48.647Z'
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: 5f541fb34d7a3973
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:6c9237b09598d0c777b9bce38a910567173d824ec5b5c923be543bc1af01170b
+      DiffID: sha256:a55eeebad47a0e0d0149c087a51915f055cf501f974d6fcc6b4ede7fa960715b
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:15088dd1eb5e09b9b15cde6166d7bd2fe8a305feb5d117aa389141cb99ecbab1
+    Title: A malicious backend returning a very large number of trailers could ca ...
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    VendorSeverity:
+      amazon: 3
+      azure: 2
+      bitnami: 3
+      oracle-oval: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://advisory.echohq.com/cve/CVE-2026-97047
+    - https://github.com/golang/go/issues/82948
+    - https://github.com/golang/net/commit/b0d03812f6bfadbe84b13904075ed846bc851f4d%20%28v0.64.0%29
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://linux.oracle.com/cve/CVE-2026-97047.html
+    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-97047
+    - https://pkg.go.dev/vuln/GO-2026-7052
+    - https://www.cve.org/CVERecord?id=CVE-2026-97047
+    PublishedDate: '2026-12-10T22:21:08.54Z'
     LastModifiedDate: '2026-12-18T23:23:48.647Z'
   - VulnerabilityID: CVE-2026-97054
     VendorIDs:
