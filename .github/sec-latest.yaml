@@ -595,6 +595,55 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-85280
     PublishedDate: '2026-12-10T23:17:33.22Z'
     LastModifiedDate: '2026-12-18T21:27:13.31Z'
+  - VulnerabilityID: CVE-2026-37236
+    VendorIDs:
+    - GHSA-6gx8-r37x-4vw8
+    PkgID: github.com/grpc-ecosystem/grpc-gateway/v2@v2.27.7
+    PkgName: github.com/grpc-ecosystem/grpc-gateway/v2
+    PkgIdentifier:
+      PURL: pkg:golang/github.com/grpc-ecosystem/grpc-gateway/v2@v2.27.7
+      UID: fb9070ddb66eccfc
+    InstalledVersion: v2.27.7
+    FixedVersion: 2.29.0
+    Status: fixed
+    Layer:
+      Digest: sha256:5f01173da442c056c8467998fb929bd914e7b87cc446cedca29e82d531683682
+      DiffID: sha256:3fd004286b7dd873355eba4d28127a8e8ade50d39c6ebce7c4a667c6ff7cc2fe
+    SeveritySource: ghsa
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-37236
+    DataSource:
+      ID: ghsa
+      Name: GitHub Security Advisory Go
+      URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
+    Fingerprint: sha256:4135b05988f11a8211e39f8cb4c595e811ec9bfc94ea3e2596c37a9e58b8fc80
+    Title: 'github.com/grpc-ecosystem/grpc-gateway: github.com/grpc-ecosystem/grpc-gateway/v2: grpc-gateway: Access control bypass via X-HTTP-Method-Override header'
+    Description: grpc-gateway v2.28.0 is vulnerable to Incorrect Access Control. The application processes the X-HTTP-Method-Override header in ServeMux.ServeHTTP without restricting allowed methods. When a POST request with Content-Type application/x-www-form-urlencoded includes this header, the request method is rewritten to an arbitrary attacker-supplied value before routing. This allows bypassing method-based access controls enforced by upstream proxies or WAFs.
+    Severity: CRITICAL
+    CweIDs:
+    - CWE-639
+    VendorSeverity:
+      azure: 2
+      ghsa: 4
+      redhat: 2
+    CVSS:
+      ghsa:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+        V3Score: 9.8
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N
+        V3Score: 5.4
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-37236
+    - https://github.com/grpc-ecosystem/grpc-gateway
+    - https://github.com/grpc-ecosystem/grpc-gateway/commit/72123cd4f32545f6e1376873f412dcdcbcf29acc
+    - https://github.com/grpc-ecosystem/grpc-gateway/pull/6447
+    - https://github.com/grpc-ecosystem/grpc-gateway/releases/tag/v2.29.0
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-37236
+    - https://s00me00ne.com/cve/cve-2026-37236
+    - https://s00me00ne.com/cve/cve-2026-37236/
+    - https://www.cve.org/CVERecord?id=CVE-2026-37236
+    PublishedDate: '2026-08-28T16:17:46.157Z'
+    LastModifiedDate: '2026-09-08T19:42:20.313Z'
   - VulnerabilityID: GHSA-pmwq-pjrm-6p5r
     PkgID: github.com/in-toto/in-toto-golang@v0.10.0
     PkgName: github.com/in-toto/in-toto-golang
@@ -3415,7 +3464,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -3474,7 +3523,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -5454,7 +5503,7 @@
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
@@ -5497,7 +5546,7 @@
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
@@ -5542,7 +5591,7 @@
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
@@ -5668,7 +5717,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -5727,7 +5776,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -6959,7 +7008,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -7018,7 +7067,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -7538,7 +7587,7 @@
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
@@ -7581,7 +7630,7 @@
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
@@ -7624,7 +7673,7 @@
     - https://go.dev/issue/83251
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
@@ -7669,7 +7718,7 @@
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
@@ -8210,7 +8259,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -8269,7 +8318,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -8789,7 +8838,7 @@
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
@@ -8832,7 +8881,7 @@
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
@@ -8875,7 +8924,7 @@
     - https://go.dev/issue/83251
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
@@ -8920,7 +8969,7 @@
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
@@ -9256,6 +9305,56 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-42306
     PublishedDate: '2026-06-12T19:16:27.49Z'
     LastModifiedDate: '2026-06-17T10:47:39.96Z'
+  - VulnerabilityID: CVE-2026-92543
+    VendorIDs:
+    - GHSA-7cfq-22r6-qp73
+    PkgID: github.com/docker/docker@v28.0.4+incompatible
+    PkgName: github.com/docker/docker
+    PkgIdentifier:
+      PURL: pkg:golang/github.com/docker/docker@v28.0.4%2Bincompatible
+      UID: 5c339878823561e5
+    InstalledVersion: v28.0.4+incompatible
+    Status: affected
+    Layer:
+      Digest: sha256:5f01173da442c056c8467998fb929bd914e7b87cc446cedca29e82d531683682
+      DiffID: sha256:3fd004286b7dd873355eba4d28127a8e8ade50d39c6ebce7c4a667c6ff7cc2fe
+    SeveritySource: ghsa
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-92543
+    DataSource:
+      ID: ghsa
+      Name: GitHub Security Advisory Go
+      URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
+    Fingerprint: sha256:cdfac6860053c60b14874308c5fba1e6895b7eef893b6572d8df971df7dd7983
+    Title: 'github.com/moby/moby: Docker Engine: Certificate verification bypass via flawed registry DNS check'
+    Description: Docker Engine classifies a registry hostname as insecure using an any-match DNS check. loadInsecureRegistries() injects 127.0.0.0/8 and ::1/128 as insecure CIDRs by default. isCIDRMatch resolves all of the hostname's addresses and returns true if a single address is in the insecure CIDR list. Because the transport re-dials the hostname rather than the CIDR-matching address, a DNS answer set of one loopback IP plus a non-loopback attacker IP disables certificate verification and enables HTTP fallback for the registry connection.
+    Severity: HIGH
+    CweIDs:
+    - CWE-295
+    - CWE-319
+    VendorSeverity:
+      amazon: 3
+      azure: 3
+      ghsa: 3
+      redhat: 3
+    CVSS:
+      ghsa:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
+        V40Score: 7.6
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
+        V3Score: 7.4
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-92543
+    - https://github.com/moby/moby
+    - https://github.com/moby/moby/commit/db9f143dae0692f11ee7a2d32cdc9066049a673b
+    - https://github.com/moby/moby/commit/fa42933fd5c2eda65cedbdf84657e77fa860530b
+    - https://github.com/moby/moby/releases/tag/docker-v29.8.2
+    - https://github.com/moby/moby/security/advisories/GHSA-7cfq-22r6-qp73
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-92543
+    - https://nvd.nist.gov/vuln/detail/cve-2026-92543
+    - https://www.cve.org/CVERecord?id=CVE-2026-92543
+    PublishedDate: '2026-10-07T17:17:02.727Z'
+    LastModifiedDate: '2026-10-08T20:46:35.26Z'
   - VulnerabilityID: CVE-2026-33997
     VendorIDs:
     - GHSA-pxq6-2prw-chj9
@@ -10727,7 +10826,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -10786,7 +10885,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -14438,7 +14537,7 @@
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
@@ -14481,7 +14580,7 @@
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
@@ -14526,7 +14625,7 @@
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
@@ -15303,7 +15402,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -15362,7 +15461,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -16377,7 +16476,7 @@
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
@@ -16420,7 +16519,7 @@
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
@@ -16463,7 +16562,7 @@
     - https://go.dev/issue/83251
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
@@ -16508,7 +16607,7 @@
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
@@ -17038,7 +17137,7 @@
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
@@ -17081,7 +17180,7 @@
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
@@ -17124,7 +17223,7 @@
     - https://go.dev/issue/83251
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
@@ -17169,7 +17268,7 @@
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
@@ -17487,6 +17586,57 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-116591
     PublishedDate: '2026-10-26T22:16:55.783Z'
     LastModifiedDate: '2026-10-27T16:03:45.247Z'
+  - VulnerabilityID: CVE-2026-92543
+    VendorIDs:
+    - GHSA-7cfq-22r6-qp73
+    PkgID: github.com/moby/moby/v2@v2.0.0-beta.24
+    PkgName: github.com/moby/moby/v2
+    PkgIdentifier:
+      PURL: pkg:golang/github.com/moby/moby/v2@v2.0.0-beta.24
+      UID: fa397fe15bfcbca1
+    InstalledVersion: v2.0.0-beta.24
+    FixedVersion: 2.0.0-beta.25
+    Status: fixed
+    Layer:
+      Digest: sha256:5f01173da442c056c8467998fb929bd914e7b87cc446cedca29e82d531683682
+      DiffID: sha256:3fd004286b7dd873355eba4d28127a8e8ade50d39c6ebce7c4a667c6ff7cc2fe
+    SeveritySource: ghsa
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-92543
+    DataSource:
+      ID: ghsa
+      Name: GitHub Security Advisory Go
+      URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
+    Fingerprint: sha256:600c3dffc86eecb59e32a7bfde5c76dea47836110271ae73e4148fa3e9e9d4b6
+    Title: 'github.com/moby/moby: Docker Engine: Certificate verification bypass via flawed registry DNS check'
+    Description: Docker Engine classifies a registry hostname as insecure using an any-match DNS check. loadInsecureRegistries() injects 127.0.0.0/8 and ::1/128 as insecure CIDRs by default. isCIDRMatch resolves all of the hostname's addresses and returns true if a single address is in the insecure CIDR list. Because the transport re-dials the hostname rather than the CIDR-matching address, a DNS answer set of one loopback IP plus a non-loopback attacker IP disables certificate verification and enables HTTP fallback for the registry connection.
+    Severity: HIGH
+    CweIDs:
+    - CWE-295
+    - CWE-319
+    VendorSeverity:
+      amazon: 3
+      azure: 3
+      ghsa: 3
+      redhat: 3
+    CVSS:
+      ghsa:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
+        V40Score: 7.6
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
+        V3Score: 7.4
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-92543
+    - https://github.com/moby/moby
+    - https://github.com/moby/moby/commit/db9f143dae0692f11ee7a2d32cdc9066049a673b
+    - https://github.com/moby/moby/commit/fa42933fd5c2eda65cedbdf84657e77fa860530b
+    - https://github.com/moby/moby/releases/tag/docker-v29.8.2
+    - https://github.com/moby/moby/security/advisories/GHSA-7cfq-22r6-qp73
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-92543
+    - https://nvd.nist.gov/vuln/detail/cve-2026-92543
+    - https://www.cve.org/CVERecord?id=CVE-2026-92543
+    PublishedDate: '2026-10-07T17:17:02.727Z'
+    LastModifiedDate: '2026-10-08T20:46:35.26Z'
   - VulnerabilityID: CVE-2026-92542
     VendorIDs:
     - GHSA-6m9p-4h64-m6vh
@@ -17834,7 +17984,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -17893,7 +18043,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -18654,7 +18804,7 @@
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
@@ -18697,7 +18847,7 @@
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
@@ -18742,7 +18892,7 @@
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
@@ -18868,7 +19018,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -18927,7 +19077,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -22615,7 +22765,7 @@
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
@@ -22658,7 +22808,7 @@
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
@@ -22703,7 +22853,7 @@
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
@@ -22829,7 +22979,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -22888,7 +23038,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -24656,7 +24806,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -24715,7 +24865,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -25545,7 +25695,7 @@
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
@@ -25588,7 +25738,7 @@
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
@@ -25631,7 +25781,7 @@
     - https://go.dev/issue/83251
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97050.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97050
     - https://pkg.go.dev/vuln/GO-2026-7038
     PublishedDate: '2026-12-10T22:21:08.867Z'
@@ -25676,7 +25826,7 @@
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
@@ -26371,7 +26521,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -26430,7 +26580,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
@@ -27191,7 +27341,7 @@
     - https://go.dev/issue/83243
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97048.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97048
     - https://pkg.go.dev/vuln/GO-2026-7037
     PublishedDate: '2026-12-10T22:21:08.653Z'
@@ -27234,7 +27384,7 @@
     - https://go.dev/issue/83244
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97049.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97049
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
@@ -27279,7 +27429,7 @@
     - https://go.dev/issue/83349
     - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
     - https://linux.oracle.com/cve/CVE-2026-97053.html
-    - https://linux.oracle.com/errata/ELSA-2026-115888.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97053
     - https://pkg.go.dev/vuln/GO-2026-7049
     PublishedDate: '2026-12-10T22:21:08.98Z'
@@ -27405,7 +27555,7 @@
       amazon: 3
       azure: 3
       bitnami: 3
-      oracle-oval: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -27464,7 +27614,7 @@
     - https://groups.google.com/g/golang-announce/c/U2fTuyDJznI
     - https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs
     - https://linux.oracle.com/cve/CVE-2026-78659.html
-    - https://linux.oracle.com/errata/ELSA-2026-104779.html
+    - https://linux.oracle.com/errata/ELSA-2026-119834.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-78659
     - https://pkg.go.dev/vuln/GO-2026-6603
     - https://ubuntu.com/security/notices/USN-8935-1
