@@ -1,0 +1,21 @@
+name: Install binary pairs
+description: Verify run artifacts and restore executable modes before Docker COPY
+inputs:
+  tools:
+    description: Space-separated tools
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: actions/download-artifact@v4
+      with:
+        pattern: pair-*
+        merge-multiple: true
+    - shell: bash
+      env:
+        TOOLS: ${{ inputs.tools }}
+      run: |
+        for tool in $TOOLS; do
+          python3 .github/binaries.py "$tool" install
+        done
+        rm -f crictl.tar skopeo.tar dive.tar

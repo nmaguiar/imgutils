@@ -1,0 +1,112 @@
+name: Prepare binary pair
+on:
+  workflow_call:
+    inputs:
+      tool:
+        required: true
+        type: string
+      fresh:
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    env:
+      TOOL: ${{ inputs.tool }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: recipe
+        run: python3 .github/binaries.py "$TOOL" info >> "$GITHUB_OUTPUT"
+
+      # Each writer owns its key. Cancellation cannot delete or replace another run.
+      - uses: actions/cache/restore@v5
+        id: restore
+        if: '!inputs.fresh'
+        continue-on-error: true
+        with:
+          path: ${{ inputs.tool }}.tar
+          key: ${{ steps.recipe.outputs.prefix }}${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ${{ steps.recipe.outputs.prefix }}
+      - id: warm
+        if: steps.restore.outputs.cache-matched-key != ''
+        continue-on-error: true
+        run: python3 .github/binaries.py "$TOOL" check
+
+      - uses: docker/setup-qemu-action@v3
+        if: steps.warm.outcome != 'success'
+        with:
+          platforms: arm64
+          cache-image: false
+      - uses: actions/cache/restore@v5
+        id: legacy
+        if: "!inputs.fresh && steps.restore.outputs.cache-matched-key == '' && steps.recipe.outputs.legacy == 'true'"
+        continue-on-error: true
+        with:
+          key: ${{ inputs.tool }}
+          path: ${{ steps.recipe.outputs.glob }}
+      - id: migrate
+        if: steps.legacy.outputs.cache-hit == 'true'
+        continue-on-error: true
+        run: |
+          python3 .github/binaries.py "$TOOL" legacy
+          echo "::warning::Using validated legacy $TOOL binaries without original recipe metadata"
+
+      - id: rebuild
+        if: steps.warm.outcome != 'success' && steps.migrate.outcome != 'success'
+        continue-on-error: ${{ !inputs.fresh }}
+        run: |
+          if [[ "$FRESH" != true ]]; then
+            echo "::warning::No usable $TOOL pair. Regenerating both architectures"
+          fi
+          python3 .github/binaries.py "$TOOL" build
+        env:
+          FRESH: ${{ inputs.fresh }}
+
+      # A bad newest entry can mask an older valid generation. Only use the
+      # matching recipe namespace and revalidate the archive after retrieval.
+      - id: previous
+        if: "!inputs.fresh && steps.rebuild.outcome == 'failure'"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREFIX: ${{ steps.recipe.outputs.prefix }}
+          BAD: ${{ steps.restore.outputs.cache-matched-key }}
+        run: |
+          echo "::warning::Failed to regenerate $TOOL. Trying a previous compatible generation"
+          rm -f "$TOOL.tar"
+          gh api "repos/$GITHUB_REPOSITORY/actions/caches?key=$PREFIX&sort=created_at&direction=desc&per_page=100" |
+            jq -er --arg prefix "$PREFIX" --arg bad "$BAD" '
+              [.actions_caches[] | select(.ref == "refs/heads/main") | .key |
+               select(test("^" + $prefix + "[0-9]+-[0-9]+$") and . != $bad)] | first // error("No compatible generation") |
+               "key=" + .' >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v5
+        if: steps.previous.outputs.key != ''
+        with:
+          key: ${{ steps.previous.outputs.key }}
+          path: ${{ inputs.tool }}.tar
+          fail-on-cache-miss: true
+
+      - name: Require a complete validated pair
+        run: python3 .github/binaries.py "$TOOL" check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pair-${{ inputs.tool }}
+          path: ${{ inputs.tool }}.tar
+          if-no-files-found: error
+          overwrite: true
+          compression-level: 0
+      - uses: actions/cache/save@v5
+        if: >-
+          github.repository == 'nmaguiar/imgutils' && github.ref == 'refs/heads/main' &&
+          github.event_name != 'pull_request' &&
+          (steps.rebuild.outcome == 'success' || steps.migrate.outcome == 'success')
+        continue-on-error: true
+        with:
+          key: ${{ steps.recipe.outputs.prefix }}${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ inputs.tool }}.tar

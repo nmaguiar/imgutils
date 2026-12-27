@@ -11,7 +11,13 @@ on:
 
 jobs:
 
+  build-crictl:
+    uses: ./.github/workflows/prepare-binary.yml
+    with:
+      tool: crictl
+
   build-lite:
+    needs: build-crictl
 
     runs-on: ubuntu-latest
 
@@ -30,12 +36,9 @@ jobs:
     - name: Set up Docker Buildx
       uses: docker/setup-buildx-action@v3
 
-    - name: Cache crictl
-      uses: actions/cache@v5
+    - uses: ./.github/actions/install-binaries
       with:
-        key : crictl
-        path: |
-          crictl_*
+        tools: crictl
 
     - name: Login to DockerHub
       uses: docker/login-action@v3
