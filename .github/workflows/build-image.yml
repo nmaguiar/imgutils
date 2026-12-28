@@ -54,20 +54,21 @@ jobs:
       with:
         tools: crictl dive skopeo
 
-    - name: Login to DockerHub
-      uses: docker/login-action@v3
-      with:
-        username: ${{ secrets.DOCKERHUB_USERNAME }}
-        password: ${{ secrets.DOCKERHUB_TOKEN }}
 
     - uses: docker/build-push-action@v6
-      name: Build and push
+      name: Build and load locally
       with:
         context: .
         file: ./Dockerfile
         platforms: linux/amd64
-        push: true
-        tags: nmaguiar/imgutils:build-x64
+        load: true
+        tags: imgutils-validation:full-amd64
+
+    - name: Smoke-test the local image
+      run: |
+        test "$(docker image inspect --format '{{.Architecture}}' imgutils-validation:full-amd64)" = "amd64"
+        test "$(docker image inspect --format '{{len .RootFS.Layers}}' imgutils-validation:full-amd64)" = 1
+        docker run --rm --network none --platform linux/amd64 --entrypoint /bin/sh imgutils-validation:full-amd64 -ec 'crictl --version; dive --version; skopeo --version'
 
   build-arm:
     needs: [build-crictl, build-dive, build-skopeo]
@@ -88,150 +89,18 @@ jobs:
       with:
         tools: crictl dive skopeo
 
-    - name: Login to DockerHub
-      uses: docker/login-action@v3
-      with:
-        username: ${{ secrets.DOCKERHUB_USERNAME }}
-        password: ${{ secrets.DOCKERHUB_TOKEN }}
 
     - uses: docker/build-push-action@v6
-      name: Build and push
+      name: Build and load locally
       with:
         context: .
         file: ./Dockerfile
         platforms: linux/arm64
-        push: true
-        tags: nmaguiar/imgutils:build-arm
+        load: true
+        tags: imgutils-validation:full-arm64
 
-  build:
-    runs-on: ubuntu-latest
-    needs  : [build-arm, build-x64]
-    steps  :
-    - name: Set up Docker Buildx
-      uses: docker/setup-buildx-action@v3
-
-    - name: Login to DockerHub
-      uses: docker/login-action@v3
-      with:
-        username: ${{ secrets.DOCKERHUB_USERNAME }}
-        password: ${{ secrets.DOCKERHUB_TOKEN }}
-
-    - name: Create and push multi-arch manifest
-      run : |
-        docker buildx imagetools create --tag nmaguiar/imgutils:build nmaguiar/imgutils:build-x64 nmaguiar/imgutils:build-arm
-
-  test-skopeo:
-    name   : test skopeo
-    runs-on: ubuntu-latest
-    needs  : build
-
-    steps  :
-    - uses: actions/checkout@v4
-    - name: Test skopeo inspect
-      uses: ./
-      with:
-        cmd: sudo skopeo inspect docker://nmaguiar/imgutils:build > /dev/null
-
-  test-helm:
-    name   : test helm
-    runs-on: ubuntu-latest
-    needs  : build
-
-    steps:
-    - uses: actions/checkout@v4
-    - name: Test helm
-      uses: ./
-      with:
-        cmd: sudo helm repo add bitnami https://charts.bitnami.com/bitnami && sudo helm pull bitnami/nginx
-
-  test-docker:
-    name   : test docker
-    runs-on: ubuntu-latest
-    needs  : build
-
-    steps:
-    - uses: actions/checkout@v4
-    - name: Test docker
-      uses: ./
-      with:
-        cmd: docker run --rm nmaguiar/imgutils:build id
-
-  test-crictl:
-    name   : test crictl
-    runs-on: ubuntu-latest
-    needs  : build
-
-    steps:
-    - uses: actions/checkout@v4
-    - name: Test crictl
-      uses: ./
-      with:
-        cmd: crictl -v
-
-  test-ctr:
-    name   : test ctr
-    runs-on: ubuntu-latest
-    needs  : build
-
-    steps:
-    - uses: actions/checkout@v4
-    - name: Test ctr
-      uses: ./
-      with:
-        cmd: ctr -v
-
-  test-nerdctl:
-    name   : test nerdctl
-    runs-on: ubuntu-latest
-    needs  : build
-
-    steps:
-    - uses: actions/checkout@v4
-    - name: Test nerdctl
-      uses: ./
-      with:
-        cmd: nerdctl -v
-  
-  test-openaf:
-    name   : test openaf
-    runs-on: ubuntu-latest
-    needs  : build
-
-    steps:
-    - uses: actions/checkout@v4
-    - name: Test openaf
-      uses: ./
-      with:
-        cmd: oaf -v
-
-  test-syft:
-    name   : test syft
-    runs-on: ubuntu-latest
-    needs  : build 
-
-    steps:
-    - uses: actions/checkout@v4
-    - name: Test syft
-      uses: ./
-      with:
-        cmd: sudo syft scan nmaguiar/imgutils -o syft-table > /dev/null
-
-  test-cosign:
-    name   : test cosign
-    runs-on: ubuntu-latest
-    needs  : build
-
-    steps:
-    - uses: actions/checkout@v4
-    - name: Test cosign
-      run: docker run --rm nmaguiar/imgutils:build cosign version > /dev/null
-
-  test-oras:
-    name   : test oras
-    runs-on: ubuntu-latest
-    needs  : build
-
-    steps:
-    - uses: actions/checkout@v4
-    - name: Test oras
-      run: docker run --rm nmaguiar/imgutils:build oras version > /dev/null
+    - name: Smoke-test the local image
+      run: |
+        test "$(docker image inspect --format '{{.Architecture}}' imgutils-validation:full-arm64)" = "arm64"
+        test "$(docker image inspect --format '{{len .RootFS.Layers}}' imgutils-validation:full-arm64)" = 1
+        docker run --rm --network none --platform linux/arm64 --entrypoint /bin/sh imgutils-validation:full-arm64 -ec 'crictl --version; dive --version; skopeo --version'

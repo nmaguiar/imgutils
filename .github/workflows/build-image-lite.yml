@@ -22,7 +22,16 @@ jobs:
   build-lite:
     needs: build-crictl
 
-    runs-on: ubuntu-latest
+    name: Build Lite (${{ matrix.arch }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: amd64
+            runner: ubuntu-latest
+          - arch: arm64
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
 
     permissions:
       id-token: write
@@ -43,25 +52,17 @@ jobs:
       with:
         tools: crictl
 
-    - name: Login to DockerHub
-      uses: docker/login-action@v3
-      with:
-        username: ${{ secrets.DOCKERHUB_USERNAME }}
-        password: ${{ secrets.DOCKERHUB_TOKEN }}
 
     - uses: docker/build-push-action@v6
-      name: Build and push
+      name: Build and load locally
       with:
-        platforms: linux/amd64,linux/arm64
+        platforms: linux/${{ matrix.arch }}
         file     : Dockerfile.lite
-        push     : true
-        tags     : nmaguiar/imgutils:build-lite
+        load     : true
+        tags     : imgutils-validation:lite
         context  : .
 
-    # - uses: docker/build-push-action@v7
-    #   name: Build and push ubi
-    #   with:
-    #     platforms: linux/amd64,linux/arm64
-    #     file: Dockerfile.ubi
-    #     push: true
-    #     tags: nmaguiar/imgutils:ubi-build
+    - name: Smoke-test the local image
+      run: |
+        test "$(docker image inspect --format '{{.Architecture}}' imgutils-validation:lite)" = "${{ matrix.arch }}"
+        docker run --rm --network none --platform linux/${{ matrix.arch }} --entrypoint /bin/sh imgutils-validation:lite -ec 'crictl --version'
