@@ -12,16 +12,25 @@ on:
 jobs:
 
   build-crictl:
+    permissions:
+      contents: read
+      actions: read
     uses: ./.github/workflows/prepare-binary.yml
     with:
       tool: crictl
 
   build-dive:
+    permissions:
+      contents: read
+      actions: read
     uses: ./.github/workflows/prepare-binary.yml
     with:
       tool: dive
 
   build-skopeo:
+    permissions:
+      contents: read
+      actions: read
     uses: ./.github/workflows/prepare-binary.yml
     with:
       tool: skopeo

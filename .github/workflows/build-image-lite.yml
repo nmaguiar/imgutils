@@ -12,6 +12,9 @@ on:
 jobs:
 
   build-crictl:
+    permissions:
+      contents: read
+      actions: read
     uses: ./.github/workflows/prepare-binary.yml
     with:
       tool: crictl
