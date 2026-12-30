@@ -6,7 +6,315 @@
       ├ Class          : lang-pkgs 
       ├ Type           : gobinary 
       ├ Packages        
-      ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-128085 
+      ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-162188 
+                        │      ├ VendorIDs                           
+                        │      │                  ───────────────────
+                        │      │                  GHSA-49pp-h3pg-v763
+                        │      │                  
+                        │      ├ PkgID           : go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.46.0 
+                        │      ├ PkgName         : go.opentelemetry.io/otel/exporters/otlp/otlptrace 
+                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/ot
+                        │      │                  │       lptrace@v1.46.0 
+                        │      │                  ╰ UID : 5eefdbf9fcc6eda7 
+                        │      ├ InstalledVersion: v1.46.0 
+                        │      ├ FixedVersion    : 1.48.0 
+                        │      ├ Status          : fixed 
+                        │      ├ Layer            ╭ Digest: sha256:83fc9b37dbcf555cb8ec96d30be069b85e30ae4db1b1
+                        │      │                  │         8e4717755f4e4e2e6bac 
+                        │      │                  ╰ DiffID: sha256:9c543b0bc74c77cce0e11076a232c21e59f4e5175d51
+                        │      │                            9f8c9e609fb29f18b7f2 
+                        │      ├ SeveritySource  : ghsa 
+                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-162188 
+                        │      ├ DataSource       ╭ ID  : ghsa 
+                        │      │                  ├ Name: GitHub Security Advisory Go 
+                        │      │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+e
+                        │      │                          cosystem%3Ago 
+                        │      ├ Fingerprint     : sha256:da4f239cdd93c05250369f9ae5beae9b33af64883b815833c9a67
+                        │      │                   466d8be0108 
+                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
+                        │      │                   unrelated spans in an OTLP export batch 
+                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                        │      │                   Prior to stable exporter version 1.48.0 and log exporter
+                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
+                        │      │                   can place invalid UTF-8 strings into protobuf string fields
+                        │      │                   without normalization. In a network-facing trace
+                        │      │                   configuration, unauthenticated request metadata such as
+                        │      │                   User-Agent can supply malformed bytes through OpenTelemetry
+                        │      │                   HTTP instrumentation, and the trace converter writes the
+                        │      │                   value to AnyValue.StringValue before proto.Marshal validates
+                        │      │                    it. Corresponding raw-string conversions expose the same
+                        │      │                   serialization mechanism for metric and log data. A single
+                        │      │                   malformed value causes marshaling of the entire request to
+                        │      │                   fail, so the BatchSpanProcessor discards clean spans sharing
+                        │      │                    the batch and repeated malformed requests can cause
+                        │      │                   continuing telemetry loss. The confirmed impact is loss of
+                        │      │                   affected export batches; application requests continue,
+                        │      │                   later clean batches can succeed, and no collector compromise
+                        │      │                    or data disclosure is established. This issue is fixed in
+                        │      │                   stable exporter version 1.48.0 and log exporter version
+                        │      │                   0.24.0. 
+                        │      ├ Severity        : MEDIUM 
+                        │      ├ CweIDs                  
+                        │      │                  ───────
+                        │      │                  CWE-176
+                        │      │                  
+                        │      ├ VendorSeverity   ─ ghsa: 2 
+                        │      ├ CVSS             ─ ghsa ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI
+                        │      │                         │            :N/VA:L/SC:N/SI:N/SA:N 
+                        │      │                         ╰ V40Score : 6.9 
+                        │      ├ References                                                                    
+                        │      │                  ─────────────────────────────────────────────────────────────
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go           
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/commit/273
+                        │      │                  e786fe2aae64cda7146a280a780677d53fb46                        
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/pull/9588 
+                        │      │                                                                               
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/exporters/otlp/otlplog/otlploggrpc/v0.24.0                
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/exporters/otlp/otlptrace/otlptracehttp/v1.48.0            
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/v1.48.0                                                   
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/security/a
+                        │      │                  dvisories/GHSA-49pp-h3pg-v763                                
+                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162188             
+                        │      │                                                                               
+                        │      │                  
+                        │      ├ PublishedDate   : 2026-12-29T21:18:46.353Z 
+                        │      ╰ LastModifiedDate: 2026-12-29T23:18:18.903Z 
+                        ├ [1]  ╭ VulnerabilityID : CVE-2026-162186 
+                        │      ├ VendorIDs                           
+                        │      │                  ───────────────────
+                        │      │                  GHSA-fjhj-hvgg-j937
+                        │      │                  
+                        │      ├ PkgID           : go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptraceg
+                        │      │                   rpc@v1.46.0 
+                        │      ├ PkgName         : go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptraceg
+                        │      │                   rpc 
+                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/ot
+                        │      │                  │       lptrace/otlptracegrpc@v1.46.0 
+                        │      │                  ╰ UID : bf4c2c174f871188 
+                        │      ├ InstalledVersion: v1.46.0 
+                        │      ├ FixedVersion    : 1.48.0 
+                        │      ├ Status          : fixed 
+                        │      ├ Layer            ╭ Digest: sha256:83fc9b37dbcf555cb8ec96d30be069b85e30ae4db1b1
+                        │      │                  │         8e4717755f4e4e2e6bac 
+                        │      │                  ╰ DiffID: sha256:9c543b0bc74c77cce0e11076a232c21e59f4e5175d51
+                        │      │                            9f8c9e609fb29f18b7f2 
+                        │      ├ SeveritySource  : ghsa 
+                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-162186 
+                        │      ├ DataSource       ╭ ID  : ghsa 
+                        │      │                  ├ Name: GitHub Security Advisory Go 
+                        │      │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+e
+                        │      │                          cosystem%3Ago 
+                        │      ├ Fingerprint     : sha256:effa56ed0ebd123571263d8283054b5ca84f1b6ff4a269e2269ce
+                        │      │                   d56bc16cc87 
+                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
+                        │      │                   throttle can block exports 
+                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                        │      │                   Prior to 1.48.0, the shared OTLP retry loop generated from
+                        │      │                   internal/shared/otlp/retry/retry.go.tmpl can overflow when
+                        │      │                   adding an elapsed duration to a collector-supplied throttle
+                        │      │                   delay while enforcing RetryConfig.MaxElapsedTime. A
+                        │      │                   retryable HTTP response with an oversized parseable
+                        │      │                   Retry-After value, a sufficiently distant HTTP date, or an
+                        │      │                   equivalent gRPC RetryInfo.RetryDelay value can saturate the
+                        │      │                   duration to math.MaxInt64, make the addition wrap negative,
+                        │      │                   and bypass the retry-budget rejection. In a synchronous
+                        │      │                   trace exporter configured with sdk/trace.WithSyncer and
+                        │      │                   without a caller or exporter deadline, the resulting timer
+                        │      │                   can block span.End(), later callers waiting on the processor
+                        │      │                    mutex, and provider shutdown. The attacker must control a
+                        │      │                   retryable response from the configured collector or an
+                        │      │                   intermediary; arbitrary telemetry input alone does not reach
+                        │      │                    the flaw, and default batch or exporter deadlines limit
+                        │      │                   several configurations. This issue is fixed for current
+                        │      │                   stable exporters in version 1.48.0 and current log exporters
+                        │      │                    in version 0.24.0. 
+                        │      ├ Severity        : MEDIUM 
+                        │      ├ CweIDs                  
+                        │      │                  ───────
+                        │      │                  CWE-190
+                        │      │                  
+                        │      ├ VendorSeverity   ─ ghsa: 2 
+                        │      ├ CVSS             ─ ghsa ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI
+                        │      │                         │            :N/VA:L/SC:N/SI:N/SA:N 
+                        │      │                         ╰ V40Score : 6.9 
+                        │      ├ References                                                                    
+                        │      │                  ─────────────────────────────────────────────────────────────
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go           
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/commit/46c
+                        │      │                  b0502fa0e4f7f3ace44d9f6bea9f0f24b402c                        
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/issues/878
+                        │      │                  1                                                            
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/pull/9632 
+                        │      │                                                                               
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/exporters/otlp/otlplog/otlploggrpc/v0.24.0                
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/exporters/otlp/otlptrace/otlptracehttp/v1.48.0            
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/v1.48.0                                                   
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/security/a
+                        │      │                  dvisories/GHSA-fjhj-hvgg-j937                                
+                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186             
+                        │      │                                                                               
+                        │      │                  
+                        │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
+                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+                        ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
+                        │      ├ VendorIDs                           
+                        │      │                  ───────────────────
+                        │      │                  GHSA-49pp-h3pg-v763
+                        │      │                  
+                        │      ├ PkgID           : go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptraceg
+                        │      │                   rpc@v1.46.0 
+                        │      ├ PkgName         : go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptraceg
+                        │      │                   rpc 
+                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/ot
+                        │      │                  │       lptrace/otlptracegrpc@v1.46.0 
+                        │      │                  ╰ UID : bf4c2c174f871188 
+                        │      ├ InstalledVersion: v1.46.0 
+                        │      ├ FixedVersion    : 1.48.0 
+                        │      ├ Status          : fixed 
+                        │      ├ Layer            ╭ Digest: sha256:83fc9b37dbcf555cb8ec96d30be069b85e30ae4db1b1
+                        │      │                  │         8e4717755f4e4e2e6bac 
+                        │      │                  ╰ DiffID: sha256:9c543b0bc74c77cce0e11076a232c21e59f4e5175d51
+                        │      │                            9f8c9e609fb29f18b7f2 
+                        │      ├ SeveritySource  : ghsa 
+                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-162188 
+                        │      ├ DataSource       ╭ ID  : ghsa 
+                        │      │                  ├ Name: GitHub Security Advisory Go 
+                        │      │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+e
+                        │      │                          cosystem%3Ago 
+                        │      ├ Fingerprint     : sha256:e4ef2e5cb68f53be7db4d8a1f0f42510da60e43e15551ddd16435
+                        │      │                   bed83325485 
+                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
+                        │      │                   unrelated spans in an OTLP export batch 
+                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                        │      │                   Prior to stable exporter version 1.48.0 and log exporter
+                        │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
+                        │      │                   can place invalid UTF-8 strings into protobuf string fields
+                        │      │                   without normalization. In a network-facing trace
+                        │      │                   configuration, unauthenticated request metadata such as
+                        │      │                   User-Agent can supply malformed bytes through OpenTelemetry
+                        │      │                   HTTP instrumentation, and the trace converter writes the
+                        │      │                   value to AnyValue.StringValue before proto.Marshal validates
+                        │      │                    it. Corresponding raw-string conversions expose the same
+                        │      │                   serialization mechanism for metric and log data. A single
+                        │      │                   malformed value causes marshaling of the entire request to
+                        │      │                   fail, so the BatchSpanProcessor discards clean spans sharing
+                        │      │                    the batch and repeated malformed requests can cause
+                        │      │                   continuing telemetry loss. The confirmed impact is loss of
+                        │      │                   affected export batches; application requests continue,
+                        │      │                   later clean batches can succeed, and no collector compromise
+                        │      │                    or data disclosure is established. This issue is fixed in
+                        │      │                   stable exporter version 1.48.0 and log exporter version
+                        │      │                   0.24.0. 
+                        │      ├ Severity        : MEDIUM 
+                        │      ├ CweIDs                  
+                        │      │                  ───────
+                        │      │                  CWE-176
+                        │      │                  
+                        │      ├ VendorSeverity   ─ ghsa: 2 
+                        │      ├ CVSS             ─ ghsa ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI
+                        │      │                         │            :N/VA:L/SC:N/SI:N/SA:N 
+                        │      │                         ╰ V40Score : 6.9 
+                        │      ├ References                                                                    
+                        │      │                  ─────────────────────────────────────────────────────────────
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go           
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/commit/273
+                        │      │                  e786fe2aae64cda7146a280a780677d53fb46                        
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/pull/9588 
+                        │      │                                                                               
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/exporters/otlp/otlplog/otlploggrpc/v0.24.0                
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/exporters/otlp/otlptrace/otlptracehttp/v1.48.0            
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/v1.48.0                                                   
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/security/a
+                        │      │                  dvisories/GHSA-49pp-h3pg-v763                                
+                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162188             
+                        │      │                                                                               
+                        │      │                  
+                        │      ├ PublishedDate   : 2026-12-29T21:18:46.353Z 
+                        │      ╰ LastModifiedDate: 2026-12-29T23:18:18.903Z 
+                        ├ [3]  ╭ VulnerabilityID : CVE-2026-162195 
+                        │      ├ VendorIDs                           
+                        │      │                  ───────────────────
+                        │      │                  GHSA-g3pw-h497-xqr9
+                        │      │                  
+                        │      ├ PkgID           : go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptraceg
+                        │      │                   rpc@v1.46.0 
+                        │      ├ PkgName         : go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptraceg
+                        │      │                   rpc 
+                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/ot
+                        │      │                  │       lptrace/otlptracegrpc@v1.46.0 
+                        │      │                  ╰ UID : bf4c2c174f871188 
+                        │      ├ InstalledVersion: v1.46.0 
+                        │      ├ FixedVersion    : 1.48.0 
+                        │      ├ Status          : fixed 
+                        │      ├ Layer            ╭ Digest: sha256:83fc9b37dbcf555cb8ec96d30be069b85e30ae4db1b1
+                        │      │                  │         8e4717755f4e4e2e6bac 
+                        │      │                  ╰ DiffID: sha256:9c543b0bc74c77cce0e11076a232c21e59f4e5175d51
+                        │      │                            9f8c9e609fb29f18b7f2 
+                        │      ├ SeveritySource  : ghsa 
+                        │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-162195 
+                        │      ├ DataSource       ╭ ID  : ghsa 
+                        │      │                  ├ Name: GitHub Security Advisory Go 
+                        │      │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+e
+                        │      │                          cosystem%3Ago 
+                        │      ├ Fingerprint     : sha256:f97a1157c9e03f9999fdaf1cc8674dc6e3e7715c6fe61789103c2
+                        │      │                   e47239c4507 
+                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
+                        │      │                   disclose credentials in application logs 
+                        │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                        │      │                   From 0.34.0 until 1.48.0, malformed
+                        │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
+                        │      │                   OTEL_EXPORTER_OTLP_LOGS_HEADERS,
+                        │      │                   OTEL_EXPORTER_OTLP_METRICS_HEADERS, and
+                        │      │                   OTEL_EXPORTER_OTLP_TRACES_HEADERS settings can expose
+                        │      │                   credential values through exporter configuration errors. The
+                        │      │                    otlploggrpc and otlploghttp exporters can include the
+                        │      │                   entire raw header setting, while the metric and trace
+                        │      │                   exporters can include the malformed fragment, and the
+                        │      │                   default OpenTelemetry error handler writes the error to
+                        │      │                   stderr. Exploitation requires a malformed credential-bearing
+                        │      │                    setting and an actor who can read application output but
+                        │      │                   cannot otherwise read configuration or secrets; OTLP traffic
+                        │      │                    and telemetry input have not been shown to reach this
+                        │      │                   parser. This issue is fixed in log exporter version 0.24.0
+                        │      │                   and stable exporter version 1.48.0. 
+                        │      ├ Severity        : MEDIUM 
+                        │      ├ CweIDs                  
+                        │      │                  ───────
+                        │      │                  CWE-200
+                        │      │                  CWE-532
+                        │      │                  
+                        │      ├ VendorSeverity   ─ ghsa: 2 
+                        │      ├ CVSS             ─ ghsa ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI
+                        │      │                         │            :N/VA:N/SC:N/SI:N/SA:N 
+                        │      │                         ╰ V40Score : 5.7 
+                        │      ├ References                                                                    
+                        │      │                  ─────────────────────────────────────────────────────────────
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go           
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/commit/b7e
+                        │      │                  b9521bbb09c92d7595c3c3dde1eb7f9c38ce2                        
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/exporters/otlp/otlplog/otlploggrpc/v0.24.0                
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/exporters/otlp/otlptrace/otlptracehttp/v1.48.0            
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/t
+                        │      │                  ag/v1.48.0                                                   
+                        │      │                  https://github.com/open-telemetry/opentelemetry-go/security/a
+                        │      │                  dvisories/GHSA-g3pw-h497-xqr9                                
+                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162195             
+                        │      │                                                                               
+                        │      │                  
+                        │      ├ PublishedDate   : 2026-12-29T21:18:46.683Z 
+                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.683Z 
+                        ├ [4]  ╭ VulnerabilityID : CVE-2026-128085 
                         │      ├ VendorIDs                           
                         │      │                  ───────────────────
                         │      │                  GHSA-q7gw-24fr-5p69
@@ -89,7 +397,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-11-13T19:19:31.193Z 
                         │      ╰ LastModifiedDate: 2026-12-18T21:55:18.98Z 
-                        ├ [1]  ╭ VulnerabilityID : CVE-2026-128085 
+                        ├ [5]  ╭ VulnerabilityID : CVE-2026-128085 
                         │      ├ VendorIDs                           
                         │      │                  ───────────────────
                         │      │                  GHSA-q7gw-24fr-5p69
@@ -172,7 +480,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-11-13T19:19:31.193Z 
                         │      ╰ LastModifiedDate: 2026-12-18T21:55:18.98Z 
-                        ├ [2]  ╭ VulnerabilityID : CVE-2026-56864 
+                        ├ [6]  ╭ VulnerabilityID : CVE-2026-56864 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-6180
@@ -232,7 +540,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-08-13T22:17:22.677Z 
                         │      ╰ LastModifiedDate: 2026-09-03T16:37:52.17Z 
-                        ├ [3]  ╭ VulnerabilityID : CVE-2026-56865 
+                        ├ [7]  ╭ VulnerabilityID : CVE-2026-56865 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-6179
@@ -299,7 +607,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-08-13T22:17:22.797Z 
                         │      ╰ LastModifiedDate: 2026-09-03T16:37:52.17Z 
-                        ├ [4]  ╭ VulnerabilityID : CVE-2026-78661 
+                        ├ [8]  ╭ VulnerabilityID : CVE-2026-78661 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-6860
@@ -356,7 +664,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-10-27T22:18:05.93Z 
                         │      ╰ LastModifiedDate: 2026-11-04T17:17:37.673Z 
-                        ├ [5]  ╭ VulnerabilityID : CVE-2026-78669 
+                        ├ [9]  ╭ VulnerabilityID : CVE-2026-78669 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-6611
@@ -406,7 +714,7 @@
                         │      │                            ╰ V3Score : 7.5 
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:88189              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:98479              
                         │      │                  https://access.redhat.com/errata/RHSA-2026:98617              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78669         
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-78669                
@@ -415,17 +723,25 @@
                         │      │                  https://bugzilla.redhat.com/2515820                           
                         │      │                  https://bugzilla.redhat.com/2515839                           
                         │      │                  https://bugzilla.redhat.com/2548344                           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515815           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515820           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515827           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515838           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548341           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548344           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
                         │      │                  https://creativecommons.org/licenses/by/4.0/                  
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33818 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56853 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56858 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56860 
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56862 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94440 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://errata.almalinux.org/10/ALSA-2026-98617.html          
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:88189                 
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:98479                 
                         │      │                  https://github.com/golang/go/issues/81742                     
                         │      │                  https://go.dev/cl/847186                                      
                         │      │                  https://go.dev/cl/847308                                      
@@ -442,7 +758,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-10-08T23:17:04.01Z 
                         │      ╰ LastModifiedDate: 2026-10-09T17:16:49.857Z 
-                        ├ [6]  ╭ VulnerabilityID : CVE-2026-97044 
+                        ├ [10] ╭ VulnerabilityID : CVE-2026-97044 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-7051
@@ -505,7 +821,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
                         │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
-                        ├ [7]  ╭ VulnerabilityID : CVE-2026-78659 
+                        ├ [11] ╭ VulnerabilityID : CVE-2026-78659 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-6603
@@ -564,7 +880,7 @@
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
                         │      │                  https://access.redhat.com/errata/RHSA-2026:86093              
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86203              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78659         
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-78659                
                         │      │                  https://bugzilla.redhat.com/2548334                           
@@ -603,7 +919,7 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
                         │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html          
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86203                 
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
                         │      │                  https://github.com/golang/go/issues/81857                     
                         │      │                  https://go.dev/cl/847185                                      
                         │      │                  https://go.dev/cl/847314                                      
@@ -620,7 +936,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-10-08T23:17:03.27Z 
                         │      ╰ LastModifiedDate: 2026-10-09T16:35:35.9Z 
-                        ├ [8]  ╭ VulnerabilityID : CVE-2026-78660 
+                        ├ [12] ╭ VulnerabilityID : CVE-2026-78660 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-6610
@@ -675,46 +991,23 @@
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
                         │      │                  https://access.redhat.com/errata/RHSA-2026:86093              
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86203              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:90462              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78660         
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-78660                
                         │      │                  https://bugzilla.redhat.com/2548334                           
                         │      │                  https://bugzilla.redhat.com/2548336                           
                         │      │                  https://bugzilla.redhat.com/2548344                           
                         │      │                  https://bugzilla.redhat.com/2556068                           
+                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2402034           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548335           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548337           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548338           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548339           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548340           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548341           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548342           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548343           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548344           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548345           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548346           
-                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548347           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
                         │      │                  https://creativecommons.org/licenses/by/4.0/                  
+                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-11395 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56866 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78659 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78660 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78663 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78667 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94439 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94440 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94444 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94447 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94448 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
-                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
                         │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html          
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86203                 
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:90462                 
                         │      │                  https://github.com/golang/go/issues/81115                     
                         │      │                  https://go.dev/cl/835145                                      
                         │      │                  https://go.dev/cl/836385                                      
@@ -730,7 +1023,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-10-08T23:17:03.51Z 
                         │      ╰ LastModifiedDate: 2026-10-09T17:16:49.243Z 
-                        ├ [9]  ╭ VulnerabilityID : CVE-2026-78663 
+                        ├ [13] ╭ VulnerabilityID : CVE-2026-78663 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-6612
@@ -785,7 +1078,7 @@
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
                         │      │                  https://access.redhat.com/errata/RHSA-2026:86093              
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86203              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78663         
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-78663                
                         │      │                  https://bugzilla.redhat.com/2548334                           
@@ -824,7 +1117,7 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
                         │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html          
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86203                 
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
                         │      │                  https://github.com/golang/go/issues/81743                     
                         │      │                  https://go.dev/cl/847187                                      
                         │      │                  https://go.dev/cl/847310                                      
@@ -839,7 +1132,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-10-08T23:17:03.647Z 
                         │      ╰ LastModifiedDate: 2026-10-09T17:16:49.42Z 
-                        ├ [10] ╭ VulnerabilityID : CVE-2026-97032 
+                        ├ [14] ╭ VulnerabilityID : CVE-2026-97032 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-6617
@@ -895,7 +1188,7 @@
                         │      ├ References                                                                    
                         │      │                  ─────────────────────────────────────────────────────────────
                         │      │                  https://access.redhat.com/errata/RHSA-2026:86093             
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86203             
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196             
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-97032        
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-97032               
                         │      │                  https://bugzilla.redhat.com/2548334                          
@@ -950,7 +1243,7 @@
                         │      │                                                                               
                         │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html         
                         │      │                                                                               
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:86203                
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                
                         │      │                                                                               
                         │      │                  https://github.com/golang/go/issues/81867                    
                         │      │                                                                               
@@ -977,7 +1270,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-10-08T23:17:06.213Z 
                         │      ╰ LastModifiedDate: 2026-10-15T16:18:24.967Z 
-                        ├ [11] ╭ VulnerabilityID : CVE-2026-97045 
+                        ├ [15] ╭ VulnerabilityID : CVE-2026-97045 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-6866
@@ -1037,7 +1330,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-10-27T22:19:22.613Z 
                         │      ╰ LastModifiedDate: 2026-11-04T17:17:38.33Z 
-                        ├ [12] ╭ VulnerabilityID : CVE-2026-97047 
+                        ├ [16] ╭ VulnerabilityID : CVE-2026-97047 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-7052
@@ -1110,7 +1403,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
                         │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
-                        ├ [13] ╭ VulnerabilityID : CVE-2026-111943 
+                        ├ [17] ╭ VulnerabilityID : CVE-2026-111943 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-6809
@@ -1163,7 +1456,7 @@
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
                         │      │                  http://www.openwall.com/lists/oss-security/2026/10/20/29      
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:95638              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:98539              
                         │      │                  https://access.redhat.com/errata/RHSA-2026:98610              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-111943        
                         │      │                  https://bugzilla.redhat.com/2515815                           
@@ -1177,7 +1470,7 @@
                         │      │                  https://creativecommons.org/licenses/by/4.0/                  
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
                         │      │                  https://errata.almalinux.org/10/ALSA-2026-98610.html          
-                        │      │                  https://errata.rockylinux.org/RLSA-2026:95638                 
+                        │      │                  https://errata.rockylinux.org/RLSA-2026:98539                 
                         │      │                  https://github.com/golang/go/issues/82345                     
                         │      │                  https://go.dev/cl/851047                                      
                         │      │                  https://go.dev/issue/82345                                    
@@ -1191,7 +1484,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-10-21T01:17:20.797Z 
                         │      ╰ LastModifiedDate: 2026-10-30T13:18:28.74Z 
-                        ├ [14] ╭ VulnerabilityID : CVE-2026-97044 
+                        ├ [18] ╭ VulnerabilityID : CVE-2026-97044 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-7051
@@ -1254,7 +1547,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
                         │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
-                        ├ [15] ╭ VulnerabilityID : CVE-2026-97048 
+                        ├ [19] ╭ VulnerabilityID : CVE-2026-97048 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-7037
@@ -1307,7 +1600,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
                         │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
-                        ├ [16] ╭ VulnerabilityID : CVE-2026-97049 
+                        ├ [20] ╭ VulnerabilityID : CVE-2026-97049 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-7039
@@ -1359,7 +1652,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
                         │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
-                        ├ [17] ╭ VulnerabilityID : CVE-2026-97050 
+                        ├ [21] ╭ VulnerabilityID : CVE-2026-97050 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-7038
@@ -1412,7 +1705,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
                         │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
-                        ├ [18] ╭ VulnerabilityID : CVE-2026-97053 
+                        ├ [22] ╭ VulnerabilityID : CVE-2026-97053 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-7049
@@ -1470,7 +1763,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
                         │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
-                        ├ [19] ╭ VulnerabilityID : CVE-2026-97047 
+                        ├ [23] ╭ VulnerabilityID : CVE-2026-97047 
                         │      ├ VendorIDs                    
                         │      │                  ────────────
                         │      │                  GO-2026-7052
@@ -1543,7 +1836,7 @@
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
                         │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
-                        ╰ [20] ╭ VulnerabilityID : CVE-2026-97054 
+                        ╰ [24] ╭ VulnerabilityID : CVE-2026-97054 
                                ├ VendorIDs                    
                                │                  ────────────
                                │                  GO-2026-6859
@@ -1595,8 +1888,8 @@
                                │                            ╰ V3Score : 5.9 
                                ├ References                                                                    
                                │                  ─────────────────────────────────────────────────────────────
+                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
                                │                  https://access.redhat.com/errata/RHSA-2026:102587            
-                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
                                │                  https://access.redhat.com/security/cve/CVE-2026-97054        
                                │                  https://bugzilla.redhat.com/2571442                          
                                │                  https://bugzilla.redhat.com/2571443                          
@@ -1636,7 +1929,7 @@
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
                                │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
-                               │                  https://errata.rockylinux.org/RLSA-2026:102592               
+                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
                                │                  https://go.dev/cl/862185                                     
                                │                  https://go.dev/issue/82563                                   
                                │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
