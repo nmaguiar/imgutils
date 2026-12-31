@@ -31,8 +31,8 @@
                         │      │                          cosystem%3Ago 
                         │      ├ Fingerprint     : sha256:da4f239cdd93c05250369f9ae5beae9b33af64883b815833c9a67
                         │      │                   466d8be0108 
-                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-                        │      │                   unrelated spans in an OTLP export batch 
+                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                        │      │                   Prior to s ... 
                         │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
                         │      │                   Prior to stable exporter version 1.48.0 and log exporter
                         │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -109,8 +109,8 @@
                         │      │                          cosystem%3Ago 
                         │      ├ Fingerprint     : sha256:effa56ed0ebd123571263d8283054b5ca84f1b6ff4a269e2269ce
                         │      │                   d56bc16cc87 
-                        │      ├ Title           : OpenTelemetry-Go: OTLP retry budget bypass on saturated
-                        │      │                   throttle can block exports 
+                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                        │      │                   Prior to 1 ... 
                         │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
                         │      │                   Prior to 1.48.0, the shared OTLP retry loop generated from
                         │      │                   internal/shared/otlp/retry/retry.go.tmpl can overflow when
@@ -161,7 +161,7 @@
                         │      │                                                                               
                         │      │                  
                         │      ├ PublishedDate   : 2026-12-29T21:18:46.2Z 
-                        │      ╰ LastModifiedDate: 2026-12-29T21:18:46.2Z 
+                        │      ╰ LastModifiedDate: 2026-12-30T19:18:36.717Z 
                         ├ [2]  ╭ VulnerabilityID : CVE-2026-162188 
                         │      ├ VendorIDs                           
                         │      │                  ───────────────────
@@ -189,8 +189,8 @@
                         │      │                          cosystem%3Ago 
                         │      ├ Fingerprint     : sha256:e4ef2e5cb68f53be7db4d8a1f0f42510da60e43e15551ddd16435
                         │      │                   bed83325485 
-                        │      ├ Title           : OpenTelemetry-Go: Malformed HTTP input can cause loss of
-                        │      │                   unrelated spans in an OTLP export batch 
+                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                        │      │                   Prior to s ... 
                         │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
                         │      │                   Prior to stable exporter version 1.48.0 and log exporter
                         │      │                   version 0.24.0, OTLP trace, metric, and log conversion code
@@ -267,8 +267,8 @@
                         │      │                          cosystem%3Ago 
                         │      ├ Fingerprint     : sha256:f97a1157c9e03f9999fdaf1cc8674dc6e3e7715c6fe61789103c2
                         │      │                   e47239c4507 
-                        │      ├ Title           : OpenTelemetry Go: Malformed OTLP exporter headers can
-                        │      │                   disclose credentials in application logs 
+                        │      ├ Title           : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
+                        │      │                   From 0.34. ... 
                         │      ├ Description     : OpenTelemetry-Go is the Go implementation of OpenTelemetry.
                         │      │                   From 0.34.0 until 1.48.0, malformed
                         │      │                   OTEL_EXPORTER_OTLP_HEADERS or signal-specific
@@ -714,15 +714,13 @@
                         │      │                            ╰ V3Score : 7.5 
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:88189              
                         │      │                  https://access.redhat.com/errata/RHSA-2026:98479              
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:98617              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78669         
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-78669                
-                        │      │                  https://bugzilla.redhat.com/2484207                           
-                        │      │                  https://bugzilla.redhat.com/2515815                           
-                        │      │                  https://bugzilla.redhat.com/2515820                           
-                        │      │                  https://bugzilla.redhat.com/2515839                           
+                        │      │                  https://bugzilla.redhat.com/2548336                           
                         │      │                  https://bugzilla.redhat.com/2548344                           
+                        │      │                  https://bugzilla.redhat.com/2556068                           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515815           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515820           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515827           
@@ -740,7 +738,7 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56862 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-98617.html          
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-88189.html           
                         │      │                  https://errata.rockylinux.org/RLSA-2026:98479                 
                         │      │                  https://github.com/golang/go/issues/81742                     
                         │      │                  https://go.dev/cl/847186                                      
@@ -879,8 +877,8 @@
                         │      │                            ╰ V3Score : 7.5 
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86093              
                         │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86203              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78659         
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-78659                
                         │      │                  https://bugzilla.redhat.com/2548334                           
@@ -918,7 +916,7 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html          
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-86203.html           
                         │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
                         │      │                  https://github.com/golang/go/issues/81857                     
                         │      │                  https://go.dev/cl/847185                                      
@@ -990,7 +988,7 @@
                         │      │                            ╰ V3Score : 7.5 
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86093              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86203              
                         │      │                  https://access.redhat.com/errata/RHSA-2026:90462              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78660         
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-78660                
@@ -1006,7 +1004,7 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78660 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78667 
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html          
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-86203.html           
                         │      │                  https://errata.rockylinux.org/RLSA-2026:90462                 
                         │      │                  https://github.com/golang/go/issues/81115                     
                         │      │                  https://go.dev/cl/835145                                      
@@ -1077,8 +1075,8 @@
                         │      │                            ╰ V3Score : 5.3 
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86093              
                         │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86203              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-78663         
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-78663                
                         │      │                  https://bugzilla.redhat.com/2548334                           
@@ -1116,7 +1114,7 @@
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html          
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-86203.html           
                         │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
                         │      │                  https://github.com/golang/go/issues/81743                     
                         │      │                  https://go.dev/cl/847187                                      
@@ -1187,8 +1185,8 @@
                         │      │                            ╰ V3Score : 5.9 
                         │      ├ References                                                                    
                         │      │                  ─────────────────────────────────────────────────────────────
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:86093             
                         │      │                  https://access.redhat.com/errata/RHSA-2026:86196             
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:86203             
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-97032        
                         │      │                  https://advisory.echohq.com/cve/CVE-2026-97032               
                         │      │                  https://bugzilla.redhat.com/2548334                          
@@ -1241,7 +1239,7 @@
                         │      │                                                                               
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032
                         │      │                                                                               
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-86093.html         
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-86203.html          
                         │      │                                                                               
                         │      │                  https://errata.rockylinux.org/RLSA-2026:86196                
                         │      │                                                                               
@@ -1456,20 +1454,14 @@
                         │      ├ References                                                                     
                         │      │                  ──────────────────────────────────────────────────────────────
                         │      │                  http://www.openwall.com/lists/oss-security/2026/10/20/29      
+                        │      │                  https://access.redhat.com/errata/RHSA-2026:95638              
                         │      │                  https://access.redhat.com/errata/RHSA-2026:98539              
-                        │      │                  https://access.redhat.com/errata/RHSA-2026:98610              
                         │      │                  https://access.redhat.com/security/cve/CVE-2026-111943        
-                        │      │                  https://bugzilla.redhat.com/2515815                           
-                        │      │                  https://bugzilla.redhat.com/2515827                           
-                        │      │                  https://bugzilla.redhat.com/2515839                           
-                        │      │                  https://bugzilla.redhat.com/2548334                           
-                        │      │                  https://bugzilla.redhat.com/2548336                           
-                        │      │                  https://bugzilla.redhat.com/2548341                           
                         │      │                  https://bugzilla.redhat.com/2556068                           
                         │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
                         │      │                  https://creativecommons.org/licenses/by/4.0/                  
                         │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
-                        │      │                  https://errata.almalinux.org/10/ALSA-2026-98610.html          
+                        │      │                  https://errata.almalinux.org/8/ALSA-2026-95638.html           
                         │      │                  https://errata.rockylinux.org/RLSA-2026:98539                 
                         │      │                  https://github.com/golang/go/issues/82345                     
                         │      │                  https://go.dev/cl/851047                                      
@@ -1889,7 +1881,7 @@
                                ├ References                                                                    
                                │                  ─────────────────────────────────────────────────────────────
                                │                  https://access.redhat.com/errata/RHSA-2026:102586            
-                               │                  https://access.redhat.com/errata/RHSA-2026:102587            
+                               │                  https://access.redhat.com/errata/RHSA-2026:102592            
                                │                  https://access.redhat.com/security/cve/CVE-2026-97054        
                                │                  https://bugzilla.redhat.com/2571442                          
                                │                  https://bugzilla.redhat.com/2571443                          
@@ -1928,7 +1920,7 @@
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                                │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-                               │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
+                               │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
                                │                  https://errata.rockylinux.org/RLSA-2026:102586               
                                │                  https://go.dev/cl/862185                                     
                                │                  https://go.dev/issue/82563                                   
