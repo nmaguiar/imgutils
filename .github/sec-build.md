@@ -803,7 +803,7 @@
 │     │      │                                                                                                 
 │     │      │                  https://go.dev/cl/868107                                                       
 │     │      │                                                                                                 
-│     │      │                  https://access.redhat.com/errata/RHSA-2026:41019                               
+│     │      │                  https://go.dev/cl/868481                                                       
 │     │      │                                                                                                 
 │     │      │                  https://go.dev/cl/868821                                                       
 │     │      │                                                                                                 
@@ -880,7 +880,7 @@
 │            │                  https://bugzilla.redhat.com/2571446                          
 │            │                  https://bugzilla.redhat.com/2571447                          
 │            │                  https://bugzilla.redhat.com/2571448                          
-│            │                  https://bugzilla.redhat.com/2571449                          
+│            │                  https://access.redhat.com/errata/RHSA-2026:41031             
 │            │                  https://bugzilla.redhat.com/2571450                          
 │            │                  https://bugzilla.redhat.com/2571451                          
 │            │                  https://bugzilla.redhat.com/2571452                          
@@ -1472,7 +1472,7 @@
 │     │      │                           ╰ V3Score : 7.4 
 │     │      ├ References                                                                                   
 │     │      │                  ────────────────────────────────────────────────────────────────────────────
-│     │      │                  https://go.dev/issue/44226                                                  
+│     │      │                  https://access.redhat.com/security/cve/CVE-2026-92543                       
 │     │      │                  https://github.com/moby/moby                                                
 │     │      │                  https://github.com/moby/moby/commit/db9f143dae0692f11ee7a2d32cdc9066049a673b
 │     │      │                  https://github.com/moby/moby/commit/fa42933fd5c2eda65cedbdf84657e77fa860530b
@@ -1597,7 +1597,7 @@
 │     │      │                  https://github.com/moby/moby/security/advisories/GHSA-vp62-88p7-qqf5
 │     │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-41568                     
 │     │      │                  https://ubuntu.com/security/notices/USN-9736-1                      
-│     │      │                  https://access.redhat.com/errata/RHSA-2026:36319                    
+│     │      │                  https://www.cve.org/CVERecord?id=CVE-2026-41568                     
 │     │      │                  
 │     │      ├ PublishedDate   : 2026-06-12T19:16:26.907Z 
 │     │      ╰ LastModifiedDate: 2026-06-17T10:46:51.787Z 
@@ -2342,7 +2342,7 @@
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:39879                            
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:40118                            
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:40262                            
-│     │      │                  https://go.dev/cl/868107                                                    
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:40945                            
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:41019                            
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:41030                            
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:41031                            
@@ -9425,7 +9425,7 @@
 │     │      ├ Severity        : HIGH 
 │     │      ├ CweIDs                  
 │     │      │                  ───────
-│     │      │                  CWE-348
+│     │      │                  CWE-295
 │     │      │                  CWE-281
 │     │      │                  
 │     │      ├ VendorSeverity   ╭ amazon: 3 
@@ -9606,7 +9606,7 @@
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:65126                            
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:65964                            
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:66022                            
-│     │      │                  https://access.redhat.com/errata/RHSA-2026:67450                            
+│     │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-128085                            
 │     │      │                  https://access.redhat.com/security/cve/CVE-2026-39829                       
 │     │      │                  https://advisory.echohq.com/cve/CVE-2026-39829                              
 │     │      │                  https://bugzilla.redhat.com/2455470                                         
@@ -9689,7 +9689,7 @@
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:29455                                
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:35833                                
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:36199                                
-│     │      │                  https://ubuntu.com/security/notices/USN-9736-1                                  
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:36207                                
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:36319                                
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:36625                                
 │     │      │                  https://access.redhat.com/errata/RHSA-2026:36648                                
@@ -9881,68 +9881,68 @@
 │     │      │                  ╰ ubuntu     : 2 
 │     │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N 
 │     │      │                           ╰ V3Score : 8.7 
-│     │      ├ References       ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
-│     │      │                  ...
+│     │      ├ References                                                                                       
+│     │      │                  ────────────────────────────────────────────────────────────────────────────────
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:35833                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:36199                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:36319                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:36625                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:36648                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:36651                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:36796                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:36797                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:37072                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:37123                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:37271                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:37387                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:37410                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:40118                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:40262                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:40945                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:40972                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:41019                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:41031                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:41036                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:41066                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:42146                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:42796                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:43052                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:43692                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:49944                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:52857                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:52910                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:57194                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:59579                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:61314                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:66521                                
+│     │      │                  https://access.redhat.com/errata/RHSA-2026:67450                                
+│     │      │                  https://access.redhat.com/security/cve/CVE-2026-39832                           
+│     │      │                  https://advisory.echohq.com/cve/CVE-2026-39832                                  
+│     │      │                  https://bugzilla.redhat.com/2455470                                             
+│     │      │                  https://bugzilla.redhat.com/2480681                                             
+│     │      │                  https://bugzilla.redhat.com/2480684                                             
+│     │      │                  https://bugzilla.redhat.com/2480685                                             
+│     │      │                  https://bugzilla.redhat.com/2480688                                             
+│     │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2480680                             
+│     │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2480685                             
+│     │      │                  https://creativecommons.org/licenses/by/4.0/                                    
+│     │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-39832                   
+│     │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-39835                   
+│     │      │                  https://errata.almalinux.org/8/ALSA-2026-35833.html                             
+│     │      │                  https://errata.rockylinux.org/RLSA-2026:37410                                   
+│     │      │                  https://github.com/golang/crypto/commit/e3d1254f1e7e60baa086142c46174bf6d8d0fe50
+│     │      │                  https://go.dev/cl/778640                                                        
+│     │      │                  https://go.dev/cl/778641                                                        
+│     │      │                  https://go.dev/cl/778642                                                        
+│     │      │                  https://go.dev/issue/79435                                                      
+│     │      │                  https://groups.google.com/g/golang-announce/c/a082jnz-LvI                       
+│     │      │                  https://linux.oracle.com/cve/CVE-2026-39832.html                                
+│     │      │                  https://linux.oracle.com/errata/ELSA-2026-37410.html                            
+│     │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-39832                                 
+│     │      │                  https://pkg.go.dev/vuln/GO-2026-5006                                            
+│     │      │                  https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-39832.json    
+│     │      │                  https://ubuntu.com/security/notices/USN-8447-1                                  
+│     │      │                  https://www.cve.org/CVERecord?id=CVE-2026-39832                                 
 │     │      │                  
 │     │      ├ PublishedDate   : 2026-05-22T04:16:22.663Z 
 │     │      ╰ LastModifiedDate: 2026-09-15T12:17:40.787Z 
@@ -9974,7 +9974,7 @@
 │     │      ├ Severity        : HIGH 
 │     │      ├ CweIDs                  
 │     │      │                  ───────
-│     │      │                  CWE-295
+│     │      │                  CWE-770
 │     │      │                  CWE-476
 │     │      │                  
 │     │      ├ VendorSeverity   ╭ alma       : 3 
@@ -12024,7 +12024,7 @@
 │     │      │                                                                                                 
 │     │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-116587                               
 │     │      │                                                                                                 
-│     │      │                  https://access.redhat.com/errata/RHSA-2026:8491                                
+│     │      │                  https://www.cve.org/CVERecord?id=CVE-2026-116587                               
 │     │      │                                                                                                 
 │     │      │                  
 │     │      ├ PublishedDate   : 2026-10-26T22:16:55.193Z 
@@ -12548,7 +12548,7 @@
 │     │      │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
 │     │      │                  https://linux.oracle.com/errata/ELSA-2026-121666.html    
 │     │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
-│     │      │                  https://access.redhat.com/errata/RHSA-2026:49944         
+│     │      │                  https://pkg.go.dev/vuln/GO-2026-7038                     
 │     │      │                  
 │     │      ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
 │     │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
